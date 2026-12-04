@@ -1,0 +1,21 @@
+{
+  "name": "sigecon",
+  "version": "1.0.0",
+  "description": "SIGECON - Sistema Inteligente para la Gestión del Conocimiento de la Mesa de Ayuda",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "cargar": "node --disable-warning=ExperimentalWarning cargar.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "author": "Angela Sophia Motivar Cepeda",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "pdfjs-dist": "5.5.207"
+  }
+}

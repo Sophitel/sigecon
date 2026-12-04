@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIGECON | Subir registro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <a href="index.html" class="logo">
+        <div class="logo-icono">S</div>
+        <div class="logo-texto"><strong>SIGECON</strong><span>Centro de conocimiento · Mesa de Ayuda</span></div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">🏠 <span>Inicio</span></a>
+        <a href="subir.html" class="activo">⬆️ <span>Subir registro</span></a>
+        <a href="guia.html">📘 <span>Guía de uso</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="pagina-hero"><div class="burbuja b1"></div><div class="burbuja b2"></div>
+    <div class="contenedor"><div class="etiqueta-hero"><i></i> SIGECON</div><h1>Comparte conocimiento con tu equipo</h1><p>Sube un artículo, comunicado o correo en PDF y quedará disponible para todos los analistas.</p></div></section>
+
+  <main class="contenedor">
+    <!-- Formulario de carga -->
+    <form class="panel formulario" id="formulario" novalidate>
+      <h1>Subir un registro</h1>
+      <p class="ayuda">Agrega un artículo, comunicado o correo en PDF. Los campos con <span style="color:var(--error)">*</span> son obligatorios.</p>
+
+      <div class="campo completo">
+        <label>Archivo PDF <span class="obligatorio">*</span></label>
+        <div class="zona-archivo" id="zona">
+          <div class="nube">📄</div><div><strong>Haz clic para seleccionar</strong> o arrastra aquí el archivo PDF</div>
+          <small>Solo archivos PDF, máximo 10 MB</small>
+          <div class="nombre-archivo" id="nombreArchivo"></div>
+        </div>
+        <input type="file" id="pdf" name="pdf" accept="application/pdf,.pdf" hidden>
+      </div>
+
+      <div class="campos" style="margin-top:16px">
+        <div class="campo completo">
+          <label for="titulo">Título <span class="obligatorio">*</span></label>
+          <input type="text" id="titulo" name="titulo" placeholder="Ej: ¿Qué hacer cuando Outlook no envía ni recibe correos?">
+        </div>
+        <div class="campo">
+          <label for="fuente">Fuente <span class="obligatorio">*</span></label>
+          <select id="fuente" name="fuente">
+            <option value="">Selecciona la fuente</option>
+            <option value="ServiceNow">ServiceNow</option>
+            <option value="Teams">Teams</option>
+            <option value="Outlook">Outlook</option>
+            <option value="Otra">Otra</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="categoria">Categoría <span class="obligatorio">*</span></label>
+          <input type="text" id="categoria" name="categoria" list="listaCategorias" placeholder="Elige o escribe una categoría">
+          <datalist id="listaCategorias"></datalist>
+        </div>
+        <div class="campo">
+          <label for="subcategoria">Subcategoría</label>
+          <input type="text" id="subcategoria" name="subcategoria" list="listaSubcategorias" placeholder="Ej: Outlook, VPN OPTIMA">
+          <datalist id="listaSubcategorias"></datalist>
+        </div>
+        <div class="campo">
+          <label for="empresa">Empresa / audiencia</label>
+          <input type="text" id="empresa" name="empresa" list="listaEmpresas" placeholder="Ej: Banco Caja Social">
+          <datalist id="listaEmpresas"></datalist>
+        </div>
+        <div class="campo completo">
+          <label for="palabras_clave">Palabras clave <span class="obligatorio">*</span></label>
+          <input type="text" id="palabras_clave" name="palabras_clave" placeholder="Separadas por comas. Ej: outlook, correo, buzón lleno">
+          <small>Son las palabras con las que los analistas encontrarán este registro.</small>
+        </div>
+        <div class="campo completo">
+          <label for="descripcion">Descripción o síntoma</label>
+          <textarea id="descripcion" name="descripcion" rows="3" placeholder="Qué reporta el usuario o de qué trata el documento"></textarea>
+        </div>
+        <div class="campo completo">
+          <label for="solucion">Solución / qué deben hacer</label>
+          <textarea id="solucion" name="solucion" rows="3" placeholder="Pasos clave para resolver el caso"></textarea>
+        </div>
+        <div class="campo">
+          <label for="escalamiento">Grupo de escalamiento</label>
+          <input type="text" id="escalamiento" name="escalamiento">
+        </div>
+        <div class="campo">
+          <label for="autor">Autor / revisado por / remitente</label>
+          <input type="text" id="autor" name="autor">
+        </div>
+        <div class="campo">
+          <label for="fecha">Fecha del documento</label>
+          <input type="date" id="fecha" name="fecha">
+        </div>
+      </div>
+
+      <div class="mensaje" id="mensaje"></div>
+      <div class="acciones">
+        <button class="boton" type="submit" id="botonGuardar">Guardar registro</button>
+        <a class="boton secundario" href="index.html">Cancelar</a>
+      </div>
+    </form>
+
+    <!-- Confirmación (se muestra al guardar) -->
+    <div class="panel formulario confirmacion" id="confirmacion" hidden>
+      <div class="check">✓</div>
+      <h1>Registro guardado</h1>
+      <p class="ayuda" id="textoConfirmacion"></p>
+      <div class="acciones" style="justify-content:center">
+        <a class="boton" id="verRegistro" href="#">Ver registro</a>
+        <a class="boton secundario" href="subir.html">Subir otro</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento · Práctica profesional UNIMINUTO</footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/subir.js"></script>
+</body>
+</html>
