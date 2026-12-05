@@ -4,22 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SIGECON | Guía de uso</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
-  <header class="encabezado">
-    <div class="contenedor">
-      <a href="index.html" class="logo">
-        <div class="logo-icono">S</div>
-        <div class="logo-texto"><strong>SIGECON</strong><span>Centro de conocimiento · Mesa de Ayuda</span></div>
-      </a>
-      <nav class="menu">
-        <a href="index.html"><span>Inicio</span></a>
-        <a href="subir.html"><span>Subir registro</span></a>
-        <a href="guia.html" class="activo"><span>Guía de uso</span></a>
-      </nav>
-    </div>
-  </header>
+<body data-pagina="guia">
+  <aside class="lateral" id="lateral"></aside>
+  <div class="principal">
+  <header class="superior" id="superior"></header>
+  <div class="contenido">
 
   <section class="pagina-hero guia-hero">
     <div class="contenedor">
@@ -31,6 +23,30 @@
   </section>
 
   <main class="contenedor guia-v2">
+
+    <!-- Simulador -->
+    <section class="simulador" id="simulador" data-estado="espera">
+      <div class="sim-info">
+        <div class="etiqueta-hero">Ponte a prueba</div>
+        <h2>Simulador de llamada</h2>
+        <p>Entra una llamada con un caso real de la Mesa de Ayuda. Tienes <strong>dos minutos</strong> para encontrar en SIGECON el registro que lo resuelve.</p>
+        <div class="sim-marcador"><div><b id="simAtendidas">0</b><span>llamadas atendidas</span></div><div><b id="simMejor">—</b><span>mejor tiempo</span></div></div>
+      </div>
+      <div class="sim-telefono">
+        <div class="sim-estado" id="simEstado">Llamada entrante</div>
+        <div class="sim-avatar"><span></span><span></span><div id="simIconoTel"></div></div>
+        <div class="sim-quien" id="simQuien">Usuario · Oficina</div>
+        <div class="sim-reloj"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="pista"/><circle cx="60" cy="60" r="54" class="avance" id="simArco"/></svg><strong id="simTiempo">2:00</strong></div>
+        <button class="sim-contestar" id="simContestar">Contestar llamada</button>
+      </div>
+      <div class="sim-consola">
+        <div class="sim-burbuja" id="simCaso">Presiona “Contestar llamada” para escuchar el caso del usuario.</div>
+        <div class="sim-buscar"><span id="simLupa"></span><input type="search" id="simConsulta" placeholder="Busca en SIGECON…" disabled aria-label="Buscar el registro"></div>
+        <div class="sim-resultados" id="simResultados"></div>
+        <div class="sim-aviso" id="simAviso"></div>
+        <div class="sim-final" id="simFinal"></div>
+      </div>
+    </section>
 
     <!-- 1. Recorrido de una atención -->
     <section class="g-seccion g-flujo" id="recorrido">
@@ -88,8 +104,9 @@
       <a class="boton" href="index.html">Ir al buscador →</a>
     </section>
   </main>
-
-  <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento · Práctica profesional UNIMINUTO</footer>
+  </div>
+  <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento</footer>
+  </div>
 
   <script src="js/comun.js"></script>
   <script src="js/guia.js"></script>

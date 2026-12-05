@@ -72,7 +72,7 @@ const subida = multer({
 
 // Campos que se envían al navegador (sin el texto completo del PDF)
 const CAMPOS_LISTA = `id, codigo, fuente, tipo, titulo, categoria, subcategoria, empresa,
-  descripcion, palabras_clave, autor, fecha, archivo_pdf, creado_en, nivel, tiempo_estimado, primer_contacto`;
+  descripcion, palabras_clave, autor, fecha, archivo_pdf, creado_en, nivel, tiempo_estimado, primer_contacto, visualizaciones`;
 
 // ============================================================
 //  API

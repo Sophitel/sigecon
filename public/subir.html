@@ -4,27 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SIGECON | Subir registro</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
-  <header class="encabezado">
-    <div class="contenedor">
-      <a href="index.html" class="logo">
-        <div class="logo-icono">S</div>
-        <div class="logo-texto"><strong>SIGECON</strong><span>Centro de conocimiento · Mesa de Ayuda</span></div>
-      </a>
-      <nav class="menu">
-        <a href="index.html"><span>Inicio</span></a>
-        <a href="subir.html" class="activo"><span>Subir registro</span></a>
-        <a href="guia.html"><span>Guía de uso</span></a>
-      </nav>
-    </div>
-  </header>
+<body data-pagina="subir">
+  <aside class="lateral" id="lateral"></aside>
+  <div class="principal">
+  <header class="superior" id="superior"></header>
+  <div class="contenido">
 
   <section class="pagina-hero">
     <div class="contenedor"><div class="etiqueta-hero">SIGECON</div><h1>Comparte conocimiento con tu equipo</h1><p>Sube un artículo, comunicado o correo en PDF y quedará disponible para todos los analistas.</p></div></section>
 
-  <main class="contenedor">
+  <main class="contenedor subir-grid">
     <!-- Formulario de carga -->
     <form class="panel formulario" id="formulario" novalidate>
       <h1>Subir un registro</h1>
@@ -104,6 +96,22 @@
       </div>
     </form>
 
+
+    <aside class="subir-lado" id="subirLado">
+      <div class="panel">
+        <div class="panel-cab"><div><h2>Vista previa</h2><p>Así verán tus compañeros el registro en los resultados</p></div></div>
+        <div class="resultados"><div class="resultado" id="vistaPrevia" style="--c:#64748b">
+          <span class="tile" id="vpIcono"></span>
+          <div><h3 id="vpTitulo">Título del registro</h3><div class="ruta" id="vpRuta">Categoría › Subcategoría</div>
+            <div class="fila-insignias" id="vpInsignias"></div></div>
+        </div></div>
+        <div class="etiquetas" id="vpClaves" style="padding:0 20px 18px"></div>
+      </div>
+      <div class="panel consejos-subir">
+        <div class="panel-cab"><div><h2>Para un buen registro</h2></div></div>
+        <ul id="consejosSubir"></ul>
+      </div>
+    </aside>
     <!-- Confirmación (se muestra al guardar) -->
     <div class="panel formulario confirmacion" id="confirmacion" hidden>
       <div class="check">✓</div>
@@ -115,11 +123,35 @@
       </div>
     </div>
   </main>
-
-  <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento · Práctica profesional UNIMINUTO</footer>
+  </div>
+  <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento</footer>
+  </div>
 
   <script src="js/comun.js"></script>
-  <script>document.getElementById("iconoNube").innerHTML = icono("archivo");</script>
+  <script>
+    document.getElementById("iconoNube").innerHTML = icono("archivo");
+    // Vista previa en vivo del registro
+    (() => {
+      const v = id => document.getElementById(id).value.trim();
+      const pintar = () => {
+        const f = v('fuente') || 'Otra';
+        document.getElementById('vistaPrevia').style.setProperty('--c', colorFuente(f));
+        document.getElementById('vpIcono').innerHTML = iconoFuente(f);
+        document.getElementById('vpTitulo').textContent = v('titulo') || 'Título del registro';
+        document.getElementById('vpRuta').textContent = (v('categoria') || 'Categoría') + (v('subcategoria') ? ' › ' + v('subcategoria') : '');
+        document.getElementById('vpInsignias').innerHTML = (v('fuente') ? `<span class="insignia ${esc(f)}">${esc(f)}</span>` : '') + (document.getElementById('pdf').files.length ? '<span class="insignia pdf">PDF</span>' : '');
+        document.getElementById('vpClaves').innerHTML = v('palabras_clave').split(',').map(p => p.trim()).filter(Boolean).slice(0, 6).map(p => `<span class="etiqueta">#${esc(p)}</span>`).join('');
+      };
+      ['titulo', 'fuente', 'categoria', 'subcategoria', 'palabras_clave', 'pdf'].forEach(id => ['input', 'change'].forEach(ev => document.getElementById(id).addEventListener(ev, pintar)));
+      pintar();
+      document.getElementById('consejosSubir').innerHTML = [
+        ['buscar', 'Busca antes de subir', 'Verifica que el registro no exista para no duplicarlo.'],
+        ['mensaje', 'Título como lo diría el usuario', 'Ej: “Outlook no envía ni recibe correos”.'],
+        ['etiqueta', 'Palabras clave con sinónimos', 'Incluye el aplicativo, el error y cómo lo llaman en las oficinas.'],
+        ['escudo', 'Sin datos personales', 'No incluyas nombres, documentos ni datos de clientes.']
+      ].map(([ic, t, d]) => `<li><span class="ico">${icono(ic)}</span><div><strong>${t}</strong><p>${d}</p></div></li>`).join('');
+    })();
+  </script>
   <script src="js/subir.js"></script>
 </body>
 </html>

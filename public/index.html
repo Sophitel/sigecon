@@ -3,78 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SIGECON | Centro de conocimiento de la Mesa de Ayuda</title>
+  <title>SIGECON | Centro de conocimiento</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
-  <!-- Encabezado y menú de navegación -->
-  <header class="encabezado">
-    <div class="contenedor">
-      <a href="index.html" class="logo">
-        <div class="logo-icono">S</div>
-        <div class="logo-texto"><strong>SIGECON</strong><span>Centro de conocimiento · Mesa de Ayuda</span></div>
-      </a>
-      <nav class="menu">
-        <a href="index.html" class="activo"><span>Inicio</span></a>
-        <a href="subir.html"><span>Subir registro</span></a>
-        <a href="guia.html"><span>Guía de uso</span></a>
-      </nav>
-    </div>
-  </header>
+<body data-pagina="inicio">
+  <aside class="lateral" id="lateral"></aside>
 
-  <!-- Portada con el buscador principal -->
-  <section class="portada">
-    
-    <div class="contenedor">
-      <div class="etiqueta-hero">SIGECON · Base de conocimiento</div>
-      <h1>Centro de conocimiento de la Mesa de Ayuda</h1>
-      <p class="lead">Consulta en un solo lugar los artículos de ServiceNow, los comunicados de Teams y los correos, con guías paso a paso para atender cada caso.</p>
-      <form class="buscador" id="formBuscar">
-        <span id="iconoBuscar"></span>
-        <input type="text" id="consulta" placeholder="Escribe el error o lo que reporta el usuario…" autocomplete="off" autofocus>
-        <button class="boton" type="submit">Buscar</button>
-      </form>
-      <div class="sugerencias" id="sugerencias">
-        <span>Prueba con:</span>
-        <button type="button">vpn error 455</button>
-        <button type="button">buzón lleno</button>
-        <button type="button">starbranch</button>
-        <button type="button">contraseña</button>
-        <button type="button">biometría</button>
-      </div>
-    </div>
-  </section>
+  <div class="principal">
+    <header class="superior" id="superior"></header>
 
-  <main class="contenedor">
-    <!-- Estadísticas -->
-    <div class="estadisticas" id="estadisticas"></div>
+    <main class="contenido">
+      <!-- Bienvenida y buscador -->
+      <section class="bienvenida">
+        <div>
+          <div class="saludo"><i></i><span id="saludo">Centro de conocimiento</span></div>
+          <h1>¿Qué caso <span>resolvemos</span> hoy?</h1>
+          <p class="lead">Artículos de ServiceNow, comunicados de Teams y correos en un solo lugar, listos mientras el usuario espera en línea.</p>
+          <form class="buscador" id="formBuscar" role="search">
+            <span id="iconoBuscar"></span>
+            <input type="text" id="consulta" placeholder="Escribe el error, el aplicativo o lo que reporta el usuario" autocomplete="off" aria-label="Buscar en SIGECON">
+            <button class="boton" type="submit">Buscar</button>
+          </form>
+          <div class="sugerencias" id="sugerencias">
+            <span>Más buscados:</span>
+            <button type="button">vpn</button>
+            <button type="button">outlook</button>
+            <button type="button">starbranch</button>
+            <button type="button">buzón lleno</button>
+            <button type="button">biometría</button>
+          </div>
+        </div>
+        <div class="orbita" id="orbita" aria-hidden="true"></div>
+      </section>
 
-    <!-- Explorar por categoría -->
-    <div class="seccion-titulo">
-      <div><h2>Explora por categoría</h2><p>Haz clic en una categoría para ver sus guías.</p></div>
-    </div>
-    <div class="categorias-grid" id="categorias"></div>
+      <!-- Indicadores -->
+      <section class="kpis" id="kpis"></section>
 
-    <!-- Filtros y resultados -->
-    <div class="seccion-titulo" id="ancla-resultados">
-      <div><h2>Guías y registros</h2><p>Filtra por fuente, categoría o empresa.</p></div>
-    </div>
-    <div class="barra-filtros">
-      <div class="pestanas" id="pestanas"></div>
-      <div class="selects">
-        <select id="filtroCategoria"><option value="">Todas las categorías</option></select>
-        <select id="filtroEmpresa"><option value="">Todas las empresas</option></select>
-        <button class="limpiar" id="limpiar" type="button">Limpiar</button>
-      </div>
-    </div>
-    <div class="resumen-resultados">
-      <h2 id="tituloResultados">Todos los registros</h2>
-      <span class="tiempo" id="tiempo"></span>
-    </div>
-    <div class="resultados" id="resultados"></div>
-  </main>
+      <!-- Registros + ranking -->
+      <section class="tablero" id="ancla-resultados">
+        <div class="panel">
+          <div class="panel-cab">
+            <div><h2 id="tituloResultados">Todos los registros</h2><p>Haz clic en un registro para ver su paso a paso.</p></div>
+            <button class="limpiar" id="limpiar">Limpiar búsqueda</button>
+          </div>
+          <div class="barra-filtros">
+            <div class="pestanas" id="pestanas"></div>
+            <div class="selects">
+              <select id="filtroCategoria" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option></select>
+              <select id="filtroEmpresa" aria-label="Filtrar por empresa"><option value="">Todas las empresas</option></select>
+            </div>
+          </div>
+          <div class="resumen-resultados"><h3 id="cuentaResultados"></h3><span class="tiempo" id="tiempo"></span></div>
+          <div class="resultados" id="resultados"></div>
+        </div>
 
-  <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento · Práctica profesional UNIMINUTO</footer>
+        <div class="lateral-der">
+          <div class="panel">
+            <div class="panel-cab"><div><h2>Ranking de categorías</h2><p>Dónde hay más conocimiento disponible</p></div></div>
+            <ol class="ranking" id="ranking"></ol>
+          </div>
+          <div class="panel">
+            <div class="panel-cab"><div><h2>Más consultados</h2><p>Artículos con más visitas en ServiceNow</p></div></div>
+            <ol class="consultados" id="consultados"></ol>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento</footer>
+  </div>
 
   <script src="js/comun.js"></script>
   <script src="js/inicio.js"></script>

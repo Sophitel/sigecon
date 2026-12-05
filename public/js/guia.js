@@ -5,8 +5,8 @@ const $ = id => document.getElementById(id);
 
 // Ruta rápida del encabezado
 $('rutaRapida').innerHTML = [
-  ['buscar', 'Busca', '#recorrido'], ['ruta', 'Sigue el paso a paso', '#pantallas'], ['ok', 'Resuelve o escala', '#etiquetas']
-].map(([ic, t, h], i) => `<a href="${h}" class="rr-item"><span class="rr-ico">${icono(ic)}</span><span><small>Paso ${i + 1}</small>${t}</span></a>`)
+  ['buscar', 'Busca', '#recorrido'], ['ruta', 'Sigue el paso a paso', '#pantallas'], ['ok', 'Resuelve o escala', '#etiquetas'], ['telefono', 'Simula una llamada', '#simulador']
+].map(([ic, t, h], i) => `<a href="${h}" class="rr-item"><span class="rr-ico">${icono(ic)}</span><span><small>${i < 3 ? 'Paso ' + (i + 1) : 'Ponte a prueba'}</small>${t}</span></a>`)
   .join('<span class="rr-sep">›</span>');
 
 // 1. Recorrido de una atención
@@ -42,27 +42,27 @@ $('probarReloj').addEventListener('click', () => {
 // 2. Pantallas con puntos explicativos (posiciones en % de la imagen)
 const PANTALLAS = [
   { id: 'buscar', tab: 'Buscar', url: '/', img: 'img/guia/buscar.jpg', puntos: [
-    [12.3, 52.7, 'Buscador', 'Escribe el error, el aplicativo o lo que dice el usuario. No importan tildes ni mayúsculas.'],
-    [8.4, 62.8, 'Búsquedas sugeridas', 'Atajos a los casos más consultados. Un clic y ves los resultados.'],
-    [8.4, 77.2, 'Resumen de la información', 'Cuántos registros hay por fuente: ServiceNow, Teams y Outlook.']] },
+    [31.64, 45.58, 'Buscador', 'Escribe el error, el aplicativo o lo que dice el usuario. No importan tildes ni mayúsculas.'],
+    [27.81, 53.66, 'Búsquedas sugeridas', 'Atajos a los casos más consultados. Un clic y ves los resultados.'],
+    [24.69, 71.51, 'Indicadores', 'Registros disponibles, solución en primer contacto, niveles y tiempo promedio de atención.']] },
   { id: 'resultados', tab: 'Resultados', url: '/?q=vpn', img: 'img/guia/resultados.jpg', puntos: [
-    [9.3, 18.7, 'Pestañas por fuente', 'Muestra solo artículos de ServiceNow, comunicados de Teams o correos.'],
-    [9.3, 27.4, 'Filtros', 'Afina por categoría o por empresa cuando hay muchos resultados.'],
-    [81.6, 39.3, 'Tiempo de búsqueda', 'Cuántos resultados hay y en cuántos milisegundos se encontraron.'],
-    [8.4, 49.7, 'Tarjeta del resultado', 'Título, resumen y palabras resaltadas. Haz clic para abrir la guía.'],
-    [28.7, 50.3, 'Etiquetas', 'Indican si se resuelve en primer contacto, el nivel y si tiene PDF.']] },
+    [26.33, 23.26, 'Pestañas por fuente', 'Muestra solo artículos de ServiceNow, comunicados de Teams o correos.'],
+    [26.33, 33.57, 'Filtros', 'Afina por categoría o por empresa cuando hay muchos resultados.'],
+    [59.28, 45.54, 'Tiempo de búsqueda', 'Cuántos resultados hay y en cuántos milisegundos se encontraron.'],
+    [25.55, 56.24, 'Tarjeta del resultado', 'Título, resumen y palabras resaltadas. Haz clic para abrir la guía.'],
+    [44.73, 74.3, 'Etiquetas', 'Indican si se resuelve en primer contacto, el nivel y si tiene PDF.']] },
   { id: 'detalle', tab: 'Guía del registro', url: '/registro.html', img: 'img/guia/detalle.jpg', puntos: [
-    [8.4, 20.8, 'Datos clave', 'Nivel, minutos de atención, categoría, número de pasos y capturas.'],
-    [10.6, 37.4, 'Diagnóstico rápido', 'Cómo lo reporta el usuario, qué preguntarle y las causas frecuentes.'],
-    [62.3, 34.5, 'Documento PDF', 'La guía completa para leer, abrir en otra pestaña o descargar.'],
-    [10.6, 70, 'Barra de avance', 'Muestra cuántos pasos llevas. Se completa al marcar todos.'],
-    [51.7, 74.4, 'Casillas', 'Marca cada paso que realizas con el usuario para no perder el hilo.'],
-    [14.8, 78.3, 'Capturas de referencia', 'Muestran dónde hacer clic. Haz clic sobre la imagen para ampliarla.']] },
+    [27.5, 20.27, 'Datos clave', 'Nivel, minutos de atención, categoría, número de pasos y capturas.'],
+    [26.8, 38.24, 'Diagnóstico rápido', 'Cómo lo reporta el usuario, qué preguntarle y las causas frecuentes.'],
+    [72.98, 35.77, 'Documento PDF', 'La guía completa para leer, abrir en otra pestaña o descargar.'],
+    [26.8, 72.38, 'Barra de avance', 'Muestra cuántos pasos llevas. Se completa al marcar todos.'],
+    [62.51, 76.18, 'Casillas', 'Marca cada paso que realizas con el usuario para no perder el hilo.'],
+    [31.09, 81.05, 'Capturas de referencia', 'Muestran dónde hacer clic. Haz clic sobre la imagen para ampliarla.']] },
   { id: 'subir', tab: 'Subir registro', url: '/subir.html', img: 'img/guia/subir.jpg', puntos: [
-    [21.8, 28.2, 'Archivo PDF', 'Arrastra el documento o haz clic para elegirlo (máximo 10 MB).'],
-    [21.8, 43.4, 'Título', 'Escríbelo como una pregunta o como el error que verá el usuario.'],
-    [21.8, 60.7, 'Palabras clave', 'Las palabras que un compañero escribiría al buscar, separadas por comas.'],
-    [21.8, 95.7, 'Guardar', 'SIGECON guarda el PDF, lee su texto y lo deja disponible para todos.']] }
+    [27.27, 29.16, 'Archivo PDF', 'Arrastra el documento o haz clic para elegirlo (máximo 10 MB).'],
+    [27.27, 43.41, 'Título', 'Escríbelo como una pregunta o como el error que verá el usuario.'],
+    [27.27, 60.11, 'Palabras clave', 'Las palabras que un compañero escribiría al buscar, separadas por comas.'],
+    [27.27, 94.0, 'Guardar', 'SIGECON guarda el PDF, lee su texto y lo deja disponible para todos.']] }
 ];
 
 let actual = 0;
@@ -139,3 +139,123 @@ const FAQ = [
   ['¿Las capturas son de la plataforma real?', 'Son capturas de referencia: muestran dónde está cada opción. Los datos que aparecen son de prueba.']
 ];
 $('faq').innerHTML = FAQ.map(([p, r]) => `<details><summary>${p}<span class="faq-mas">+</span></summary><p>${r}</p></details>`).join('');
+
+// ------------------------------------------------------------
+// Simulador de llamada: encontrar el registro en dos minutos
+// ------------------------------------------------------------
+const CASOS = [
+  { quien: 'Asesora · Oficina 0457', texto: 'Hola, estoy por fuera y la VPN se me queda en 48 % y después sale un error -455.', codigos: ['SN-017'], pista: 'Prueba con el número del error.' },
+  { quien: 'Subgerente · Oficina 0212', texto: 'Tengo varios correos en la Bandeja de salida y abajo en Outlook dice “Trabajando sin conexión”.', codigos: ['SN-010', 'SN-001'], pista: 'Busca “sin conexión”.' },
+  { quien: 'Asesor comercial · Oficina 0388', texto: 'Estaba registrando un depósito y StarBranch me sacó, dice que la sesión expiró.', codigos: ['OL-002'], pista: 'Busca “sesión expirada”.' },
+  { quien: 'Directora · Oficina 0130', texto: 'Me salió un aviso de que el buzón está lleno y ya no puedo enviar correos.', codigos: ['SN-011'], pista: 'Busca “buzón lleno”.' },
+  { quien: 'Analista · Sede administrativa', texto: 'Abro Teams y se queda en blanco, no carga nada.', codigos: ['TM-014'], pista: 'Busca “teams blanco”.' },
+  { quien: 'Asesora · Oficina 0521', texto: 'Voy a validar a un cliente en la biometría y me dice que no detecta la cámara.', codigos: ['OL-007'], pista: 'Busca “biometría cámara”.' },
+  { quien: 'Gerente · Oficina 0074', texto: 'Desde la semana pasada ya no me llegan las alertas de fraude al WhatsApp.', codigos: ['SN-014', 'OL-010'], pista: 'El aplicativo es Monitor Plus.' },
+  { quien: 'Cajero principal · Oficina 0305', texto: 'Voy a hacer el cierre del día y no me deja generar el reporte, sale un error.', codigos: ['OL-014'], pista: 'Busca “reporte cierre”.' },
+  { quien: 'Asesor · Oficina 0619', texto: 'Necesito imprimir un certificado bancario para un cliente y no sale por la impresora.', codigos: ['OL-013'], pista: 'Busca “certificado imprimir”.' },
+  { quien: 'Asesora nueva · Oficina 0457', texto: 'Me piden un código de token para la VPN y no sé cómo instalar la aplicación en el celular.', codigos: ['SN-016'], pista: 'Busca “token”.' }
+];
+const sim = {
+  el: $('simulador'), arco: $('simArco'), L: 2 * Math.PI * 54, reloj: null, restante: 120, caso: null, inicio: 0,
+  atendidas: 0, mejor: null, usados: []
+};
+$('simIconoTel').innerHTML = icono('telefono');
+$('simLupa').innerHTML = icono('buscar');
+sim.arco.style.strokeDasharray = sim.L;
+const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+
+function simEstado(e) { sim.el.dataset.estado = e; }
+function simPintarReloj() {
+  $('simTiempo').textContent = mmss(sim.restante);
+  sim.arco.style.strokeDashoffset = sim.L * (1 - sim.restante / 120);
+  sim.arco.classList.toggle('alerta', sim.restante <= 30);
+}
+function simNuevoCaso() {
+  if (sim.usados.length === CASOS.length) sim.usados = [];
+  const libres = CASOS.filter(c => !sim.usados.includes(c));
+  sim.caso = libres[Math.floor(Math.random() * libres.length)];
+  sim.usados.push(sim.caso);
+  $('simQuien').textContent = sim.caso.quien;
+}
+function simContestar() {
+  if (sim.el.dataset.estado === 'activa') return simColgar();
+  clearInterval(sim.reloj);
+  if (!sim.caso || sim.el.dataset.estado !== 'espera') simNuevoCaso();
+  simEstado('activa');
+  $('simEstado').textContent = 'En llamada';
+  $('simContestar').textContent = 'Colgar';
+  $('simCaso').innerHTML = `<small>El usuario dice</small>“${esc(sim.caso.texto)}”`;
+  $('simFinal').className = 'sim-final';
+  $('simAviso').textContent = '';
+  $('simResultados').innerHTML = '';
+  const input = $('simConsulta');
+  input.disabled = false; input.value = ''; input.focus();
+  sim.restante = 120; sim.inicio = Date.now(); simPintarReloj();
+  sim.reloj = setInterval(() => {
+    sim.restante = Math.max(0, 120 - Math.floor((Date.now() - sim.inicio) / 1000));
+    simPintarReloj();
+    if (sim.restante === 90 || sim.restante === 45) { $('simAviso').className = 'sim-aviso pista'; $('simAviso').textContent = 'Pista: ' + sim.caso.pista; }
+    if (sim.restante === 0) simTerminar(false);
+  }, 250);
+}
+function simColgar() {
+  clearInterval(sim.reloj);
+  simEstado('espera'); simNuevoCaso();
+  $('simEstado').textContent = 'Llamada entrante';
+  $('simContestar').textContent = 'Contestar llamada';
+  $('simConsulta').disabled = true;
+  $('simCaso').textContent = 'Presiona “Contestar llamada” para escuchar el caso del usuario.';
+  $('simResultados').innerHTML = ''; $('simAviso').textContent = '';
+  sim.restante = 120; simPintarReloj();
+}
+let simPausa;
+$('simConsulta').addEventListener('input', () => {
+  clearTimeout(simPausa);
+  simPausa = setTimeout(async () => {
+    const q = $('simConsulta').value.trim();
+    if (!q) { $('simResultados').innerHTML = ''; return; }
+    const datos = await api('/api/registros?q=' + encodeURIComponent(q));
+    $('simResultados').innerHTML = datos.resultados.slice(0, 5).map(r =>
+      `<button class="sim-res" data-codigo="${esc(r.codigo)}" data-id="${r.id}"><span class="codigo">${esc(r.codigo)}</span><span>${resaltar(r.titulo, q)}</span></button>`).join('')
+      || '<div class="sim-aviso">Sin resultados. Prueba con otras palabras.</div>';
+    document.querySelectorAll('.sim-res').forEach(b => b.addEventListener('click', () => simElegir(b)));
+  }, 220);
+});
+function simElegir(b) {
+  if (sim.el.dataset.estado !== 'activa') return;
+  if (sim.caso.codigos.includes(b.dataset.codigo)) return simTerminar(true, b.dataset.id);
+  b.classList.remove('mal'); void b.offsetWidth; b.classList.add('mal');
+  $('simAviso').className = 'sim-aviso';
+  $('simAviso').textContent = 'Ese registro no corresponde a este caso. Lee de nuevo lo que dice el usuario.';
+}
+const estrella = (llena, i) => `<svg viewBox="0 0 24 24" style="animation-delay:${.15 + i * .12}s"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2 6.4 20.2l1.1-6.3-4.6-4.4 6.3-.9z" fill="${llena ? 'url(#gEst)' : 'rgba(255,255,255,.12)'}"/></svg>`;
+function simTerminar(exito, id) {
+  clearInterval(sim.reloj);
+  simEstado('fin');
+  $('simConsulta').disabled = true;
+  $('simEstado').textContent = exito ? 'Caso resuelto' : 'Tiempo cumplido';
+  $('simContestar').textContent = 'Siguiente llamada';
+  const usado = 120 - sim.restante;
+  const final = $('simFinal');
+  if (exito) {
+    sim.atendidas++;
+    if (sim.mejor === null || usado < sim.mejor) sim.mejor = usado;
+    $('simAtendidas').textContent = sim.atendidas;
+    $('simMejor').textContent = mmss(sim.mejor);
+    const n = usado <= 30 ? 3 : usado <= 75 ? 2 : 1;
+    const confeti = Array.from({ length: 36 }, (_, i) => `<i class="confeti" style="left:${Math.random() * 100}%;background:${['#7fd8ff', '#a98bff', '#5b4fe9', '#5ef0b2', '#ffffff'][i % 5]};--d:${1.4 + Math.random() * 1.4}s;--r:${Math.random() * 720 - 360}deg;animation-delay:${Math.random() * .4}s"></i>`).join('');
+    final.innerHTML = `${confeti}<div class="sello">${icono('ok')}</div><h3>¡Lo encontraste en ${mmss(usado)}!</h3>
+      <svg width="0" height="0"><defs><linearGradient id="gEst" x1="0" x2="1"><stop offset="0" stop-color="#7fd8ff"/><stop offset="1" stop-color="#c3a8ff"/></linearGradient></defs></svg>
+      <div class="estrellas">${[0, 1, 2].map(i => estrella(i < n, i)).join('')}</div>
+      <p>${n === 3 ? 'Excelente: te sobró tiempo para seguir el paso a paso con el usuario.' : n === 2 ? 'Muy bien: encontraste la solución dentro de los dos minutos.' : 'Lo lograste. Con palabras más precisas lo encontrarás aún más rápido.'}</p>
+      <div class="acciones"><a class="boton" href="registro.html?id=${id}">Abrir la guía del registro</a><button class="boton secundario" id="simOtra">Siguiente llamada</button></div>`;
+  } else {
+    final.innerHTML = `<div class="sello tarde">${icono('reloj')}</div><h3>Se cumplieron los dos minutos</h3>
+      <p>Retoma al usuario y cuéntale que sigues validando. El registro correcto era <strong>${esc(sim.caso.codigos[0])}</strong>. ${esc(sim.caso.pista)}</p>
+      <div class="acciones"><button class="boton" id="simOtra">Intentar otra llamada</button></div>`;
+  }
+  final.classList.add('visible');
+  $('simOtra').addEventListener('click', simColgar);
+}
+$('simContestar').addEventListener('click', () => sim.el.dataset.estado === 'fin' ? simColgar() : simContestar());
+simNuevoCaso(); simPintarReloj();

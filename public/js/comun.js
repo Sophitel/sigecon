@@ -74,7 +74,13 @@ const TRAZOS = {
   ruta: '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
   etiqueta: '<path d="M20 12 12 20 3 11V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
   bandeja: '<path d="M3 13h5l1.5 3h5L16 13h5"/><path d="M5 5h14l2 8v6H3v-6z"/>',
-  rayo: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'
+  rayo: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+  inicio: '<rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/>',
+  subir: '<path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>',
+  ojo: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  telefono: '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2z"/>',
+  flecha: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  calendario: '<rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/>'
 };
 function icono(nombre, clase = 'ic') {
   return `<svg class="${clase}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TRAZOS[nombre] || TRAZOS.archivo}</svg>`;
@@ -82,9 +88,9 @@ function icono(nombre, clase = 'ic') {
 
 // Colores e íconos por fuente de información
 const FUENTES = {
-  ServiceNow: { color: '#1f5fae', icono: 'libro', nombre: 'ServiceNow', texto: 'Artículos de ServiceNow' },
-  Teams: { color: '#5b5fc7', icono: 'mensaje', nombre: 'Teams', texto: 'Comunicados de Teams' },
-  Outlook: { color: '#0b7a8a', icono: 'correo', nombre: 'Outlook', texto: 'Correos de Outlook' },
+  ServiceNow: { color: '#3f6df0', icono: 'libro', nombre: 'ServiceNow', texto: 'Artículos de ServiceNow' },
+  Teams: { color: '#7b4ff0', icono: 'mensaje', nombre: 'Teams', texto: 'Comunicados de Teams' },
+  Outlook: { color: '#129fc4', icono: 'correo', nombre: 'Outlook', texto: 'Correos de Outlook' },
   Otra: { color: '#64748b', icono: 'archivo', nombre: 'Otra', texto: 'Otros documentos' }
 };
 const colorFuente = f => (FUENTES[f] || FUENTES.Otra).color;
@@ -92,17 +98,72 @@ const iconoFuente = f => icono((FUENTES[f] || FUENTES.Otra).icono);
 
 // Íconos y colores por categoría
 const CATEGORIAS = {
-  'Aplicaciones de Negocio': ['maletin', '#1f5fae'],
-  'Aplicaciones de Ofimática y Colaboración': ['usuarios', '#4f5bbd'],
-  'Ofimática': ['grafico', '#0b7a8a'],
-  'Procesos de Mesa de Ayuda': ['diadema', '#9a3d6b'],
-  'Accesos y Seguridad': ['escudo', '#b42318'],
-  'Hardware': ['monitor', '#b45309'],
-  'Red': ['red', '#15803d'],
-  'Software': ['paquete', '#4338ca'],
-  'Sistema Operativo': ['portatil', '#0369a1'],
-  'Mobiles': ['celular', '#7e22ce']
+  'Aplicaciones de Negocio': ['maletin', '#5b4fe9'],
+  'Aplicaciones de Ofimática y Colaboración': ['usuarios', '#3f8ef0'],
+  'Ofimática': ['grafico', '#129fc4'],
+  'Procesos de Mesa de Ayuda': ['diadema', '#a855f7'],
+  'Accesos y Seguridad': ['escudo', '#d0457f'],
+  'Hardware': ['monitor', '#e0802c'],
+  'Red': ['red', '#14a37f'],
+  'Software': ['paquete', '#6d4cf5'],
+  'Sistema Operativo': ['portatil', '#2b9be0'],
+  'Mobiles': ['celular', '#9d4edd']
 };
 const infoCategoria = c => { const [i, col] = CATEGORIAS[c] || ['carpeta', '#475569']; return [icono(i), col]; };
 
 const ICONO_BUSCAR = icono('buscar');
+
+// ------------------------------------------------------------
+// Logo de SIGECON: celda hexagonal con una ruta en forma de S
+// que conecta dos nodos de conocimiento
+// ------------------------------------------------------------
+let contadorLogo = 0;
+function logoSIGECON(tam = 40) {
+  const g = 'lg' + (++contadorLogo);
+  return `<svg viewBox="0 0 40 40" width="${tam}" height="${tam}" aria-hidden="true">
+    <defs><linearGradient id="${g}" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6fd6ff"/><stop offset=".45" stop-color="#6c56f5"/><stop offset="1" stop-color="#2a1c86"/></linearGradient></defs>
+    <path d="M20 2.6 35.2 11.3v17.4L20 37.4 4.8 28.7V11.3z" fill="url(#${g})" stroke="url(#${g})" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M20 2.6 35.2 11.3 20 20 4.8 11.3z" fill="#fff" opacity=".12"/>
+    <path d="M25.6 13.4h-7.9a3.65 3.65 0 0 0 0 7.3h4.6a3.65 3.65 0 0 1 0 7.3h-7.9" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round"/>
+    <circle cx="26.3" cy="13.4" r="2.5" fill="#fff"/><circle cx="13.7" cy="28" r="2.5" fill="#fff"/>
+    <circle cx="20" cy="20.7" r="1.3" fill="#bdf0ff"/>
+  </svg>`;
+}
+
+// Monta el menú lateral y la barra superior en todas las páginas
+function montarMarco() {
+  const pagina = document.body.dataset.pagina || '';
+  const titulos = { inicio: 'Inicio', registro: 'Registro', subir: 'Subir registro', guia: 'Guía de uso' };
+  const item = (href, ic, texto, clave) => `<a class="nav-item${clave === pagina ? ' activo' : ''}" href="${href}">${icono(ic)}<span>${texto}</span></a>`;
+  const fuente = (f) => `<a class="nav-item nav-fuente" href="index.html?fuente=${f}"><span class="pt" style="background:${colorFuente(f)}"></span><span>${FUENTES[f].nombre}</span><span class="n" data-fuente-n="${f}"></span></a>`;
+  const lateral = document.getElementById('lateral');
+  if (lateral) lateral.innerHTML = `
+    <a class="marca" href="index.html">${logoSIGECON(40)}<div><strong>SIGECON</strong><small>Gestión del conocimiento</small></div></a>
+    <div class="nav-titulo">Menú</div>
+    ${item('index.html', 'inicio', 'Inicio', 'inicio')}
+    ${item('subir.html', 'subir', 'Subir registro', 'subir')}
+    ${item('guia.html', 'libro', 'Guía de uso', 'guia')}
+    <div class="nav-titulo">Fuentes</div>
+    ${fuente('ServiceNow')}${fuente('Teams')}${fuente('Outlook')}
+    <div class="lateral-pie"><div class="mini-reloj">
+      <svg class="anillo" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="4"/>
+      <circle cx="22" cy="22" r="18" fill="none" stroke="url(#gAnillo)" stroke-width="4" stroke-linecap="round" stroke-dasharray="113" stroke-dashoffset="28" transform="rotate(-90 22 22)"/>
+      <defs><linearGradient id="gAnillo"><stop offset="0" stop-color="#6fd6ff"/><stop offset="1" stop-color="#a98bff"/></linearGradient></defs>
+      <text x="22" y="26" text-anchor="middle" fill="#fff" font-size="11" font-weight="700" font-family="Sora">2:00</text></svg>
+      <div><strong>Dos minutos</strong><p>Tiempo de espera en línea para consultar.</p></div></div></div>`;
+  const superior = document.getElementById('superior');
+  if (superior) {
+    const hoy = new Date().toLocaleDateString('es-CO', { weekday: 'long', day: 'numeric', month: 'long' });
+    superior.innerHTML = `
+      <div class="ruta-pag">SIGECON /<b>${titulos[pagina] || ''}</b></div>
+      ${pagina === 'inicio' ? '<div style="margin-left:auto"></div>' : `<form class="busqueda-sup" action="index.html">${icono('buscar')}<input type="search" name="q" placeholder="Buscar en SIGECON" aria-label="Buscar en SIGECON"><kbd>Enter</kbd></form>`}
+      <span class="fecha-sup">${icono('calendario')} ${hoy.charAt(0).toUpperCase() + hoy.slice(1)}</span>
+      <div class="perfil"><div class="avatar">MA</div><div><strong>Mesa de Ayuda</strong><small>Analista</small></div></div>`;
+  }
+  // Cantidad de registros por fuente en el menú
+  if (lateral) api('/api/filtros').then(f => f.fuentes.forEach(x => {
+    const el = lateral.querySelector(`[data-fuente-n="${x.valor}"]`); if (el) el.textContent = x.total;
+  })).catch(() => {});
+}
+montarMarco();
