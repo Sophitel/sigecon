@@ -30,8 +30,8 @@ app.use(express.json());
 // Si la variable CARGA_AUTOMATICA vale "si", al iniciar se agregan los
 // registros de la matriz que todavía no estén en la base de datos.
 if (process.env.CARGA_AUTOMATICA === 'si') {
-  const { agregados, conPDF } = await cargarRegistrosIniciales(CARPETA_UPLOADS);
-  if (agregados || conPDF) console.log(`Carga inicial: ${agregados} registros agregados, ${conPDF} documentos PDF adjuntados.`);
+  const { agregados, actualizados, conPDF } = await cargarRegistrosIniciales(CARPETA_UPLOADS);
+  console.log(`Carga inicial: ${agregados} registros agregados, ${actualizados} actualizados, ${conPDF} documentos PDF adjuntados.`);
 }
 
 // ---------- Acceso con usuario y contraseña ----------
@@ -130,6 +130,8 @@ app.get('/api/registros/:id', (req, res) => {
   if (!registro) return res.status(404).json({ error: 'El registro no existe.' });
   delete registro.texto_busqueda;
   try { registro.pasos = registro.pasos ? JSON.parse(registro.pasos) : []; } catch { registro.pasos = []; }
+  try { registro.detalle = registro.detalle ? JSON.parse(registro.detalle) : null; } catch { registro.detalle = null; }
+  delete registro.texto_pdf;
   res.json(registro);
 });
 

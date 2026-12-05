@@ -8,5 +8,5 @@
 import path from 'node:path';
 import { cargarRegistrosIniciales, CARPETA_DATOS } from './db.js';
 
-const { agregados, conPDF } = await cargarRegistrosIniciales(path.join(CARPETA_DATOS, 'uploads'));
-console.log(`Carga inicial terminada: ${agregados} registros agregados, ${conPDF} documentos PDF adjuntados.`);
+const { agregados, actualizados, conPDF } = await cargarRegistrosIniciales(path.join(CARPETA_DATOS, 'uploads'));
+console.log(`Carga inicial terminada: ${agregados} registros agregados, ${actualizados} actualizados, ${conPDF} documentos PDF adjuntados.`);

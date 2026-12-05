@@ -47,12 +47,21 @@ db.exec(`
     tiempo_estimado   INTEGER,              -- Minutos aproximados de atención
     nivel             TEXT,                 -- Básico, Intermedio o Avanzado
     primer_contacto   INTEGER,              -- 1 = se resuelve en primer contacto, 0 = requiere escalamiento
+    detalle           TEXT,                 -- Síntomas, preguntas, causas, guion y capturas (JSON)
     creado_en         TEXT DEFAULT (datetime('now','localtime'))
   );
 `);
 // Si la base de datos se creó con una versión anterior, agrega las columnas nuevas
-for (const [col, tipo] of [['pasos','TEXT'],['importante','TEXT'],['tiempo_estimado','INTEGER'],['nivel','TEXT'],['primer_contacto','INTEGER']]) {
+for (const [col, tipo] of [['pasos','TEXT'],['importante','TEXT'],['tiempo_estimado','INTEGER'],['nivel','TEXT'],['primer_contacto','INTEGER'],['detalle','TEXT']]) {
   try { db.exec(`ALTER TABLE registros ADD COLUMN ${col} ${tipo}`); } catch { /* ya existe */ }
+}
+
+// Convierte el contenido ampliado (síntomas, preguntas, causas...) en texto para buscar
+function textoDetalle(d) {
+  if (!d) return '';
+  if (typeof d === 'string') { try { d = JSON.parse(d); } catch { return ''; } }
+  return [d.sintomas, d.preguntas, d.causas, d.registrar, d.guion, d.verificacion,
+    (d.capturas || []).map(c => c.pie)].flat().filter(Boolean).join(' ');
 }
 
 // Une todos los campos de un registro en un solo texto normalizado.
@@ -61,25 +70,39 @@ export function construirTextoBusqueda(r) {
   return normalizar([
     r.codigo, r.titulo, r.categoria, r.subcategoria, r.empresa, r.descripcion,
     r.solucion, r.precauciones, r.escalamiento, r.palabras_clave, r.autor, r.texto_pdf,
-    Array.isArray(r.pasos) ? r.pasos.join(' ') : r.pasos, r.importante
+    Array.isArray(r.pasos) ? r.pasos.join(' ') : r.pasos, r.importante,
+    textoDetalle(r.detalle)
   ].filter(Boolean).join(' '));
 }
 
 const CAMPOS = ['codigo', 'fuente', 'tipo', 'titulo', 'categoria', 'subcategoria', 'empresa',
   'descripcion', 'solucion', 'precauciones', 'escalamiento', 'autor', 'fecha', 'palabras_clave',
   'base_conocimiento', 'visualizaciones', 'archivo_pdf', 'nombre_original', 'texto_pdf',
-  'pasos', 'importante', 'tiempo_estimado', 'nivel', 'primer_contacto'];
+  'pasos', 'importante', 'tiempo_estimado', 'nivel', 'primer_contacto', 'detalle'];
 
 const insertar = db.prepare(`
   INSERT INTO registros (${CAMPOS.join(', ')}, texto_busqueda)
   VALUES (${CAMPOS.map(c => ':' + c).join(', ')}, :texto_busqueda)
 `);
 
+// Actualiza un registro existente con nuevos datos
+function actualizarRegistro(id, r) {
+  const datos = {};
+  for (const c of CAMPOS) datos[c] = r[c] ?? null;
+  if (Array.isArray(datos.pasos)) datos.pasos = JSON.stringify(datos.pasos);
+  if (datos.detalle && typeof datos.detalle === 'object') datos.detalle = JSON.stringify(datos.detalle);
+  if (typeof datos.primer_contacto === 'boolean') datos.primer_contacto = datos.primer_contacto ? 1 : 0;
+  datos.texto_busqueda = construirTextoBusqueda(r);
+  datos.id = id;
+  db.prepare(`UPDATE registros SET ${CAMPOS.map(c => `${c} = :${c}`).join(', ')}, texto_busqueda = :texto_busqueda WHERE id = :id`).run(datos);
+}
+
 // Inserta un registro nuevo y devuelve su id
 export function insertarRegistro(r) {
   const datos = {};
   for (const c of CAMPOS) datos[c] = r[c] ?? null;
   if (Array.isArray(datos.pasos)) datos.pasos = JSON.stringify(datos.pasos);
+  if (datos.detalle && typeof datos.detalle === 'object') datos.detalle = JSON.stringify(datos.detalle);
   if (typeof datos.primer_contacto === 'boolean') datos.primer_contacto = datos.primer_contacto ? 1 : 0;
   datos.texto_busqueda = construirTextoBusqueda(r);
   return Number(insertar.run(datos).lastInsertRowid);
@@ -93,9 +116,8 @@ export async function cargarRegistrosIniciales(carpetaUploads) {
   const { extraerTextoPDF } = await import('./utils/pdf.js');
   const iniciales = JSON.parse(readFileSync(new URL('./data/registros_iniciales.json', import.meta.url), 'utf-8'));
   const buscar = db.prepare('SELECT id, archivo_pdf FROM registros WHERE codigo = ?');
-  const adjuntar = db.prepare('UPDATE registros SET archivo_pdf = ?, nombre_original = ?, texto_pdf = ?, texto_busqueda = ? WHERE id = ?');
   mkdirSync(carpetaUploads, { recursive: true });
-  let agregados = 0, conPDF = 0;
+  let agregados = 0, actualizados = 0, conPDF = 0;
   for (const r of iniciales) {
     // Documento PDF del registro (si existe)
     const origen = fileURLToPath(new URL(`./data/pdfs/${r.codigo}.pdf`, import.meta.url));
@@ -112,14 +134,13 @@ export async function cargarRegistrosIniciales(carpetaUploads) {
     if (!existente) {
       insertarRegistro({ ...r, ...(pdf || {}) });
       agregados++; if (pdf) conPDF++;
-    } else if (!existente.archivo_pdf && pdf) {
-      // Registro cargado antes sin PDF: se le adjunta su documento
-      adjuntar.run(pdf.archivo_pdf, pdf.nombre_original, pdf.texto_pdf,
-        construirTextoBusqueda({ ...r, texto_pdf: pdf.texto_pdf }), existente.id);
-      conPDF++;
+    } else {
+      // Registro inicial que ya existe: se actualiza con la versión más reciente de la matriz
+      actualizarRegistro(existente.id, { ...r, ...(pdf || {}) });
+      actualizados++; if (pdf) conPDF++;
     }
   }
-  return { agregados, conPDF };
+  return { agregados, actualizados, conPDF };
 }
 
 export default db;

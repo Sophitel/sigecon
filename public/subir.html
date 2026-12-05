@@ -14,15 +14,15 @@
         <div class="logo-texto"><strong>SIGECON</strong><span>Centro de conocimiento · Mesa de Ayuda</span></div>
       </a>
       <nav class="menu">
-        <a href="index.html">🏠 <span>Inicio</span></a>
-        <a href="subir.html" class="activo">⬆️ <span>Subir registro</span></a>
-        <a href="guia.html">📘 <span>Guía de uso</span></a>
+        <a href="index.html"><span>Inicio</span></a>
+        <a href="subir.html" class="activo"><span>Subir registro</span></a>
+        <a href="guia.html"><span>Guía de uso</span></a>
       </nav>
     </div>
   </header>
 
-  <section class="pagina-hero"><div class="burbuja b1"></div><div class="burbuja b2"></div>
-    <div class="contenedor"><div class="etiqueta-hero"><i></i> SIGECON</div><h1>Comparte conocimiento con tu equipo</h1><p>Sube un artículo, comunicado o correo en PDF y quedará disponible para todos los analistas.</p></div></section>
+  <section class="pagina-hero">
+    <div class="contenedor"><div class="etiqueta-hero">SIGECON</div><h1>Comparte conocimiento con tu equipo</h1><p>Sube un artículo, comunicado o correo en PDF y quedará disponible para todos los analistas.</p></div></section>
 
   <main class="contenedor">
     <!-- Formulario de carga -->
@@ -33,7 +33,7 @@
       <div class="campo completo">
         <label>Archivo PDF <span class="obligatorio">*</span></label>
         <div class="zona-archivo" id="zona">
-          <div class="nube">📄</div><div><strong>Haz clic para seleccionar</strong> o arrastra aquí el archivo PDF</div>
+          <div class="nube" id="iconoNube"></div><div><strong>Haz clic para seleccionar</strong> o arrastra aquí el archivo PDF</div>
           <small>Solo archivos PDF, máximo 10 MB</small>
           <div class="nombre-archivo" id="nombreArchivo"></div>
         </div>
@@ -119,6 +119,7 @@
   <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento · Práctica profesional UNIMINUTO</footer>
 
   <script src="js/comun.js"></script>
+  <script>document.getElementById("iconoNube").innerHTML = icono("archivo");</script>
   <script src="js/subir.js"></script>
 </body>
 </html>

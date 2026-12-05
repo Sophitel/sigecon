@@ -29,13 +29,13 @@ async function cargarFiltros() {
 
   // Tarjetas de estadísticas
   const tarjetas = [
-    { n: f.total, t: 'Registros disponibles', i: '🗂️', c: 'linear-gradient(135deg,#2563eb,#6d5ce8)' },
-    { n: porFuente.ServiceNow || 0, t: FUENTES.ServiceNow.texto, i: FUENTES.ServiceNow.icono, c: FUENTES.ServiceNow.color },
-    { n: porFuente.Teams || 0, t: FUENTES.Teams.texto, i: FUENTES.Teams.icono, c: FUENTES.Teams.color },
-    { n: porFuente.Outlook || 0, t: FUENTES.Outlook.texto, i: FUENTES.Outlook.icono, c: FUENTES.Outlook.color }
+    { n: f.total, t: 'Registros disponibles', i: icono('capas'), c: '#0f2a4a' },
+    { n: porFuente.ServiceNow || 0, t: FUENTES.ServiceNow.texto, i: iconoFuente('ServiceNow'), c: FUENTES.ServiceNow.color },
+    { n: porFuente.Teams || 0, t: FUENTES.Teams.texto, i: iconoFuente('Teams'), c: FUENTES.Teams.color },
+    { n: porFuente.Outlook || 0, t: FUENTES.Outlook.texto, i: iconoFuente('Outlook'), c: FUENTES.Outlook.color }
   ];
   $('estadisticas').innerHTML = tarjetas.map(x => `
-    <div class="estadistica"><div class="ico" style="background:${x.c}">${x.i}</div>
+    <div class="estadistica"><div class="ico" style="background:${x.c}14;color:${x.c}">${x.i}</div>
       <div><div class="numero" data-valor="${x.n}">0</div><div class="leyenda">${x.t}</div></div></div>`).join('');
   document.querySelectorAll('.estadistica .numero').forEach(el => contar(el, Number(el.dataset.valor)));
 
@@ -84,15 +84,15 @@ async function buscar() {
 
   const hayFiltro = parametros.get('q') || fuenteActiva || filtroCategoria.value || filtroEmpresa.value;
   $('tituloResultados').textContent = hayFiltro ? `${datos.total} resultado${datos.total === 1 ? '' : 's'}` : 'Todos los registros';
-  $('tiempo').innerHTML = `⚡ Búsqueda realizada en <strong>${ms} ms</strong>`;
+  $('tiempo').innerHTML = `${icono('reloj')} Búsqueda realizada en <strong>${ms} ms</strong>`;
 
   if (!totalRegistros) {
-    $('resultados').innerHTML = `<div class="vacio"><div class="grande">📭</div><strong>Aún no hay registros en SIGECON</strong>
+    $('resultados').innerHTML = `<div class="vacio"><div class="grande">${icono('bandeja')}</div><strong>Aún no hay registros en SIGECON</strong>
       Cuando se carguen los artículos, comunicados y correos, aparecerán aquí.<br><br><a class="boton" href="subir.html">Subir el primer registro</a></div>`;
     return;
   }
   if (!datos.total) {
-    $('resultados').innerHTML = `<div class="vacio"><div class="grande">🔎</div><strong>No se encontraron resultados</strong>
+    $('resultados').innerHTML = `<div class="vacio"><div class="grande">${icono('buscar')}</div><strong>No se encontraron resultados</strong>
       Intenta con otras palabras clave o quita algunos filtros.</div>`;
     return;
   }
@@ -101,20 +101,20 @@ async function buscar() {
   $('resultados').innerHTML = datos.resultados.map((r, i) => `
     <a class="resultado" style="--c:${colorFuente(r.fuente)};animation-delay:${Math.min(i, 12) * 35}ms" href="registro.html?id=${r.id}&q=${encodeURIComponent(q)}">
       <div class="fila-insignias">
-        <span class="insignia ${esc(r.fuente)}">${(FUENTES[r.fuente] || FUENTES.Otra).icono} ${esc(r.fuente)}</span>
+        <span class="insignia ${esc(r.fuente)}">${esc(r.fuente)}</span>
         <span class="codigo">${esc(r.codigo)}</span>
         ${r.nivel ? `<span class="insignia nivel-${esc(r.nivel)}">${esc(r.nivel)}</span>` : ''}
-        ${r.primer_contacto === 1 ? '<span class="insignia pc">✅ Primer contacto</span>' : r.primer_contacto === 0 ? '<span class="insignia esc">↗ Escalamiento</span>' : ''}
+        ${r.primer_contacto === 1 ? '<span class="insignia pc">Primer contacto</span>' : r.primer_contacto === 0 ? '<span class="insignia esc">Escalamiento</span>' : ''}
         ${r.archivo_pdf ? '<span class="insignia pdf">PDF</span>' : ''}
-        ${r.coincide_en_pdf ? '<span class="insignia suave">🔍 En el PDF</span>' : ''}
+        ${r.coincide_en_pdf ? '<span class="insignia suave">Coincide en el PDF</span>' : ''}
       </div>
       <h3>${resaltar(r.titulo, q)}</h3>
-      <div class="ruta">${infoCategoria(r.categoria)[0]} ${esc(r.categoria)}${r.subcategoria ? ' › ' + esc(r.subcategoria) : ''}</div>
+      <div class="ruta">${esc(r.categoria)}${r.subcategoria ? ' › ' + esc(r.subcategoria) : ''}</div>
       ${r.descripcion ? `<p>${resaltar(r.descripcion, q)}</p>` : ''}
       <div class="pie-card">
         <div class="etiquetas">${(r.palabras_clave || '').split(',').map(p => p.trim()).filter(Boolean).slice(0, 4)
           .map(p => `<span class="etiqueta">${resaltar(p, q)}</span>`).join('')}</div>
-        <span class="ver">${r.tiempo_estimado ? `⏱ ${r.tiempo_estimado} min · ` : ''}Ver guía →</span>
+        <span class="ver">${r.tiempo_estimado ? `${r.tiempo_estimado} min · ` : ''}Ver guía →</span>
       </div>
     </a>`).join('');
 }

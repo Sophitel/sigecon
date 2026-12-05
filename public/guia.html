@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SIGECON | Guía rápida de uso</title>
+  <title>SIGECON | Guía de uso</title>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -14,42 +14,84 @@
         <div class="logo-texto"><strong>SIGECON</strong><span>Centro de conocimiento · Mesa de Ayuda</span></div>
       </a>
       <nav class="menu">
-        <a href="index.html">🏠 <span>Inicio</span></a>
-        <a href="subir.html">⬆️ <span>Subir registro</span></a>
-        <a href="guia.html" class="activo">📘 <span>Guía de uso</span></a>
+        <a href="index.html"><span>Inicio</span></a>
+        <a href="subir.html"><span>Subir registro</span></a>
+        <a href="guia.html" class="activo"><span>Guía de uso</span></a>
       </nav>
     </div>
   </header>
 
-  <section class="pagina-hero"><div class="burbuja b1"></div><div class="burbuja b2"></div>
-    <div class="contenedor"><div class="etiqueta-hero"><i></i> SIGECON</div><h1>Guía rápida de uso</h1><p>Aprende a buscar información y a subir nuevos registros en SIGECON.</p></div></section>
+  <section class="pagina-hero guia-hero">
+    <div class="contenedor">
+      <div class="etiqueta-hero">Guía de uso</div>
+      <h1>Encuentra la solución mientras el usuario espera en línea</h1>
+      <p>En esta guía aprendes a buscar, a seguir el paso a paso de cada registro y a subir información nueva a SIGECON.</p>
+      <div class="ruta-rapida" id="rutaRapida"></div>
+    </div>
+  </section>
 
-  <main class="contenedor">
-    <article class="panel guia">
-      <p>SIGECON reúne en un solo lugar los artículos de conocimiento de ServiceNow, los comunicados de Teams y los correos que usa la Mesa de Ayuda, para encontrar la información de un caso en pocos segundos.</p>
+  <main class="contenedor guia-v2">
 
-      <h2>Buscar información</h2>
-      <div class="paso"><div class="numero">1</div><div><strong>Escribe palabras clave en el buscador</strong><p>Por ejemplo: <em>vpn error 455</em>, <em>outlook buzón lleno</em> o <em>starbranch</em>. No importan las mayúsculas ni las tildes. Los resultados aparecen mientras escribes.</p></div></div>
-      <div class="paso"><div class="numero">2</div><div><strong>Usa los filtros si hay muchos resultados</strong><p>Filtra por fuente (ServiceNow, Teams u Outlook), por categoría o por empresa. También puedes hacer clic en una categoría de la lista “Explorar por categoría”.</p></div></div>
-      <div class="paso"><div class="numero">3</div><div><strong>Abre el registro</strong><p>Haz clic en un resultado para ver la descripción, la solución, el grupo de escalamiento y el documento PDF, si lo tiene. Las palabras buscadas aparecen resaltadas.</p></div></div>
-      <div class="paso"><div class="numero">4</div><div><strong>Sigue la guía interactiva</strong><p>Cada registro trae un paso a paso. Marca cada paso a medida que lo realizas y la barra de progreso te muestra cuánto falta. La guía indica si el caso se resuelve en primer contacto o si requiere escalamiento, y a qué grupo escalar.</p></div></div>
-      <div class="paso"><div class="numero">5</div><div><strong>Si no encuentras resultados</strong><p>Prueba con menos palabras o con sinónimos, o quita los filtros con el botón “Limpiar búsqueda”.</p></div></div>
+    <!-- 1. Recorrido de una atención -->
+    <section class="g-seccion g-flujo" id="recorrido">
+      <div class="g-titulo"><span class="g-num">01</span><div><h2>Así se usa SIGECON en una atención</h2><p>El recorrido completo, desde que el usuario reporta hasta que se cierra el caso.</p></div></div>
+      <div class="flujo" id="flujo"></div>
+      <div class="reloj-card">
+        <div class="reloj" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="pista"/><circle cx="60" cy="60" r="52" class="avance" id="arco"/></svg><div class="reloj-txt"><strong id="relojTxt">2:00</strong><span>en línea</span></div></div>
+        <div>
+          <h3>La regla de los dos minutos</h3>
+          <p>Cuando necesites consultar, pide al usuario <strong>exactamente dos minutos</strong> de espera en línea. SIGECON responde en milisegundos, así que el tiempo se usa en leer la guía, no en buscarla.</p>
+          <button class="boton secundario" id="probarReloj">Ver cómo corre el tiempo</button>
+        </div>
+      </div>
+    </section>
 
-      <h2>Subir un registro nuevo</h2>
-      <div class="paso"><div class="numero">1</div><div><strong>Entra a “Subir registro”</strong><p>Desde el menú superior.</p></div></div>
-      <div class="paso"><div class="numero">2</div><div><strong>Selecciona el archivo PDF</strong><p>Haz clic en el recuadro o arrastra el archivo. Debe ser un PDF de máximo 10 MB.</p></div></div>
-      <div class="paso"><div class="numero">3</div><div><strong>Diligencia los datos</strong><p>Título, fuente, categoría y palabras clave son obligatorios. Usa palabras clave que un analista escribiría al buscar, separadas por comas.</p></div></div>
-      <div class="paso"><div class="numero">4</div><div><strong>Guarda el registro</strong><p>SIGECON guarda el PDF, lee su texto para que también se pueda buscar dentro del documento y lo deja disponible para todos los usuarios.</p></div></div>
+    <!-- 2. Conoce la pantalla -->
+    <section class="g-seccion" id="pantallas">
+      <div class="g-titulo"><span class="g-num">02</span><div><h2>Conoce cada pantalla</h2><p>Haz clic en un número o en la explicación para ubicarlo en la pantalla.</p></div></div>
+      <div class="g-tabs" id="tabs" role="tablist"></div>
+      <div class="recorrido" id="recorridoPantalla">
+        <div class="navegador">
+          <div class="nav-barra"><span class="pt"></span><span class="pt"></span><span class="pt"></span><div class="nav-url" id="navUrl">sigecon-production.up.railway.app</div></div>
+          <div class="nav-vista" id="vista"><div class="lienzo" id="lienzo"></div></div>
+        </div>
+        <ol class="leyenda" id="leyenda"></ol>
+      </div>
+    </section>
 
-      <h2>Recomendaciones</h2>
-      <ul>
-        <li>Antes de subir un registro, búscalo para no duplicarlo.</li>
-        <li>Si el PDF es una imagen escaneada, el texto no se puede leer: escribe buenas palabras clave y una descripción.</li>
-        <li>Usa las categorías existentes siempre que sea posible, para mantener la información organizada.</li>
-      </ul>
-    </article>
+    <!-- 3. Etiquetas -->
+    <section class="g-seccion" id="etiquetas">
+      <div class="g-titulo"><span class="g-num">03</span><div><h2>Qué significa cada etiqueta</h2><p>Con solo mirar la tarjeta del resultado sabes qué tipo de caso es.</p></div></div>
+      <div class="etiquetas-grid" id="etiquetasGrid"></div>
+    </section>
+
+    <!-- 4. Buscar mejor -->
+    <section class="g-seccion" id="consejos">
+      <div class="g-titulo"><span class="g-num">04</span><div><h2>Busca como un experto</h2><p>Escribe como lo diría el usuario. Prueba estos ejemplos: se abren directamente en el buscador.</p></div></div>
+      <div class="consejos" id="consejosGrid"></div>
+    </section>
+
+    <!-- 5. Subir -->
+    <section class="g-seccion" id="subir">
+      <div class="g-titulo"><span class="g-num">05</span><div><h2>Subir un registro nuevo en 4 pasos</h2><p>Cuando aparezca un comunicado o un artículo nuevo, súbelo para que todo el equipo lo encuentre.</p></div></div>
+      <div class="pasos-subir" id="pasosSubir"></div>
+    </section>
+
+    <!-- 6. Preguntas -->
+    <section class="g-seccion" id="preguntas">
+      <div class="g-titulo"><span class="g-num">06</span><div><h2>Preguntas frecuentes</h2></div></div>
+      <div class="faq" id="faq"></div>
+    </section>
+
+    <section class="cta-final">
+      <div><h2>¿Listo para tu próxima llamada?</h2><p>Escribe el error tal como lo describe el usuario y deja que SIGECON haga el resto.</p></div>
+      <a class="boton" href="index.html">Ir al buscador →</a>
+    </section>
   </main>
 
   <footer class="pie">SIGECON · Sistema Inteligente para la Gestión del Conocimiento · Práctica profesional UNIMINUTO</footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/guia.js"></script>
 </body>
 </html>

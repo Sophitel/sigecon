@@ -26,7 +26,7 @@ function elegirArchivo(a) {
     return mostrarError('El PDF supera el tamaño máximo de 10 MB.');
   }
   archivo = a;
-  $('nombreArchivo').textContent = `📄 ${a.name} (${(a.size / 1024 / 1024).toFixed(2)} MB)`;
+  $('nombreArchivo').textContent = `Archivo seleccionado: ${a.name} (${(a.size / 1024 / 1024).toFixed(2)} MB)`;
   // Si el título está vacío, propone el nombre del archivo
   if (!$('titulo').value) $('titulo').value = a.name.replace(/\.pdf$/i, '').replace(/[_-]+/g, ' ');
 }

@@ -1,1423 +1,2756 @@
 [
- {
-  "codigo": "SN-001",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo habilitar el modo de intercambio en caché cuando Outlook no envía ni recibe correos?",
-  "categoria": "Aplicaciones de Ofimática y Colaboración",
-  "subcategoria": "Outlook",
-  "empresa": null,
-  "descripcion": "Outlook no envía ni recibe correos; se restablece activando el modo de intercambio en caché.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 2 meses",
-  "palabras_clave": "outlook, correo, modo caché, no envía, no recibe",
-  "base_conocimiento": "Chatbot",
-  "visualizaciones": 300,
-  "pasos": [
-   "Confirma con el usuario si Outlook muestra el mensaje \"Desconectado\" o \"Intentando conectar\" en la barra inferior.",
-   "Abre Outlook y ve a Archivo → Configuración de la cuenta → Configuración de la cuenta.",
-   "Selecciona la cuenta de correo y haz clic en Cambiar.",
-   "Activa la casilla \"Usar modo de intercambio en caché\" y guarda los cambios.",
-   "Cierra y vuelve a abrir Outlook. Envía un correo de prueba para confirmar el envío y la recepción."
-  ],
-  "importante": "El cambio solo se aplica después de reiniciar Outlook. Si el buzón es muy grande, la primera sincronización puede tardar varios minutos.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-002",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo hacer que Excel 2003 vuelva a mostrar la información de un archivo que se abre en blanco?",
-  "categoria": "Aplicaciones de Ofimática y Colaboración",
-  "subcategoria": "Excel",
-  "empresa": null,
-  "descripcion": "Un archivo de Excel 2003 abre en blanco.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 2 meses",
-  "palabras_clave": "excel, excel 2003, archivo en blanco",
-  "base_conocimiento": "Chatbot",
-  "visualizaciones": 240,
-  "pasos": [
-   "Pide al usuario que abra el archivo y confirma que Excel se ve en blanco, sin celdas.",
-   "Ve al menú Ventana y selecciona Mostrar.",
-   "Elige el libro que aparece oculto y haz clic en Aceptar.",
-   "Si persiste, ve a Herramientas → Opciones → General y desmarca \"Omitir otras aplicaciones\".",
-   "Vuelve a abrir el archivo y valida que la información se visualice."
-  ],
-  "importante": "No elimines ni reemplaces el archivo del usuario. Si el archivo está dañado, solicita una copia de respaldo antes de repararlo.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-003",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Qué hacer cuando al abrir un archivo de Excel no se visualiza la información de la hoja?",
-  "categoria": "Ofimática",
-  "subcategoria": "Excel",
-  "empresa": null,
-  "descripcion": "Error al ver la información al abrir archivos en Excel versión Office 2003.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "excel, office 2003, no se visualiza, hoja",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 221,
-  "pasos": [
-   "Valida la versión de Office instalada en el equipo del usuario.",
-   "Abre el archivo y revisa si las hojas están ocultas (clic derecho sobre las pestañas → Mostrar).",
-   "Verifica en la pestaña Vista que el zoom y la inmovilización de paneles no oculten la información.",
-   "Si el archivo se abre en modo protegido, haz clic en Habilitar edición.",
-   "Confirma con el usuario que la información de la hoja ya es visible."
-  ],
-  "importante": "Si el archivo viene de una fuente externa, valida con el usuario que sea confiable antes de habilitar la edición.",
-  "tiempo_estimado": 4,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-004",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo solicitar el acceso o el desbloqueo del usuario en Adminfo Smart+?",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Adminfo",
-  "empresa": null,
-  "descripcion": "Solicitud de acceso, creación o desbloqueo de usuario. El formulario admite un solo archivo de máximo 10 MB (Word o Excel).",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Angie Tatiana Buitrago Beltran",
-  "fecha": "Hace aprox. 1 mes",
-  "palabras_clave": "adminfo, smart+, acceso, desbloqueo, creación de usuario",
-  "base_conocimiento": "Chatbot",
-  "visualizaciones": 184,
-  "pasos": [
-   "Identifica si el usuario necesita creación, acceso o desbloqueo en Adminfo Smart+.",
-   "Valida la identidad del funcionario con los datos establecidos.",
-   "Comparte el formulario de solicitud correspondiente y verifica que esté diligenciado y aprobado.",
-   "Adjunta el formulario al caso en un solo archivo de máximo 10 MB (Word o Excel).",
-   "Registra el caso y escálalo al grupo administrador de Adminfo."
-  ],
-  "importante": "Sin el formulario aprobado no se debe tramitar la solicitud. Revisa que el archivo no supere los 10 MB.",
-  "tiempo_estimado": 5,
-  "nivel": "Intermedio",
-  "primer_contacto": false
- },
- {
-  "codigo": "SN-005",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Qué hacer cuando un archivo de Excel descargado desde la intranet no se muestra en pantalla?",
-  "categoria": "Ofimática",
-  "subcategoria": "Excel",
-  "empresa": "Fundación Grupo Social",
-  "descripcion": "Error al abrir un archivo de Excel descargado desde la intranet.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "excel, intranet, descarga, no se muestra",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 133,
-  "pasos": [
-   "Pide al usuario que descargue nuevamente el archivo desde la intranet.",
-   "Abre la carpeta Descargas y haz clic derecho sobre el archivo → Propiedades.",
-   "Si aparece la opción Desbloquear, márcala y haz clic en Aceptar.",
-   "Abre el archivo y haz clic en Habilitar edición si aparece la barra amarilla.",
-   "Valida que el contenido se muestre correctamente en pantalla."
-  ],
-  "importante": "Los archivos descargados de internet o de la intranet pueden quedar bloqueados por seguridad de Windows; desbloquéalos solo si provienen de una fuente oficial.",
-  "tiempo_estimado": 4,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-006",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo configurar Outlook contra Exchange para subgerentes y directores o asesores de microfinanzas?",
-  "categoria": "Ofimática",
-  "subcategoria": "Outlook",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Configuración del correo electrónico de subgerente contra Exchange.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Fabio Alexander Suárez Corredor",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "outlook, exchange, subgerente, director, microfinanzas",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 970,
-  "pasos": [
-   "Confirma el cargo del funcionario (subgerente, director o asesor de microfinanzas).",
-   "Abre el Panel de control → Correo → Mostrar perfiles y crea un perfil nuevo.",
-   "Ingresa la cuenta de correo del funcionario y deja que se configure automáticamente contra Exchange.",
-   "Si la configuración automática falla, ingresa los datos del servidor según el procedimiento interno.",
-   "Establece el nuevo perfil como predeterminado y valida el envío y la recepción."
-  ],
-  "importante": "Antes de crear el perfil, verifica si el usuario tiene archivos PST que deban conservarse.",
-  "tiempo_estimado": 8,
-  "nivel": "Avanzado",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-007",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo configurar el correo electrónico del subgerente de oficina en Outlook 2010?",
-  "categoria": "Ofimática",
-  "subcategoria": "Outlook",
-  "empresa": null,
-  "descripcion": "Configuración del correo electrónico de subgerente en Office 2010.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "outlook 2010, correo, subgerente, oficina",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 825,
-  "pasos": [
-   "Valida que el equipo tenga instalado Outlook 2010 y que el usuario tenga licencia de correo.",
-   "Abre Panel de control → Correo → Agregar perfil.",
-   "Escribe el nombre del perfil y los datos de la cuenta del subgerente.",
-   "Completa el asistente y abre Outlook con el nuevo perfil.",
-   "Verifica que se sincronicen la bandeja de entrada y el calendario."
-  ],
-  "importante": "Outlook 2010 tiene limitaciones con algunos servicios nuevos. Si el usuario fue migrado a Office 365, revisa el lineamiento vigente.",
-  "tiempo_estimado": 7,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-008",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Dónde quedan las aplicaciones de oficina y el correo del subgerente tras migrar a Windows 10?",
-  "categoria": "Ofimática",
-  "subcategoria": "Outlook",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Ubicación de aplicaciones y configuración del correo del subgerente después de migrar a Windows 10.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "windows 10, migración, subgerente, correo, aplicaciones",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 646,
-  "pasos": [
-   "Confirma que el equipo del subgerente fue migrado a Windows 10.",
-   "Abre el menú Inicio y busca las aplicaciones de oficina por su nombre.",
-   "Ancla a la barra de tareas las aplicaciones que el usuario usa a diario.",
-   "Abre Outlook y valida que el perfil de correo se haya conservado; si no, configúralo nuevamente.",
-   "Verifica con el usuario el acceso a sus archivos y aplicaciones principales."
-  ],
-  "importante": "Si falta alguna aplicación del negocio después de la migración, escala a soporte en sitio con el nombre del equipo.",
-  "tiempo_estimado": 6,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-009",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo configurar el perfil completo de correo de Outlook para el gerente de una oficina bancaria?",
-  "categoria": "Ofimática",
-  "subcategoria": "Outlook",
-  "empresa": "Fundación Grupo Social",
-  "descripcion": "Configuración del perfil de correo del gerente de oficina.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Luz Andrea Arcila Ayala",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "outlook, perfil de correo, gerente, oficina",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 370,
-  "pasos": [
-   "Valida el cargo y la oficina del gerente.",
-   "Crea un nuevo perfil de correo en Panel de control → Correo.",
-   "Agrega la cuenta principal y los buzones compartidos de la oficina.",
-   "Configura la firma institucional y las reglas básicas si el usuario lo requiere.",
-   "Abre Outlook y valida la sincronización de todos los buzones."
-  ],
-  "importante": "Los buzones compartidos requieren permisos asignados previamente. Si no aparecen, verifica la solicitud de acceso.",
-  "tiempo_estimado": 8,
-  "nivel": "Avanzado",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-010",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "Outlook – Correo sin conexión versión Office 2016 y Office 365",
-  "categoria": "Aplicaciones de Ofimática y Colaboración",
-  "subcategoria": "Outlook",
-  "empresa": null,
-  "descripcion": "Outlook no envía ni recibe correos porque está activa la opción \"Trabajar sin conexión\".",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Angie Tatiana Buitrago Beltran",
-  "fecha": "Hace aprox. 1 mes",
-  "palabras_clave": "outlook, sin conexión, office 2016, office 365",
-  "base_conocimiento": "Chatbot",
-  "visualizaciones": 294,
-  "pasos": [
-   "Pregunta al usuario si en la parte inferior de Outlook aparece \"Trabajar sin conexión\".",
-   "Ve a la pestaña Enviar y recibir.",
-   "Haz clic en el botón Trabajar sin conexión para desactivarlo.",
-   "Haz clic en Enviar y recibir todas las carpetas.",
-   "Confirma que los correos pendientes salgan de la Bandeja de salida."
-  ],
-  "importante": "Si el botón no cambia de estado, revisa la conexión a internet o a la red de la oficina.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-011",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Qué hacer cuando Outlook informa que el buzón está lleno y el usuario no recibe ni envía correos?",
-  "categoria": "Ofimática",
-  "subcategoria": "Outlook",
-  "empresa": null,
-  "descripcion": "Buzón lleno en Outlook (Office 365); el usuario no recibe ni envía correos. Relacionado con el manejo de archivos PST.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "outlook, buzón lleno, pst, office 365",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 285,
-  "pasos": [
-   "Confirma el mensaje de buzón lleno y revisa el tamaño del buzón (Archivo → Herramientas → Limpieza de buzón).",
-   "Pide al usuario vaciar la carpeta de Elementos eliminados.",
-   "Mueve correos antiguos o con adjuntos pesados a un archivo PST local.",
-   "Ejecuta Enviar y recibir y valida que ya pueda enviar y recibir.",
-   "Documenta en el caso el tamaño del buzón antes y después."
-  ],
-  "importante": "Antes de mover correos a un PST, confirma la ubicación del archivo para no perder información.",
-  "tiempo_estimado": 6,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-012",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo se instala y configura el aplicativo de CCTV en el equipo del subgerente?",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "CCTV",
-  "empresa": null,
-  "descripcion": "Instalación del aplicativo de monitoreo de cámaras en el equipo del subgerente.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "cctv, cámaras, monitoreo, subgerente, instalación",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 227,
-  "pasos": [
-   "Valida que el equipo del subgerente cumpla los requisitos del aplicativo de CCTV.",
-   "Ejecuta el instalador autorizado y sigue el asistente hasta finalizar.",
-   "Ingresa con el perfil del subgerente y ejecuta el aplicativo de monitoreo.",
-   "Configura la conexión con las cámaras de la oficina según los datos entregados.",
-   "Verifica que se visualicen todas las cámaras."
-  ],
-  "importante": "La instalación solo se realiza con el instalador autorizado. Si faltan datos de conexión, escala al área de seguridad física.",
-  "tiempo_estimado": 10,
-  "nivel": "Avanzado",
-  "primer_contacto": false
- },
- {
-  "codigo": "SN-013",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Qué hacer si la consola de videovigilancia (CCTV) indica que se perdió la conexión a las cámaras?",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "CCTV",
-  "empresa": null,
-  "descripcion": "El funcionario no puede visualizar las cámaras porque la consola indica pérdida de conexión.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "cctv, videovigilancia, cámaras, sin conexión",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 122,
-  "pasos": [
-   "Pregunta si la pérdida de conexión es en todas las cámaras o solo en algunas.",
-   "Verifica que el equipo tenga conexión a la red de la oficina.",
-   "Cierra y abre nuevamente la consola de videovigilancia.",
-   "Si persiste, pide a la oficina comunicarse con el área central de monitoreo.",
-   "Registra el caso con la oficina, las cámaras afectadas y la hora de la falla."
-  ],
-  "importante": "Si ninguna cámara se visualiza, trátalo como prioridad alta porque afecta la seguridad de la oficina.",
-  "tiempo_estimado": 5,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-014",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Qué hacer cuando no llegan las notificaciones de fraude por WhatsApp en Monitor Plus?",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Monitor Plus",
-  "empresa": "Banco Caja Social",
-  "descripcion": "No llegan las notificaciones de fraude por WhatsApp en Monitor Plus.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "monitor plus, fraude, whatsapp, notificaciones",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 12,
-  "pasos": [
-   "Valida el número de celular registrado para las notificaciones.",
-   "Confirma que el usuario tenga WhatsApp activo y con conexión.",
-   "Revisa en Monitor Plus que las notificaciones estén habilitadas para el usuario.",
-   "Consulta el manual de soporte de notificaciones por WhatsApp.",
-   "Si no se resuelve, escala con el detalle del caso y las evidencias."
-  ],
-  "importante": "Las alertas de fraude son críticas: si no llegan, informa al usuario que debe revisarlas directamente en la plataforma mientras se resuelve.",
-  "tiempo_estimado": 5,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-015",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Qué hacer cuando la VPN conecta pero el escritorio remoto no permite acceder al equipo de sede?",
-  "categoria": "Ofimática",
-  "subcategoria": "Omega25",
-  "empresa": null,
-  "descripcion": "La VPN conecta pero falla el acceso por escritorio remoto (Omega25). Se debe desconectar la VPN y volver a intentar.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "vpn, escritorio remoto, omega25, equipo de sede",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 348,
-  "pasos": [
-   "Confirma que la VPN aparece conectada.",
-   "Desconecta la VPN y vuelve a conectarla.",
-   "Abre el escritorio remoto guardado para Omega25.",
-   "Verifica el nombre del equipo de sede y las credenciales.",
-   "Si persiste, valida con el usuario si el equipo de sede está encendido y escala con la evidencia."
-  ],
-  "importante": "El equipo de sede debe estar encendido y conectado a la red para poder acceder por escritorio remoto.",
-  "tiempo_estimado": 4,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-016",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo instalar y vincular la aplicación de token en el teléfono del usuario para acceder a la VPN?",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "VPN OPTIMA",
-  "empresa": "Colmena Seguros",
-  "descripcion": "Configuración de FortiToken Mobile para la VPN Optima.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "vpn, token, fortitoken, celular, vpn optima",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 226,
-  "pasos": [
-   "Pide al usuario descargar FortiToken Mobile desde la tienda oficial de su celular.",
-   "Valida que haya recibido el correo o código de activación del token.",
-   "Abre la aplicación, selecciona agregar token y escanea el código QR o ingresa la clave.",
-   "Verifica que el token genere códigos.",
-   "Conecta la VPN Optima con el usuario y el código del token."
-  ],
-  "importante": "El código de activación tiene vigencia limitada. Si venció, solicita uno nuevo.",
-  "tiempo_estimado": 7,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-017",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Cómo resolver el error -455 de la VPN que se detiene en el 48 % desactivando SSL 3.0?",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "VPN OPTIMA",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Error -455 en la VPN; la conexión se detiene en el 48 %.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Julian David Alvarez Ospina",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "vpn, error -455, 48%, ssl 3.0",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 190,
-  "pasos": [
-   "Confirma que la VPN se detiene en el 48 % y muestra el error -455.",
-   "Abre Opciones de internet desde el Panel de control.",
-   "En la pestaña Opciones avanzadas, desmarca \"Usar SSL 3.0\".",
-   "Aplica los cambios y reinicia el cliente de VPN.",
-   "Conecta nuevamente y valida que la conexión llegue al 100 %."
-  ],
-  "importante": "No modifiques otras opciones de seguridad del navegador. Documenta el cambio realizado en el caso.",
-  "tiempo_estimado": 6,
-  "nivel": "Avanzado",
-  "primer_contacto": true
- },
- {
-  "codigo": "SN-018",
-  "fuente": "ServiceNow",
-  "tipo": "Artículo de conocimiento",
-  "titulo": "¿Qué hacer cuando la tablet no logra conectarse a la VPN (FortiClient)?",
-  "categoria": "Hardware",
-  "subcategoria": "Tablet",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Error de conexión de la tablet a la VPN por FortiClient.",
-  "solucion": null,
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": "Camilo Andres Cruz Moreno",
-  "fecha": "Hace 24 días",
-  "palabras_clave": "tablet, vpn, forticlient, conexión",
-  "base_conocimiento": "Base De Conocimiento para Resolutores",
-  "visualizaciones": 182,
-  "pasos": [
-   "Verifica que la tablet tenga conexión a internet.",
-   "Abre FortiClient y revisa que el perfil de VPN esté configurado.",
-   "Cierra la aplicación por completo y vuelve a abrirla.",
-   "Ingresa nuevamente las credenciales y el token.",
-   "Si persiste, elimina el perfil y vuelve a crearlo según el procedimiento."
-  ],
-  "importante": "Algunas redes públicas bloquean la VPN; prueba con otra red antes de escalar.",
-  "tiempo_estimado": 5,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-001",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Fallas de correo por la migración de la Fundación a Office 365",
-  "categoria": "Aplicaciones de Ofimática y Colaboración",
-  "subcategoria": "Office 365",
-  "empresa": "Fundación Grupo Social",
-  "descripcion": "Solicitud constante de contraseña; error de certificado; no permite enviar ni recibir correos.",
-  "solucion": "Reperfilar el usuario y luego validar el ingreso al correo desde la web. Si ya fue migrado, el acceso web debe funcionar.",
-  "precauciones": "Guardar siempre el PST antes de reperfilar (sin respaldo la información no es recuperable). Desde la web no se ven los PST. Se puede predeterminar el buzón. Espacio de 50 GB. Licencia E1 Plus: solo web. E1 Full: escritorio y web, requiere mínimo Office 2019.",
-  "escalamiento": "DXC_SOPORTE EN SITIO (Office anterior a 2019)",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "correo, office 365, migración, contraseña, certificado, reperfilamiento, pst, e1 plus, e1 full",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Identifica los síntomas: solicitud constante de contraseña, error de certificado o no envía ni recibe correos.",
-   "Antes de cualquier cambio, guarda una copia del archivo PST del usuario.",
-   "Valida el tipo de licencia: E1 Plus (solo web) o E1 Full (web y escritorio).",
-   "Reperfila el usuario y valida el ingreso al correo desde la web.",
-   "Si el equipo tiene Office anterior a 2019, escala a soporte en sitio para la actualización."
-  ],
-  "importante": "Sin respaldo del PST la información podría no ser recuperable. Desde la web no se ven los PST: infórmalo al funcionario.",
-  "tiempo_estimado": 8,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-002",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Biometría facial TransUnion – cambio de llave en el registro",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Biometría",
-  "empresa": "Fundación Grupo Social",
-  "descripcion": "Casos de falla en la biometría facial TransUnion.",
-  "solucion": "Ingresar a regedit, buscar la ruta Equipo\\HKEY_LOCAL_MACHINE\\SOFTWARE\\FUNDACION SOCIAL\\ControlTx y cambiar la llave TAsesor de ASEREM a ASEPRE.",
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "biometría, transunion, regedit, controltx, tasesor, aserem, asepre",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Confirma que la falla es en la biometría facial TransUnion.",
-   "Abre el Editor del registro (regedit) con permisos de administrador.",
-   "Ubica la ruta indicada en el comunicado para el aplicativo.",
-   "Cambia el valor de la llave TAsesor de ASEREM a ASEPRE.",
-   "Cierra el editor, reinicia el aplicativo y valida la biometría."
-  ],
-  "importante": "Modificar el registro de Windows es delicado: cambia únicamente la llave indicada.",
-  "tiempo_estimado": 5,
-  "nivel": "Avanzado",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-003",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Prohibido sincronizar datos de clientes",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Sarlaft",
-  "empresa": null,
-  "descripcion": "El funcionario solicita sincronizar datos del cliente.",
-  "solucion": "No realizar la sincronización. Indicar al funcionario que debe actualizar en el PIC los datos y las novedades especiales que requiera.",
-  "precauciones": "Sincronizar fuerza los datos de los clientes y, si quedan mal, genera errores con Sarlaft por un proceso erróneo. La instrucción existe hace tiempo.",
-  "escalamiento": null,
-  "autor": "Castiblanco, Angie",
-  "fecha": "16/10/2026",
-  "palabras_clave": "sincronizar, datos de clientes, pic, sarlaft, actualización de datos",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Si el funcionario pide sincronizar datos de un cliente, no realices la sincronización.",
-   "Explícale que la actualización de datos se hace en el PIC.",
-   "Orienta al funcionario para registrar allí las novedades especiales.",
-   "Documenta la orientación dada en el caso."
-  ],
-  "importante": "Sincronizar fuerza los datos del cliente y, si quedan mal, genera errores en Sarlaft.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-004",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Recordatorio: validar identidad antes de restablecer contraseñas",
-  "categoria": "Accesos y Seguridad",
-  "subcategoria": "Contraseñas",
-  "empresa": null,
-  "descripcion": "Usuario solicita restablecer su contraseña.",
-  "solucion": "Validar la identidad del usuario con los datos establecidos antes de restablecer o desbloquear la cuenta.",
-  "precauciones": "Nunca solicitar ni compartir contraseñas por chat o llamada.",
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "contraseña, restablecer, validación de identidad, seguridad",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Solicita al usuario los datos de validación establecidos.",
-   "Verifica que coincidan con la información registrada.",
-   "Restablece la contraseña solo si la validación es correcta.",
-   "Indica al usuario que cambie la contraseña en el primer ingreso."
-  ],
-  "importante": "Nunca solicites ni compartas contraseñas por chat o llamada.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-005",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Alerta: correos sospechosos de phishing",
-  "categoria": "Aplicaciones de Ofimática y Colaboración",
-  "subcategoria": "Outlook",
-  "empresa": null,
-  "descripcion": "Usuario recibe correos con enlaces o adjuntos sospechosos.",
-  "solucion": "Indicar al usuario que no abra enlaces ni adjuntos y que reporte el correo como phishing.",
-  "precauciones": "No reenviar el correo sospechoso a otros usuarios.",
-  "escalamiento": "Seguridad de la información",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "phishing, correo sospechoso, seguridad, outlook",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Pregunta al usuario si abrió enlaces o descargó adjuntos del correo sospechoso.",
-   "Indícale que no interactúe con el correo.",
-   "Guíalo para reportar el correo como phishing desde Outlook.",
-   "Si abrió un enlace o ingresó datos, escala de inmediato a seguridad de la información."
-  ],
-  "importante": "No reenvíes el correo sospechoso a otros usuarios.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-006",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Ventana de mantenimiento programado de un aplicativo",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "General",
-  "empresa": null,
-  "descripcion": "El aplicativo no está disponible durante el mantenimiento.",
-  "solucion": "Informar al usuario la ventana de mantenimiento y la hora estimada de restablecimiento.",
-  "precauciones": "No escalar casos de indisponibilidad durante la ventana informada.",
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "mantenimiento, indisponibilidad, aplicativo, ventana",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Verifica si el aplicativo reportado está en la ventana de mantenimiento informada.",
-   "Informa al usuario el horario del mantenimiento.",
-   "Indica la hora estimada de restablecimiento.",
-   "Registra el caso como informativo, sin escalar."
-  ],
-  "importante": "No escales casos de indisponibilidad durante la ventana informada.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-007",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Falla masiva en impresoras de red",
-  "categoria": "Hardware",
-  "subcategoria": "Impresoras",
-  "empresa": null,
-  "descripcion": "Varios usuarios reportan que no pueden imprimir.",
-  "solucion": "Registrar un caso principal y asociar los casos de los demás usuarios afectados.",
-  "precauciones": "Confirmar primero que no sea una falla del equipo del usuario.",
-  "escalamiento": "Soporte en sitio",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "impresoras, falla masiva, caso principal, imprimir",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Confirma que varios usuarios de la misma sede reportan la falla.",
-   "Descarta que sea una falla del equipo de un solo usuario.",
-   "Registra un caso principal de falla masiva.",
-   "Asocia los casos de los demás usuarios al caso principal.",
-   "Escala el caso principal a soporte en sitio."
-  ],
-  "importante": "Registrar un caso principal evita escalamientos duplicados.",
-  "tiempo_estimado": 4,
-  "nivel": "Intermedio",
-  "primer_contacto": false
- },
- {
-  "codigo": "TM-008",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Lineamiento: documentar la solución antes de cerrar un caso",
-  "categoria": "Procesos de Mesa de Ayuda",
-  "subcategoria": "Gestión de casos",
-  "empresa": null,
-  "descripcion": null,
-  "solucion": "Registrar en el caso la causa y la solución aplicada antes de cerrarlo.",
-  "precauciones": "Los casos sin documentación pueden ser devueltos por calidad.",
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "documentación, cierre de casos, servicenow, calidad",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Antes de cerrar, revisa que el caso tenga la causa identificada.",
-   "Describe la solución aplicada paso a paso.",
-   "Confirma con el usuario que el servicio quedó funcionando.",
-   "Cierra el caso con la categoría correcta."
-  ],
-  "importante": "Los casos sin documentación pueden ser devueltos por calidad.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-009",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Recordatorio: escalar con evidencias completas",
-  "categoria": "Procesos de Mesa de Ayuda",
-  "subcategoria": "Escalamiento",
-  "empresa": null,
-  "descripcion": null,
-  "solucion": "Antes de escalar, adjuntar pantallazos del error, usuario, nombre del equipo y pasos realizados.",
-  "precauciones": "Escalar siempre al grupo resolutor correcto.",
-  "escalamiento": "Grupo resolutor correspondiente",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "escalamiento, evidencias, pantallazo, grupo resolutor",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Toma pantallazos del error.",
-   "Registra usuario, nombre del equipo y ubicación.",
-   "Describe los pasos que ya realizaste.",
-   "Escala al grupo resolutor correcto con toda la evidencia adjunta."
-  ],
-  "importante": "Un escalamiento incompleto retrasa la solución y puede ser devuelto.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-010",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Usuarios bloqueados por intentos fallidos",
-  "categoria": "Accesos y Seguridad",
-  "subcategoria": "Directorio Activo",
-  "empresa": null,
-  "descripcion": "El usuario no puede iniciar sesión porque su cuenta está bloqueada.",
-  "solucion": "Validar identidad, desbloquear la cuenta y pedir al usuario que cambie la contraseña.",
-  "precauciones": "Revisar si la contraseña guardada en otros dispositivos causa el bloqueo.",
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "bloqueo, usuario, directorio activo, inicio de sesión",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Valida la identidad del usuario.",
-   "Verifica en el Directorio Activo que la cuenta esté bloqueada.",
-   "Desbloquea la cuenta.",
-   "Pide al usuario cambiar la contraseña e iniciar sesión."
-  ],
-  "importante": "Si el bloqueo se repite, revisa contraseñas antiguas guardadas en el celular u otros equipos.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-011",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Fallas en aplicativos web después de la actualización del navegador",
-  "categoria": "Aplicaciones de Ofimática y Colaboración",
-  "subcategoria": "Navegadores",
-  "empresa": null,
-  "descripcion": "El aplicativo web no carga o muestra errores.",
-  "solucion": "Limpiar caché y cookies del navegador y volver a ingresar.",
-  "precauciones": "Validar que se use el navegador autorizado.",
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "navegador, caché, cookies, aplicativo web",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Pregunta qué navegador usa el usuario y si se actualizó recientemente.",
-   "Abre la configuración del navegador → Borrar datos de navegación.",
-   "Borra la caché y las cookies.",
-   "Cierra el navegador, vuelve a abrirlo e ingresa al aplicativo."
-  ],
-  "importante": "Valida que el usuario esté usando el navegador autorizado para el aplicativo.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-012",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Lentitud en la conexión a la VPN",
-  "categoria": "Red",
-  "subcategoria": "VPN",
-  "empresa": null,
-  "descripcion": "La VPN conecta pero el acceso es lento.",
-  "solucion": "Validar la velocidad de internet del usuario y reiniciar la conexión antes de escalar.",
-  "precauciones": "Si varios usuarios reportan lo mismo, tratarlo como falla masiva.",
-  "escalamiento": "Redes",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "vpn, lentitud, conexión, internet",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Pide al usuario hacer una prueba de velocidad de internet.",
-   "Desconecta y vuelve a conectar la VPN.",
-   "Si usa wifi, sugiere acercarse al router o conectarse por cable.",
-   "Si varios usuarios reportan lo mismo, regístralo como falla masiva."
-  ],
-  "importante": "Una conexión de internet lenta del usuario no es una falla de la VPN.",
-  "tiempo_estimado": 4,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-013",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Recordatorio: instalación de software solo con aprobación",
-  "categoria": "Software",
-  "subcategoria": "Instalaciones",
-  "empresa": null,
-  "descripcion": "Usuario solicita instalar un programa.",
-  "solucion": "Verificar que el software esté autorizado y que la solicitud tenga aprobación.",
-  "precauciones": "No instalar programas sin autorización.",
-  "escalamiento": "Soporte en sitio",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "instalación, software, aprobación, autorizado",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Verifica que el software solicitado esté en la lista de software autorizado.",
-   "Confirma que la solicitud tenga la aprobación del jefe inmediato.",
-   "Registra el caso con la aprobación adjunta.",
-   "Escala a soporte en sitio para la instalación."
-  ],
-  "importante": "No instales programas sin autorización.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": false
- },
- {
-  "codigo": "TM-014",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Teams no carga o se queda en blanco",
-  "categoria": "Aplicaciones de Ofimática y Colaboración",
-  "subcategoria": "Teams",
-  "empresa": null,
-  "descripcion": "Teams no abre, se queda cargando o en blanco.",
-  "solucion": "Cerrar sesión, borrar la caché de Teams y volver a iniciar sesión.",
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "teams, caché, no carga, pantalla en blanco",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Cierra Teams por completo, también desde el área de notificaciones.",
-   "Presiona Windows + R y escribe %appdata%\\Microsoft\\Teams.",
-   "Elimina el contenido de las carpetas de caché.",
-   "Abre Teams e inicia sesión nuevamente."
-  ],
-  "importante": "Borrar la caché no elimina chats ni archivos del usuario.",
-  "tiempo_estimado": 4,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-015",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Recordatorio: tiempo de espera en línea de dos minutos",
-  "categoria": "Procesos de Mesa de Ayuda",
-  "subcategoria": "Indicadores",
-  "empresa": null,
-  "descripcion": "Se recuerda el manejo del tiempo de espera en línea durante la atención de llamadas y chats.",
-  "solucion": "Solicitar al usuario dos minutos de espera en línea para consultar la información y, si no se encuentra la solución en ese tiempo, retomarlo e informarle que se continúa validando.",
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "tiempo de espera, dos minutos, retomar usuario, llamadas, chat, atención",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Cuando necesites consultar información, pide al usuario dos minutos de espera en línea.",
-   "Busca primero en SIGECON con las palabras clave del error.",
-   "Si no encuentras la solución en ese tiempo, retoma al usuario e infórmale que continúas validando.",
-   "Registra en el caso la información consultada."
-  ],
-  "importante": "Evita pedir tiempos de espera adicionales: cada nueva espera alarga la interacción y genera inconformidad.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "TM-016",
-  "fuente": "Teams",
-  "tipo": "Comunicado",
-  "titulo": "Cambio de turno: dejar notas de casos pendientes",
-  "categoria": "Procesos de Mesa de Ayuda",
-  "subcategoria": "Gestión de casos",
-  "empresa": null,
-  "descripcion": null,
-  "solucion": "Dejar en el caso una nota con el estado y lo pendiente antes de terminar el turno.",
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "cambio de turno, seguimiento, notas, pendientes",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Antes de terminar el turno, revisa tus casos abiertos.",
-   "Deja en cada caso una nota con el estado actual.",
-   "Indica lo que está pendiente y con quién.",
-   "Informa al turno siguiente los casos prioritarios."
-  ],
-  "importante": "Una buena nota de seguimiento evita que el usuario tenga que explicar su caso de nuevo.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-001",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Plataforma comercial – lentitud al ingresar a StarBranch en oficinas",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "StarBranch",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se reporta lentitud al iniciar sesión en StarBranch en algunas oficinas.",
-  "solucion": "Validar la conexión del equipo, cerrar y abrir nuevamente la aplicación. Si persiste en varias oficinas, asociar al caso principal.",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor StarBranch",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "starbranch, lentitud, plataforma comercial, oficina",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Pregunta si la lentitud es solo en un equipo o en toda la oficina.",
-   "Valida la conexión del equipo a la red.",
-   "Cierra StarBranch y vuelve a abrirlo.",
-   "Si afecta a varias oficinas, asócialo al caso principal."
-  ],
-  "importante": "Una lentitud en varias oficinas puede indicar una falla general de la plataforma.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-002",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Plataforma comercial – sesión expirada al registrar operaciones en StarBranch",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "StarBranch",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Los asesores reportan que la sesión se cierra mientras registran operaciones.",
-  "solucion": "Indicar al asesor que vuelva a ingresar y valide si la operación quedó registrada antes de repetirla.",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor StarBranch",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "starbranch, sesión expirada, operaciones, asesor",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Indica al asesor que vuelva a ingresar a StarBranch.",
-   "Antes de repetir la operación, valida si quedó registrada.",
-   "Si no quedó, pide realizarla nuevamente.",
-   "Si la sesión se cierra con frecuencia, registra el caso con la hora de cada evento."
-  ],
-  "importante": "Repetir una operación sin validar puede generar registros duplicados.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-003",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Nueva versión de StarBranch en las oficinas",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "StarBranch",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se informa la actualización de la versión de StarBranch en los equipos de las oficinas.",
-  "solucion": "Si el equipo no tiene la nueva versión, reiniciarlo para que se aplique la actualización.",
-  "precauciones": null,
-  "escalamiento": "Soporte en sitio",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "starbranch, actualización, versión, oficinas",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Verifica la versión de StarBranch instalada en el equipo.",
-   "Si no es la nueva versión, pide reiniciar el equipo.",
-   "Abre StarBranch y valida la versión nuevamente.",
-   "Si no se actualiza, escala a soporte en sitio."
-  ],
-  "importante": "La actualización se aplica al reiniciar; el equipo debe estar conectado a la red.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-004",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Ingreso a la venta de seguros desde StarWeb (StarForce Mobile)",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "StarWeb",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Recordatorio de los requisitos para ingresar a las URL de venta de seguros.",
-  "solucion": "Validar que el asesor esté conectado a la VPN o a la red de la oficina antes de ingresar a la URL.",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor StarWeb",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "starweb, starforce mobile, venta de seguros, url, vpn",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Confirma que el asesor esté conectado a la VPN o a la red de la oficina.",
-   "Abre StarWeb (StarForce Mobile).",
-   "Ingresa a la URL de venta de seguros.",
-   "Si no carga, valida la conexión y escala con el pantallazo."
-  ],
-  "importante": "Sin VPN o red de la oficina, las URL de venta no cargan.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-005",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Actualización de datos de clientes en el PIC",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "PIC",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se recuerda que la actualización de datos de los clientes se realiza únicamente en el PIC.",
-  "solucion": "Orientar al funcionario para actualizar los datos en el PIC; no realizar sincronizaciones.",
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "pic, actualización de datos, clientes, sincronización",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Recuerda al funcionario que los datos de clientes se actualizan en el PIC.",
-   "Guíalo hasta la opción de actualización de datos.",
-   "Verifica que registre todas las novedades.",
-   "No realices sincronizaciones de datos."
-  ],
-  "importante": "La sincronización de datos de clientes no está permitida.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-006",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Sarlaft – errores en la validación de clientes",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Sarlaft",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se presentan errores en la validación de clientes cuando sus datos quedaron incompletos o mal registrados.",
-  "solucion": "Verificar que los datos del cliente estén actualizados en el PIC y registrar el caso con el número de identificación.",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor Sarlaft",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "sarlaft, validación, clientes, datos",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Confirma el error que muestra Sarlaft al validar al cliente.",
-   "Verifica que los datos del cliente estén actualizados en el PIC.",
-   "Si están incompletos, orienta la actualización.",
-   "Si persiste, registra el caso con el número de identificación y escálalo."
-  ],
-  "importante": "No compartas datos personales del cliente fuera del caso.",
-  "tiempo_estimado": 4,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-007",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Biometría facial – fallas en la validación de identidad del cliente",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Biometría",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Algunos puntos reportan fallas al validar la identidad del cliente con biometría facial.",
-  "solucion": "Verificar la cámara del equipo y la configuración del aplicativo; si persiste, escalar con pantallazo del error.",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor Biometría",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "biometría facial, validación de identidad, cámara, cliente",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Verifica que la cámara del equipo funcione en otra aplicación.",
-   "Revisa la configuración del aplicativo de biometría.",
-   "Reinicia el aplicativo y prueba nuevamente.",
-   "Si persiste, escala con el pantallazo del error."
-  ],
-  "importante": "Revisa también el comunicado de Teams sobre la llave TAsesor para la biometría TransUnion.",
-  "tiempo_estimado": 4,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-008",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Adminfo Smart+ – creación de usuarios para nuevos asesores",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Adminfo",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se informa el procedimiento para solicitar usuarios de Adminfo Smart+ para asesores nuevos.",
-  "solucion": "Diligenciar el formulario de creación de usuario y adjuntarlo en un solo archivo (máx. 10 MB).",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor Adminfo",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "adminfo, smart+, creación de usuario, asesores",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Comparte el formulario de creación de usuario.",
-   "Verifica que esté diligenciado y aprobado.",
-   "Adjunta el formulario en un solo archivo de máximo 10 MB.",
-   "Registra el caso y escálalo al grupo de Adminfo."
-  ],
-  "importante": "Sin aprobación del jefe inmediato no se crea el usuario.",
-  "tiempo_estimado": 4,
-  "nivel": "Básico",
-  "primer_contacto": false
- },
- {
-  "codigo": "OL-009",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "@ndreu Xpress – no carga la consulta de productos del cliente",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "@ndreu Xpress",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Los asesores reportan que la consulta de productos del cliente no carga.",
-  "solucion": "Limpiar la caché del navegador, volver a ingresar y validar si el error es general.",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor @ndreu Xpress",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "andreu xpress, consulta de productos, no carga, cliente",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Pide al asesor limpiar la caché del navegador.",
-   "Cierra el navegador y vuelve a ingresar a @ndreu Xpress.",
-   "Consulta nuevamente los productos del cliente.",
-   "Si el error es general, asócialo al caso principal."
-  ],
-  "importante": "Verifica si otros asesores reportan la misma falla.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-010",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Monitor Plus – notificaciones de alertas de fraude",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Monitor Plus",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se recuerda el procedimiento cuando las alertas de fraude no se visualizan o no llegan.",
-  "solucion": "Consultar el manual de soporte de Monitor Plus y escalar con el detalle del caso.",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor Monitor Plus",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "monitor plus, fraude, alertas, notificaciones",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Pregunta qué alertas de fraude no se visualizan.",
-   "Consulta el manual de soporte de Monitor Plus.",
-   "Valida la configuración de notificaciones del usuario.",
-   "Escala con el detalle del caso si no se resuelve."
-  ],
-  "importante": "Las alertas de fraude son prioritarias.",
-  "tiempo_estimado": 4,
-  "nivel": "Intermedio",
-  "primer_contacto": false
- },
- {
-  "codigo": "OL-011",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Omega25 – acceso por escritorio remoto para asesores comerciales",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Omega25",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Lineamiento de acceso a Omega25 por escritorio remoto para asesores que trabajan fuera de la oficina.",
-  "solucion": "Conectar la VPN, ingresar por el escritorio remoto guardado y validar el acceso.",
-  "precauciones": null,
-  "escalamiento": "Redes",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "omega25, escritorio remoto, vpn, asesores",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Conecta la VPN del asesor.",
-   "Abre el escritorio remoto guardado para Omega25.",
-   "Ingresa con las credenciales del asesor.",
-   "Valida el acceso a la aplicación."
-  ],
-  "importante": "El acceso solo funciona con la VPN conectada.",
-  "tiempo_estimado": 4,
-  "nivel": "Intermedio",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-012",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Intranet – publicación de nuevos productos y tarifas",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Intranet",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se publican en la intranet los nuevos productos y tarifas de la plataforma comercial.",
-  "solucion": "Orientar al funcionario para consultar la información en la intranet.",
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "intranet, productos, tarifas, plataforma comercial",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Ingresa a la intranet.",
-   "Ubica la sección de productos y tarifas.",
-   "Comparte con el funcionario la ruta de consulta.",
-   "Confirma que encontró la información."
-  ],
-  "importante": "Consulta siempre la versión más reciente publicada.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-013",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Plataforma comercial – error al imprimir certificados y extractos",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "StarBranch",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se reportan fallas al imprimir certificados y extractos desde la plataforma comercial.",
-  "solucion": "Validar la impresora predeterminada del equipo y probar la impresión nuevamente.",
-  "precauciones": null,
-  "escalamiento": "Soporte en sitio",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "certificados, extractos, impresión, plataforma comercial",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Verifica la impresora predeterminada del equipo.",
-   "Imprime una página de prueba.",
-   "Vuelve a generar el certificado o extracto.",
-   "Si falla, escala a soporte en sitio."
-  ],
-  "importante": "Revisa que la impresora tenga papel y esté encendida.",
-  "tiempo_estimado": 3,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-014",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Plataforma comercial – falla al generar reportes de cierre del día",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "StarBranch",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Algunas oficinas no pueden generar los reportes de cierre del día.",
-  "solucion": "Registrar el caso con el código de la oficina y la hora del error, y escalar de inmediato.",
-  "precauciones": null,
-  "escalamiento": "Grupo resolutor StarBranch",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "cierre del día, reportes, oficina, starbranch",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Registra el código de la oficina.",
-   "Anota la hora exacta del error.",
-   "Toma pantallazo del mensaje.",
-   "Escala de inmediato al grupo resolutor de StarBranch."
-  ],
-  "importante": "El cierre del día es crítico: escala sin demora.",
-  "tiempo_estimado": 3,
-  "nivel": "Avanzado",
-  "primer_contacto": false
- },
- {
-  "codigo": "OL-015",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Mantenimiento programado de la plataforma comercial",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Plataforma comercial",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se informa la ventana de mantenimiento en la que los aplicativos comerciales no estarán disponibles.",
-  "solucion": "Informar a los funcionarios la ventana y la hora estimada de restablecimiento.",
-  "precauciones": null,
-  "escalamiento": null,
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "mantenimiento, plataforma comercial, indisponibilidad",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Verifica la ventana de mantenimiento publicada.",
-   "Informa al funcionario el horario.",
-   "Indica la hora estimada de restablecimiento.",
-   "Registra el caso como informativo."
-  ],
-  "importante": "No escales casos durante la ventana informada.",
-  "tiempo_estimado": 2,
-  "nivel": "Básico",
-  "primer_contacto": true
- },
- {
-  "codigo": "OL-016",
-  "fuente": "Outlook",
-  "tipo": "Correo",
-  "titulo": "Perfiles y roles de los asesores en la plataforma comercial",
-  "categoria": "Aplicaciones de Negocio",
-  "subcategoria": "Plataforma comercial",
-  "empresa": "Banco Caja Social",
-  "descripcion": "Se recuerda que los cambios de perfil o rol de los asesores requieren aprobación del jefe inmediato.",
-  "solucion": "Registrar la solicitud con la aprobación y escalar al grupo de accesos.",
-  "precauciones": null,
-  "escalamiento": "Grupo de accesos",
-  "autor": null,
-  "fecha": null,
-  "palabras_clave": "perfiles, roles, asesores, accesos, plataforma comercial",
-  "base_conocimiento": null,
-  "visualizaciones": null,
-  "pasos": [
-   "Confirma el cambio de perfil o rol que se necesita.",
-   "Solicita la aprobación del jefe inmediato.",
-   "Registra la solicitud con la aprobación.",
-   "Escala al grupo de accesos."
-  ],
-  "importante": "Los cambios de rol sin aprobación no se tramitan.",
-  "tiempo_estimado": 3,
-  "nivel": "Intermedio",
-  "primer_contacto": false
- }
+  {
+    "codigo": "SN-001",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo habilitar el modo de intercambio en caché cuando Outlook no envía ni recibe correos?",
+    "categoria": "Aplicaciones de Ofimática y Colaboración",
+    "subcategoria": "Outlook",
+    "empresa": null,
+    "descripcion": "Outlook no envía ni recibe correos; se restablece activando el modo de intercambio en caché.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 2 meses",
+    "palabras_clave": "outlook, correo, modo caché, no envía, no recibe",
+    "base_conocimiento": "Chatbot",
+    "visualizaciones": 300,
+    "pasos": [
+      "Confirma con el usuario si Outlook muestra el mensaje \"Desconectado\" o \"Intentando conectar\" en la barra inferior.",
+      "Abre Outlook y ve a Archivo → Configuración de la cuenta → Configuración de la cuenta.",
+      "Selecciona la cuenta de correo y haz clic en Cambiar.",
+      "Activa la casilla \"Usar modo de intercambio en caché\" y guarda los cambios.",
+      "Cierra y vuelve a abrir Outlook. Envía un correo de prueba para confirmar el envío y la recepción."
+    ],
+    "importante": "El cambio solo se aplica después de reiniciar Outlook. Si el buzón es muy grande, la primera sincronización puede tardar varios minutos.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Tengo correos en la Bandeja de salida que no salen\"",
+        "\"No me llegan correos desde la mañana\"",
+        "En la barra inferior de Outlook aparece \"Desconectado\" o \"Intentando conectar…\""
+      ],
+      "preguntas": [
+        "¿Desde qué hora dejó de enviar o recibir?",
+        "¿El correo web sí funciona con el mismo usuario?",
+        "¿Le pasa solo a usted o a otros compañeros de la oficina?"
+      ],
+      "causas": [
+        "El modo de intercambio en caché quedó desactivado después de una actualización de Office.",
+        "El perfil perdió la conexión con el servidor de Exchange.",
+        "Archivo OST desactualizado o dañado."
+      ],
+      "guion": "Voy a ayudarle a reactivar una opción de Outlook que permite que el correo se sincronice. Le pediré cerrar y abrir Outlook al final.",
+      "verificacion": "El usuario envía un correo de prueba a su propio buzón y lo recibe; la barra inferior muestra \"Conectado a Microsoft Exchange\".",
+      "registrar": [
+        "Usuario y nombre del equipo",
+        "Versión de Outlook",
+        "Mensaje que mostraba la barra inferior",
+        "Resultado del correo de prueba"
+      ],
+      "capturas": [
+        {
+          "paso": 4,
+          "imagen": "img/capturas/outlook_cache.jpg",
+          "pie": "Configuración de la cuenta → Cambiar: casilla \"Usar modo de intercambio en caché\"."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-002",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo hacer que Excel 2003 vuelva a mostrar la información de un archivo que se abre en blanco?",
+    "categoria": "Aplicaciones de Ofimática y Colaboración",
+    "subcategoria": "Excel",
+    "empresa": null,
+    "descripcion": "Un archivo de Excel 2003 abre en blanco.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 2 meses",
+    "palabras_clave": "excel, excel 2003, archivo en blanco",
+    "base_conocimiento": "Chatbot",
+    "visualizaciones": 240,
+    "pasos": [
+      "Pide al usuario que abra el archivo y confirma que Excel se ve en blanco, sin celdas.",
+      "Ve al menú Ventana y selecciona Mostrar.",
+      "Elige el libro que aparece oculto y haz clic en Aceptar.",
+      "Si persiste, ve a Herramientas → Opciones → General y desmarca \"Omitir otras aplicaciones\".",
+      "Vuelve a abrir el archivo y valida que la información se visualice."
+    ],
+    "importante": "No elimines ni reemplaces el archivo del usuario. Si el archivo está dañado, solicita una copia de respaldo antes de repararlo.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Abro el Excel y se ve todo gris, sin celdas\"",
+        "\"El archivo abre pero no muestra nada\"",
+        "El nombre del archivo aparece en la barra de título pero la ventana está vacía."
+      ],
+      "preguntas": [
+        "¿Pasa con todos los archivos o solo con uno?",
+        "¿El archivo se abre con doble clic o desde Excel → Abrir?",
+        "¿Otro compañero puede abrir el mismo archivo?"
+      ],
+      "causas": [
+        "El libro quedó oculto (Ventana → Ocultar).",
+        "La opción \"Omitir otras aplicaciones\" impide abrir el archivo con doble clic.",
+        "Excel quedó abierto en segundo plano con otra instancia."
+      ],
+      "guion": "El archivo no está dañado; Excel lo está ocultando. Vamos a mostrarlo desde el menú Ventana.",
+      "verificacion": "El archivo abre con doble clic y se ven las celdas y la información.",
+      "registrar": [
+        "Nombre del archivo y ubicación",
+        "Versión de Excel",
+        "Opción que se ajustó (Mostrar u Omitir otras aplicaciones)"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/excel_mostrar.jpg",
+          "pie": "Ventana → Mostrar: seleccionar el libro oculto y Aceptar."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-003",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Qué hacer cuando al abrir un archivo de Excel no se visualiza la información de la hoja?",
+    "categoria": "Ofimática",
+    "subcategoria": "Excel",
+    "empresa": null,
+    "descripcion": "Error al ver la información al abrir archivos en Excel versión Office 2003.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "excel, office 2003, no se visualiza, hoja",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 221,
+    "pasos": [
+      "Valida la versión de Office instalada en el equipo del usuario.",
+      "Abre el archivo y revisa si las hojas están ocultas (clic derecho sobre las pestañas → Mostrar).",
+      "Verifica en la pestaña Vista que el zoom y la inmovilización de paneles no oculten la información.",
+      "Si el archivo se abre en modo protegido, haz clic en Habilitar edición.",
+      "Confirma con el usuario que la información de la hoja ya es visible."
+    ],
+    "importante": "Si el archivo viene de una fuente externa, valida con el usuario que sea confiable antes de habilitar la edición.",
+    "tiempo_estimado": 4,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Las hojas del archivo no aparecen\"",
+        "\"Solo veo una parte de la hoja y no puedo bajar\"",
+        "El archivo muestra la barra amarilla de Vista protegida."
+      ],
+      "preguntas": [
+        "¿Qué versión de Office tiene el equipo?",
+        "¿Ve las pestañas de las hojas en la parte inferior?",
+        "¿El archivo llegó por correo o se descargó de internet?"
+      ],
+      "causas": [
+        "Hojas ocultas por quien creó el archivo.",
+        "Zoom muy alto o paneles inmovilizados.",
+        "Vista protegida activa para archivos descargados."
+      ],
+      "guion": "Vamos a revisar tres opciones de visualización; el contenido sigue en el archivo, solo está oculto.",
+      "verificacion": "El usuario ve todas las hojas y puede desplazarse por la información.",
+      "registrar": [
+        "Nombre del archivo",
+        "Versión de Office",
+        "Ajuste aplicado (mostrar hojas, zoom, paneles o habilitar edición)"
+      ],
+      "capturas": [
+        {
+          "paso": 2,
+          "imagen": "img/capturas/excel_mostrar.jpg",
+          "pie": "Clic derecho sobre las pestañas → Mostrar, y seleccionar la hoja oculta."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-004",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo solicitar el acceso o el desbloqueo del usuario en Adminfo Smart+?",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Adminfo",
+    "empresa": null,
+    "descripcion": "Solicitud de acceso, creación o desbloqueo de usuario. El formulario admite un solo archivo de máximo 10 MB (Word o Excel).",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 2",
+    "fecha": "Hace aprox. 1 mes",
+    "palabras_clave": "adminfo, smart+, acceso, desbloqueo, creación de usuario",
+    "base_conocimiento": "Chatbot",
+    "visualizaciones": 184,
+    "pasos": [
+      "Identifica si el usuario necesita creación, acceso o desbloqueo en Adminfo Smart+.",
+      "Valida la identidad del funcionario con los datos establecidos.",
+      "Comparte el formulario de solicitud correspondiente y verifica que esté diligenciado y aprobado.",
+      "Adjunta el formulario al caso en un solo archivo de máximo 10 MB (Word o Excel).",
+      "Registra el caso y escálalo al grupo administrador de Adminfo."
+    ],
+    "importante": "Sin el formulario aprobado no se debe tramitar la solicitud. Revisa que el archivo no supere los 10 MB.",
+    "tiempo_estimado": 5,
+    "nivel": "Intermedio",
+    "primer_contacto": false,
+    "detalle": {
+      "sintomas": [
+        "\"No puedo entrar a Adminfo, dice usuario bloqueado\"",
+        "\"Soy nuevo y no tengo usuario de Adminfo\"",
+        "\"Me cambiaron de cargo y no veo las opciones\""
+      ],
+      "preguntas": [
+        "¿Necesita creación, acceso a un módulo o desbloqueo?",
+        "¿Tiene el formulario aprobado por el jefe inmediato?",
+        "¿Desde cuándo presenta el bloqueo?"
+      ],
+      "causas": [
+        "Intentos fallidos de contraseña.",
+        "Usuario nuevo sin creación en el aplicativo.",
+        "Cambio de cargo que requiere un perfil diferente."
+      ],
+      "guion": "Este trámite lo realiza el grupo administrador de Adminfo. Yo registro su solicitud con el formulario aprobado y le comparto el número del caso.",
+      "verificacion": "El caso queda registrado con el formulario adjunto y el usuario recibe el número del caso.",
+      "registrar": [
+        "Tipo de solicitud (creación, acceso o desbloqueo)",
+        "Documento y cargo del funcionario",
+        "Formulario aprobado (un solo archivo, máx. 10 MB)",
+        "Jefe que aprueba"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "SN-005",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Qué hacer cuando un archivo de Excel descargado desde la intranet no se muestra en pantalla?",
+    "categoria": "Ofimática",
+    "subcategoria": "Excel",
+    "empresa": "Fundación Grupo Social",
+    "descripcion": "Error al abrir un archivo de Excel descargado desde la intranet.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "excel, intranet, descarga, no se muestra",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 133,
+    "pasos": [
+      "Pide al usuario que descargue nuevamente el archivo desde la intranet.",
+      "Abre la carpeta Descargas y haz clic derecho sobre el archivo → Propiedades.",
+      "Si aparece la opción Desbloquear, márcala y haz clic en Aceptar.",
+      "Abre el archivo y haz clic en Habilitar edición si aparece la barra amarilla.",
+      "Valida que el contenido se muestre correctamente en pantalla."
+    ],
+    "importante": "Los archivos descargados de internet o de la intranet pueden quedar bloqueados por seguridad de Windows; desbloquéalos solo si provienen de una fuente oficial.",
+    "tiempo_estimado": 4,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Descargué el archivo de la intranet y no se ve nada\"",
+        "\"Me sale una barra amarilla y no puedo editar\"",
+        "El archivo abre en blanco solo cuando viene de la intranet."
+      ],
+      "preguntas": [
+        "¿El archivo se descargó hoy desde la intranet?",
+        "¿Aparece la barra amarilla de Vista protegida?",
+        "¿Otros archivos descargados abren bien?"
+      ],
+      "causas": [
+        "Windows bloquea los archivos descargados de internet.",
+        "Vista protegida activa.",
+        "Descarga incompleta."
+      ],
+      "guion": "Windows marca los archivos descargados como bloqueados por seguridad. Vamos a desbloquear este archivo, que viene de la intranet.",
+      "verificacion": "El archivo abre con el contenido visible y se puede editar.",
+      "registrar": [
+        "Nombre del archivo y ruta de la intranet",
+        "Se desbloqueó desde Propiedades (sí/no)"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/desbloquear.jpg",
+          "pie": "Propiedades del archivo → pestaña General → casilla Desbloquear."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-006",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo configurar Outlook contra Exchange para subgerentes y directores o asesores de microfinanzas?",
+    "categoria": "Ofimática",
+    "subcategoria": "Outlook",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Configuración del correo electrónico de subgerente contra Exchange.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 3",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "outlook, exchange, subgerente, director, microfinanzas",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 970,
+    "pasos": [
+      "Confirma el cargo del funcionario (subgerente, director o asesor de microfinanzas).",
+      "Abre el Panel de control → Correo → Mostrar perfiles y crea un perfil nuevo.",
+      "Ingresa la cuenta de correo del funcionario y deja que se configure automáticamente contra Exchange.",
+      "Si la configuración automática falla, ingresa los datos del servidor según el procedimiento interno.",
+      "Establece el nuevo perfil como predeterminado y valida el envío y la recepción."
+    ],
+    "importante": "Antes de crear el perfil, verifica si el usuario tiene archivos PST que deban conservarse.",
+    "tiempo_estimado": 8,
+    "nivel": "Avanzado",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Me cambiaron el equipo y no tengo el correo\"",
+        "\"Outlook me pide configurar una cuenta\"",
+        "Funcionario con cargo de subgerente, director o asesor de microfinanzas sin perfil de correo."
+      ],
+      "preguntas": [
+        "¿Cuál es el cargo y la oficina del funcionario?",
+        "¿El equipo es nuevo o fue formateado?",
+        "¿Puede ingresar al correo web?"
+      ],
+      "causas": [
+        "Equipo nuevo o formateado.",
+        "Perfil de correo dañado.",
+        "Cambio de cargo con buzones compartidos nuevos."
+      ],
+      "guion": "Vamos a crear un perfil de correo nuevo; sus correos están en el servidor, así que no se pierde información.",
+      "verificacion": "Outlook abre con el nuevo perfil y sincroniza bandeja de entrada, calendario y buzones compartidos.",
+      "registrar": [
+        "Cargo y oficina",
+        "Nombre del perfil creado",
+        "Buzones agregados",
+        "Resultado del correo de prueba"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "SN-007",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo configurar el correo electrónico del subgerente de oficina en Outlook 2010?",
+    "categoria": "Ofimática",
+    "subcategoria": "Outlook",
+    "empresa": null,
+    "descripcion": "Configuración del correo electrónico de subgerente en Office 2010.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "outlook 2010, correo, subgerente, oficina",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 825,
+    "pasos": [
+      "Valida que el equipo tenga instalado Outlook 2010 y que el usuario tenga licencia de correo.",
+      "Abre Panel de control → Correo → Agregar perfil.",
+      "Escribe el nombre del perfil y los datos de la cuenta del subgerente.",
+      "Completa el asistente y abre Outlook con el nuevo perfil.",
+      "Verifica que se sincronicen la bandeja de entrada y el calendario."
+    ],
+    "importante": "Outlook 2010 tiene limitaciones con algunos servicios nuevos. Si el usuario fue migrado a Office 365, revisa el lineamiento vigente.",
+    "tiempo_estimado": 7,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Me cambiaron el equipo y no tengo el correo\"",
+        "\"Outlook me pide configurar una cuenta\"",
+        "Funcionario con cargo de subgerente sin perfil de correo."
+      ],
+      "preguntas": [
+        "¿Cuál es el cargo y la oficina del funcionario?",
+        "¿El equipo es nuevo o fue formateado?",
+        "¿Puede ingresar al correo web?"
+      ],
+      "causas": [
+        "Equipo nuevo o formateado.",
+        "Perfil de correo dañado.",
+        "Cambio de cargo con buzones compartidos nuevos."
+      ],
+      "guion": "Vamos a crear un perfil de correo nuevo; sus correos están en el servidor, así que no se pierde información.",
+      "verificacion": "Outlook abre con el nuevo perfil y sincroniza bandeja de entrada, calendario y buzones compartidos.",
+      "registrar": [
+        "Cargo y oficina",
+        "Nombre del perfil creado",
+        "Buzones agregados",
+        "Resultado del correo de prueba"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "SN-008",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Dónde quedan las aplicaciones de oficina y el correo del subgerente tras migrar a Windows 10?",
+    "categoria": "Ofimática",
+    "subcategoria": "Outlook",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Ubicación de aplicaciones y configuración del correo del subgerente después de migrar a Windows 10.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "windows 10, migración, subgerente, correo, aplicaciones",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 646,
+    "pasos": [
+      "Confirma que el equipo del subgerente fue migrado a Windows 10.",
+      "Abre el menú Inicio y busca las aplicaciones de oficina por su nombre.",
+      "Ancla a la barra de tareas las aplicaciones que el usuario usa a diario.",
+      "Abre Outlook y valida que el perfil de correo se haya conservado; si no, configúralo nuevamente.",
+      "Verifica con el usuario el acceso a sus archivos y aplicaciones principales."
+    ],
+    "importante": "Si falta alguna aplicación del negocio después de la migración, escala a soporte en sitio con el nombre del equipo.",
+    "tiempo_estimado": 6,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Después de la migración no encuentro mis programas\"",
+        "\"No me aparece el correo en el equipo nuevo\"",
+        "Accesos directos que ya no están en el escritorio."
+      ],
+      "preguntas": [
+        "¿Cuándo se migró el equipo a Windows 10?",
+        "¿Qué aplicaciones usa a diario?",
+        "¿Outlook abre o pide configurar una cuenta?"
+      ],
+      "causas": [
+        "La migración no conserva los accesos directos del escritorio.",
+        "El perfil de Outlook no se migró."
+      ],
+      "guion": "Sus aplicaciones siguen instaladas; vamos a ubicarlas desde el menú Inicio y a dejarlas ancladas para que las tenga a la mano.",
+      "verificacion": "El usuario abre sus aplicaciones desde la barra de tareas y Outlook sincroniza.",
+      "registrar": [
+        "Nombre del equipo",
+        "Aplicaciones ancladas",
+        "Estado del perfil de correo"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "SN-009",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo configurar el perfil completo de correo de Outlook para el gerente de una oficina bancaria?",
+    "categoria": "Ofimática",
+    "subcategoria": "Outlook",
+    "empresa": "Fundación Grupo Social",
+    "descripcion": "Configuración del perfil de correo del gerente de oficina.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 4",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "outlook, perfil de correo, gerente, oficina",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 370,
+    "pasos": [
+      "Valida el cargo y la oficina del gerente.",
+      "Crea un nuevo perfil de correo en Panel de control → Correo.",
+      "Agrega la cuenta principal y los buzones compartidos de la oficina.",
+      "Configura la firma institucional y las reglas básicas si el usuario lo requiere.",
+      "Abre Outlook y valida la sincronización de todos los buzones."
+    ],
+    "importante": "Los buzones compartidos requieren permisos asignados previamente. Si no aparecen, verifica la solicitud de acceso.",
+    "tiempo_estimado": 8,
+    "nivel": "Avanzado",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Me cambiaron el equipo y no tengo el correo\"",
+        "\"Outlook me pide configurar una cuenta\"",
+        "Funcionario con cargo de gerente de oficina sin perfil de correo."
+      ],
+      "preguntas": [
+        "¿Cuál es el cargo y la oficina del funcionario?",
+        "¿El equipo es nuevo o fue formateado?",
+        "¿Puede ingresar al correo web?"
+      ],
+      "causas": [
+        "Equipo nuevo o formateado.",
+        "Perfil de correo dañado.",
+        "Cambio de cargo con buzones compartidos nuevos."
+      ],
+      "guion": "Vamos a crear un perfil de correo nuevo; sus correos están en el servidor, así que no se pierde información.",
+      "verificacion": "Outlook abre con el nuevo perfil y sincroniza bandeja de entrada, calendario y buzones compartidos.",
+      "registrar": [
+        "Cargo y oficina",
+        "Nombre del perfil creado",
+        "Buzones agregados",
+        "Resultado del correo de prueba"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "SN-010",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "Outlook – Correo sin conexión versión Office 2016 y Office 365",
+    "categoria": "Aplicaciones de Ofimática y Colaboración",
+    "subcategoria": "Outlook",
+    "empresa": null,
+    "descripcion": "Outlook no envía ni recibe correos porque está activa la opción \"Trabajar sin conexión\".",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 2",
+    "fecha": "Hace aprox. 1 mes",
+    "palabras_clave": "outlook, sin conexión, office 2016, office 365",
+    "base_conocimiento": "Chatbot",
+    "visualizaciones": 294,
+    "pasos": [
+      "Pregunta al usuario si en la parte inferior de Outlook aparece \"Trabajar sin conexión\".",
+      "Ve a la pestaña Enviar y recibir.",
+      "Haz clic en el botón Trabajar sin conexión para desactivarlo.",
+      "Haz clic en Enviar y recibir todas las carpetas.",
+      "Confirma que los correos pendientes salgan de la Bandeja de salida."
+    ],
+    "importante": "Si el botón no cambia de estado, revisa la conexión a internet o a la red de la oficina.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Los correos se quedan en la Bandeja de salida\"",
+        "\"No me llegan correos nuevos\"",
+        "En la parte inferior de Outlook aparece \"Trabajando sin conexión\"."
+      ],
+      "preguntas": [
+        "¿Qué dice la barra inferior de Outlook?",
+        "¿Hizo clic en algún botón de la pestaña Enviar y recibir?",
+        "¿Tiene internet en otras aplicaciones?"
+      ],
+      "causas": [
+        "Se activó por error el botón Trabajar sin conexión.",
+        "Outlook entra solo a ese modo cuando pierde la red por un momento."
+      ],
+      "guion": "Outlook está en modo sin conexión. Es un solo botón; lo desactivamos y los correos pendientes salen solos.",
+      "verificacion": "La barra inferior dice \"Conectado\" y la Bandeja de salida queda vacía.",
+      "registrar": [
+        "Versión de Office (2016 o 365)",
+        "Cantidad de correos pendientes en Bandeja de salida",
+        "Resultado de Enviar y recibir"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/outlook_sinconexion.jpg",
+          "pie": "Pestaña Enviar y recibir → botón Trabajar sin conexión (debe quedar desactivado)."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-011",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Qué hacer cuando Outlook informa que el buzón está lleno y el usuario no recibe ni envía correos?",
+    "categoria": "Ofimática",
+    "subcategoria": "Outlook",
+    "empresa": null,
+    "descripcion": "Buzón lleno en Outlook (Office 365); el usuario no recibe ni envía correos. Relacionado con el manejo de archivos PST.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "outlook, buzón lleno, pst, office 365",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 285,
+    "pasos": [
+      "Confirma el mensaje de buzón lleno y revisa el tamaño del buzón (Archivo → Herramientas → Limpieza de buzón).",
+      "Pide al usuario vaciar la carpeta de Elementos eliminados.",
+      "Mueve correos antiguos o con adjuntos pesados a un archivo PST local.",
+      "Ejecuta Enviar y recibir y valida que ya pueda enviar y recibir.",
+      "Documenta en el caso el tamaño del buzón antes y después."
+    ],
+    "importante": "Antes de mover correos a un PST, confirma la ubicación del archivo para no perder información.",
+    "tiempo_estimado": 6,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Me llegó un aviso de que el buzón está lleno\"",
+        "\"No puedo enviar correos\"",
+        "Barra roja en Outlook con el mensaje de buzón lleno."
+      ],
+      "preguntas": [
+        "¿Qué tamaño muestra el buzón?",
+        "¿Tiene correos con adjuntos pesados?",
+        "¿Ya tiene un archivo PST configurado?"
+      ],
+      "causas": [
+        "Correos con adjuntos pesados acumulados.",
+        "Carpeta Elementos eliminados sin vaciar.",
+        "Buzón sin depuración por mucho tiempo."
+      ],
+      "guion": "Su buzón llegó al límite de espacio. Vamos a liberar espacio sin borrar información importante, moviendo correos antiguos a un archivo local.",
+      "verificacion": "El buzón queda por debajo del límite y el usuario envía y recibe un correo de prueba.",
+      "registrar": [
+        "Tamaño del buzón antes y después",
+        "Ruta del archivo PST creado",
+        "Carpetas depuradas"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/outlook_buzon.jpg",
+          "pie": "Aviso de buzón lleno y Archivo → Herramientas → Limpieza de buzón."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-012",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo se instala y configura el aplicativo de CCTV en el equipo del subgerente?",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "CCTV",
+    "empresa": null,
+    "descripcion": "Instalación del aplicativo de monitoreo de cámaras en el equipo del subgerente.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "cctv, cámaras, monitoreo, subgerente, instalación",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 227,
+    "pasos": [
+      "Valida que el equipo del subgerente cumpla los requisitos del aplicativo de CCTV.",
+      "Ejecuta el instalador autorizado y sigue el asistente hasta finalizar.",
+      "Ingresa con el perfil del subgerente y ejecuta el aplicativo de monitoreo.",
+      "Configura la conexión con las cámaras de la oficina según los datos entregados.",
+      "Verifica que se visualicen todas las cámaras."
+    ],
+    "importante": "La instalación solo se realiza con el instalador autorizado. Si faltan datos de conexión, escala al área de seguridad física.",
+    "tiempo_estimado": 10,
+    "nivel": "Avanzado",
+    "primer_contacto": false,
+    "detalle": {
+      "sintomas": [
+        "\"El subgerente necesita ver las cámaras en su equipo\"",
+        "\"Cambiaron el equipo y no está el programa de cámaras\""
+      ],
+      "preguntas": [
+        "¿El equipo es nuevo o fue formateado?",
+        "¿La oficina tiene los datos de conexión de las cámaras?",
+        "¿El usuario tiene perfil de subgerente?"
+      ],
+      "causas": [
+        "Equipo nuevo sin el aplicativo.",
+        "Reinstalación de Windows."
+      ],
+      "guion": "La instalación del aplicativo de cámaras requiere permisos especiales. Registro la solicitud y el grupo encargado la programa con usted.",
+      "verificacion": "El subgerente visualiza todas las cámaras de la oficina en la consola.",
+      "registrar": [
+        "Oficina y nombre del equipo",
+        "Perfil del usuario",
+        "Cantidad de cámaras de la oficina"
+      ],
+      "capturas": [
+        {
+          "paso": 5,
+          "imagen": "img/capturas/cctv.jpg",
+          "pie": "Consola de monitoreo con las cámaras de la oficina."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-013",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Qué hacer si la consola de videovigilancia (CCTV) indica que se perdió la conexión a las cámaras?",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "CCTV",
+    "empresa": null,
+    "descripcion": "El funcionario no puede visualizar las cámaras porque la consola indica pérdida de conexión.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "cctv, videovigilancia, cámaras, sin conexión",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 122,
+    "pasos": [
+      "Pregunta si la pérdida de conexión es en todas las cámaras o solo en algunas.",
+      "Verifica que el equipo tenga conexión a la red de la oficina.",
+      "Cierra y abre nuevamente la consola de videovigilancia.",
+      "Si persiste, pide a la oficina comunicarse con el área central de monitoreo.",
+      "Registra el caso con la oficina, las cámaras afectadas y la hora de la falla."
+    ],
+    "importante": "Si ninguna cámara se visualiza, trátalo como prioridad alta porque afecta la seguridad de la oficina.",
+    "tiempo_estimado": 5,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Las cámaras salen en negro\"",
+        "\"La consola dice que se perdió la conexión\"",
+        "Algunas cámaras con el mensaje Sin señal."
+      ],
+      "preguntas": [
+        "¿Son todas las cámaras o solo algunas?",
+        "¿Desde qué hora se presenta?",
+        "¿El equipo tiene internet y red de la oficina?"
+      ],
+      "causas": [
+        "Pérdida de red en el equipo.",
+        "Falla en el grabador de la oficina.",
+        "Corte de energía en las cámaras."
+      ],
+      "guion": "Vamos a revisar primero la conexión de su equipo. Si el problema está en las cámaras, la oficina debe reportarlo al área central de monitoreo.",
+      "verificacion": "La consola vuelve a mostrar la imagen de las cámaras afectadas.",
+      "registrar": [
+        "Oficina",
+        "Cámaras afectadas",
+        "Hora de la falla",
+        "Si la falla es total o parcial"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/cctv.jpg",
+          "pie": "Consola con cámaras que muestran \"Sin conexión\"."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-014",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Qué hacer cuando no llegan las notificaciones de fraude por WhatsApp en Monitor Plus?",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Monitor Plus",
+    "empresa": "Banco Caja Social",
+    "descripcion": "No llegan las notificaciones de fraude por WhatsApp en Monitor Plus.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "monitor plus, fraude, whatsapp, notificaciones",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 12,
+    "pasos": [
+      "Valida el número de celular registrado para las notificaciones.",
+      "Confirma que el usuario tenga WhatsApp activo y con conexión.",
+      "Revisa en Monitor Plus que las notificaciones estén habilitadas para el usuario.",
+      "Consulta el manual de soporte de notificaciones por WhatsApp.",
+      "Si no se resuelve, escala con el detalle del caso y las evidencias."
+    ],
+    "importante": "Las alertas de fraude son críticas: si no llegan, informa al usuario que debe revisarlas directamente en la plataforma mientras se resuelve.",
+    "tiempo_estimado": 5,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"No me están llegando las alertas de fraude al WhatsApp\"",
+        "\"Antes me llegaban y dejaron de llegar\""
+      ],
+      "preguntas": [
+        "¿Cuál es el número registrado para notificaciones?",
+        "¿Cambió de número o de celular recientemente?",
+        "¿Le llegan otras notificaciones de WhatsApp?"
+      ],
+      "causas": [
+        "Número de celular desactualizado.",
+        "Notificaciones deshabilitadas para el usuario.",
+        "WhatsApp sin conexión o sin espacio en el celular."
+      ],
+      "guion": "Vamos a revisar que su número esté bien registrado y que las notificaciones estén activas en Monitor Plus.",
+      "verificacion": "El usuario recibe una notificación de prueba o se confirma la configuración correcta.",
+      "registrar": [
+        "Número registrado (últimos 4 dígitos)",
+        "Estado de las notificaciones en Monitor Plus",
+        "Fecha de la última alerta recibida"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/monitor_alertas.jpg",
+          "pie": "Monitor Plus → Configuración de notificaciones del usuario."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-015",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Qué hacer cuando la VPN conecta pero el escritorio remoto no permite acceder al equipo de sede?",
+    "categoria": "Ofimática",
+    "subcategoria": "Omega25",
+    "empresa": null,
+    "descripcion": "La VPN conecta pero falla el acceso por escritorio remoto (Omega25). Se debe desconectar la VPN y volver a intentar.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "vpn, escritorio remoto, omega25, equipo de sede",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 348,
+    "pasos": [
+      "Confirma que la VPN aparece conectada.",
+      "Desconecta la VPN y vuelve a conectarla.",
+      "Abre el escritorio remoto guardado para Omega25.",
+      "Verifica el nombre del equipo de sede y las credenciales.",
+      "Si persiste, valida con el usuario si el equipo de sede está encendido y escala con la evidencia."
+    ],
+    "importante": "El equipo de sede debe estar encendido y conectado a la red para poder acceder por escritorio remoto.",
+    "tiempo_estimado": 4,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"La VPN dice conectado pero no entra al escritorio remoto\"",
+        "\"El escritorio remoto dice que no encuentra el equipo\""
+      ],
+      "preguntas": [
+        "¿La VPN muestra el estado Conectado?",
+        "¿Qué mensaje muestra el escritorio remoto?",
+        "¿El equipo de la sede quedó encendido?"
+      ],
+      "causas": [
+        "Conexión VPN que quedó \"pegada\".",
+        "Equipo de sede apagado o suspendido.",
+        "Nombre del equipo mal escrito."
+      ],
+      "guion": "Vamos a desconectar y conectar de nuevo la VPN; eso renueva la conexión con la sede.",
+      "verificacion": "El usuario ingresa al equipo de sede y abre Omega25.",
+      "registrar": [
+        "Usuario y equipo de sede",
+        "Mensaje del escritorio remoto",
+        "Si el equipo de sede estaba encendido"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/rdp.jpg",
+          "pie": "Conexión a Escritorio remoto con el nombre del equipo de sede."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-016",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo instalar y vincular la aplicación de token en el teléfono del usuario para acceder a la VPN?",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "VPN OPTIMA",
+    "empresa": "Colmena Seguros",
+    "descripcion": "Configuración de FortiToken Mobile para la VPN Optima.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "vpn, token, fortitoken, celular, vpn optima",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 226,
+    "pasos": [
+      "Pide al usuario descargar FortiToken Mobile desde la tienda oficial de su celular.",
+      "Valida que haya recibido el correo o código de activación del token.",
+      "Abre la aplicación, selecciona agregar token y escanea el código QR o ingresa la clave.",
+      "Verifica que el token genere códigos.",
+      "Conecta la VPN Optima con el usuario y el código del token."
+    ],
+    "importante": "El código de activación tiene vigencia limitada. Si venció, solicita uno nuevo.",
+    "tiempo_estimado": 7,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Me pide un código de token y no lo tengo\"",
+        "\"Cambié de celular y perdí el token\""
+      ],
+      "preguntas": [
+        "¿Recibió el correo con el código de activación?",
+        "¿El celular es Android o iPhone?",
+        "¿Es la primera vez o cambió de celular?"
+      ],
+      "causas": [
+        "Usuario nuevo sin token vinculado.",
+        "Cambio de celular.",
+        "Código de activación vencido."
+      ],
+      "guion": "Vamos a instalar la aplicación de token en su celular y vincularla con el código que le llegó al correo.",
+      "verificacion": "El token genera códigos y el usuario conecta la VPN con su usuario y el código.",
+      "registrar": [
+        "Usuario",
+        "Si el código de activación estaba vigente",
+        "Resultado de la conexión a la VPN"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/token.jpg",
+          "pie": "Aplicación de token: agregar token y escanear el código QR."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-017",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Cómo resolver el error -455 de la VPN que se detiene en el 48 % desactivando SSL 3.0?",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "VPN OPTIMA",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Error -455 en la VPN; la conexión se detiene en el 48 %.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 5",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "vpn, error -455, 48%, ssl 3.0",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 190,
+    "pasos": [
+      "Confirma que la VPN se detiene en el 48 % y muestra el error -455.",
+      "Abre Opciones de internet desde el Panel de control.",
+      "En la pestaña Opciones avanzadas, desmarca \"Usar SSL 3.0\".",
+      "Aplica los cambios y reinicia el cliente de VPN.",
+      "Conecta nuevamente y valida que la conexión llegue al 100 %."
+    ],
+    "importante": "No modifiques otras opciones de seguridad del navegador. Documenta el cambio realizado en el caso.",
+    "tiempo_estimado": 6,
+    "nivel": "Avanzado",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"La VPN se queda en 48 % y sale un error\"",
+        "Mensaje con el código -455 en el cliente de VPN."
+      ],
+      "preguntas": [
+        "¿En qué porcentaje se detiene la conexión?",
+        "¿Qué número de error muestra?",
+        "¿Se actualizó algo en el equipo recientemente?"
+      ],
+      "causas": [
+        "La opción SSL 3.0 activa en Opciones de internet bloquea la negociación segura."
+      ],
+      "guion": "Este error es conocido y tiene solución rápida: vamos a cambiar una opción de seguridad en Opciones de internet.",
+      "verificacion": "La VPN llega al 100 % y muestra el estado Conectado.",
+      "registrar": [
+        "Código de error",
+        "Porcentaje donde se detenía",
+        "Ajuste aplicado (SSL 3.0 desmarcado)"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/vpn_455.jpg",
+          "pie": "Cliente de VPN detenido en el 48 % con el error -455."
+        },
+        {
+          "paso": 3,
+          "imagen": "img/capturas/inet_ssl.jpg",
+          "pie": "Opciones de internet → Opciones avanzadas → desmarcar \"Usar SSL 3.0\"."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "SN-018",
+    "fuente": "ServiceNow",
+    "tipo": "Artículo de conocimiento",
+    "titulo": "¿Qué hacer cuando la tablet no logra conectarse a la VPN (FortiClient)?",
+    "categoria": "Hardware",
+    "subcategoria": "Tablet",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Error de conexión de la tablet a la VPN por FortiClient.",
+    "solucion": null,
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": "Backoffice 1",
+    "fecha": "Hace 24 días",
+    "palabras_clave": "tablet, vpn, forticlient, conexión",
+    "base_conocimiento": "Base De Conocimiento para Resolutores",
+    "visualizaciones": 182,
+    "pasos": [
+      "Verifica que la tablet tenga conexión a internet.",
+      "Abre FortiClient y revisa que el perfil de VPN esté configurado.",
+      "Cierra la aplicación por completo y vuelve a abrirla.",
+      "Ingresa nuevamente las credenciales y el token.",
+      "Si persiste, elimina el perfil y vuelve a crearlo según el procedimiento."
+    ],
+    "importante": "Algunas redes públicas bloquean la VPN; prueba con otra red antes de escalar.",
+    "tiempo_estimado": 5,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"La tablet no conecta a la VPN\"",
+        "\"El FortiClient se queda conectando\""
+      ],
+      "preguntas": [
+        "¿La tablet tiene internet (abre una página web)?",
+        "¿Qué mensaje muestra la aplicación?",
+        "¿El token genera códigos?"
+      ],
+      "causas": [
+        "Tablet sin internet.",
+        "Perfil de VPN mal configurado.",
+        "Código de token vencido al ingresarlo."
+      ],
+      "guion": "Vamos a revisar la conexión a internet de la tablet y luego el perfil de la VPN.",
+      "verificacion": "La tablet conecta a la VPN y abre la aplicación de trabajo.",
+      "registrar": [
+        "Serial o identificación de la tablet",
+        "Mensaje de error",
+        "Si se recreó el perfil"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-001",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Fallas de correo por la migración de la Fundación a Office 365",
+    "categoria": "Aplicaciones de Ofimática y Colaboración",
+    "subcategoria": "Office 365",
+    "empresa": "Fundación Grupo Social",
+    "descripcion": "Solicitud constante de contraseña; error de certificado; no permite enviar ni recibir correos.",
+    "solucion": "Reperfilar el usuario y luego validar el ingreso al correo desde la web. Si ya fue migrado, el acceso web debe funcionar.",
+    "precauciones": "Guardar siempre el PST antes de reperfilar (sin respaldo la información no es recuperable). Desde la web no se ven los PST. Se puede predeterminar el buzón. Espacio de 50 GB. Licencia E1 Plus: solo web. E1 Full: escritorio y web, requiere mínimo Office 2019.",
+    "escalamiento": "DXC_SOPORTE EN SITIO (Office anterior a 2019)",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "correo, office 365, migración, contraseña, certificado, reperfilamiento, pst, e1 plus, e1 full",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Identifica los síntomas: solicitud constante de contraseña, error de certificado o no envía ni recibe correos.",
+      "Antes de cualquier cambio, guarda una copia del archivo PST del usuario.",
+      "Valida el tipo de licencia: E1 Plus (solo web) o E1 Full (web y escritorio).",
+      "Reperfila el usuario y valida el ingreso al correo desde la web.",
+      "Si el equipo tiene Office anterior a 2019, escala a soporte en sitio para la actualización."
+    ],
+    "importante": "Sin respaldo del PST la información podría no ser recuperable. Desde la web no se ven los PST: infórmalo al funcionario.",
+    "tiempo_estimado": 8,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Outlook me pide la contraseña a cada rato\"",
+        "\"Sale un error de certificado\"",
+        "\"No envío ni recibo correos desde la migración\""
+      ],
+      "preguntas": [
+        "¿La persona es de la Fundación?",
+        "¿Qué licencia tiene: E1 Plus o E1 Full?",
+        "¿Qué versión de Office tiene el equipo?"
+      ],
+      "causas": [
+        "Perfil de correo antiguo después de la migración a Office 365.",
+        "Office anterior a 2019, que no es compatible.",
+        "Licencia solo web (E1 Plus) usada en escritorio."
+      ],
+      "guion": "Su correo se migró a Office 365. Primero guardaremos una copia de sus correos y luego crearemos el perfil nuevo.",
+      "verificacion": "El usuario ingresa al correo web y, si su licencia lo permite, a Outlook de escritorio sin pedir contraseña.",
+      "registrar": [
+        "Tipo de licencia",
+        "Versión de Office",
+        "Copia del PST realizada (sí/no)",
+        "Si se escaló a soporte en sitio"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-002",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Biometría facial TransUnion – cambio de llave en el registro",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Biometría",
+    "empresa": "Fundación Grupo Social",
+    "descripcion": "Casos de falla en la biometría facial TransUnion.",
+    "solucion": "Ingresar a regedit, buscar la ruta Equipo\\HKEY_LOCAL_MACHINE\\SOFTWARE\\FUNDACION SOCIAL\\ControlTx y cambiar la llave TAsesor de ASEREM a ASEPRE.",
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "biometría, transunion, regedit, controltx, tasesor, aserem, asepre",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Confirma que la falla es en la biometría facial TransUnion.",
+      "Abre el Editor del registro (regedit) con permisos de administrador.",
+      "Ubica la ruta indicada en el comunicado para el aplicativo.",
+      "Cambia el valor de la llave TAsesor de ASEREM a ASEPRE.",
+      "Cierra el editor, reinicia el aplicativo y valida la biometría."
+    ],
+    "importante": "Modificar el registro de Windows es delicado: cambia únicamente la llave indicada.",
+    "tiempo_estimado": 5,
+    "nivel": "Avanzado",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"La biometría no valida al cliente\"",
+        "\"El aplicativo de biometría muestra error al iniciar\""
+      ],
+      "preguntas": [
+        "¿El error es en la biometría facial TransUnion?",
+        "¿Cuál es el valor actual de la llave TAsesor?",
+        "¿El usuario tiene permisos de administrador o se requiere apoyo?"
+      ],
+      "causas": [
+        "La llave TAsesor quedó con el valor ASEREM en lugar de ASEPRE."
+      ],
+      "guion": "Vamos a hacer un ajuste puntual en la configuración del equipo indicado en el comunicado; al final reiniciamos el aplicativo.",
+      "verificacion": "La biometría valida correctamente a un cliente de prueba.",
+      "registrar": [
+        "Nombre del equipo",
+        "Valor anterior y nuevo de la llave",
+        "Resultado de la validación"
+      ],
+      "capturas": [
+        {
+          "paso": 4,
+          "imagen": "img/capturas/regedit.jpg",
+          "pie": "Editor del registro: llave TAsesor con el valor ASEPRE."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "TM-003",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Prohibido sincronizar datos de clientes",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Sarlaft",
+    "empresa": null,
+    "descripcion": "El funcionario solicita sincronizar datos del cliente.",
+    "solucion": "No realizar la sincronización. Indicar al funcionario que debe actualizar en el PIC los datos y las novedades especiales que requiera.",
+    "precauciones": "Sincronizar fuerza los datos de los clientes y, si quedan mal, genera errores con Sarlaft por un proceso erróneo. La instrucción existe hace tiempo.",
+    "escalamiento": null,
+    "autor": "Coordinación Mesa de Ayuda",
+    "fecha": "16/10/2026",
+    "palabras_clave": "sincronizar, datos de clientes, pic, sarlaft, actualización de datos",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Si el funcionario pide sincronizar datos de un cliente, no realices la sincronización.",
+      "Explícale que la actualización de datos se hace en el PIC.",
+      "Orienta al funcionario para registrar allí las novedades especiales.",
+      "Documenta la orientación dada en el caso."
+    ],
+    "importante": "Sincronizar fuerza los datos del cliente y, si quedan mal, genera errores en Sarlaft.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Necesito que me sincronicen los datos del cliente\"",
+        "\"El cliente cambió de dirección y no aparece\""
+      ],
+      "preguntas": [
+        "¿Qué dato del cliente necesita actualizar?",
+        "¿El funcionario tiene acceso al PIC?"
+      ],
+      "causas": [
+        "Desconocimiento del lineamiento: la actualización solo se hace en el PIC."
+      ],
+      "guion": "Por lineamiento no se sincronizan datos de clientes desde la mesa de ayuda. La actualización se hace en el PIC y le indico cómo.",
+      "verificacion": "El funcionario registra la novedad en el PIC.",
+      "registrar": [
+        "Tipo de novedad del cliente (sin datos personales)",
+        "Orientación dada"
+      ],
+      "capturas": [
+        {
+          "paso": 2,
+          "imagen": "img/capturas/pic_actualizar.jpg",
+          "pie": "PIC → Actualización de datos del cliente."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "TM-004",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Recordatorio: validar identidad antes de restablecer contraseñas",
+    "categoria": "Accesos y Seguridad",
+    "subcategoria": "Contraseñas",
+    "empresa": null,
+    "descripcion": "Usuario solicita restablecer su contraseña.",
+    "solucion": "Validar la identidad del usuario con los datos establecidos antes de restablecer o desbloquear la cuenta.",
+    "precauciones": "Nunca solicitar ni compartir contraseñas por chat o llamada.",
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "contraseña, restablecer, validación de identidad, seguridad",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Solicita al usuario los datos de validación establecidos.",
+      "Verifica que coincidan con la información registrada.",
+      "Restablece la contraseña solo si la validación es correcta.",
+      "Indica al usuario que cambie la contraseña en el primer ingreso."
+    ],
+    "importante": "Nunca solicites ni compartas contraseñas por chat o llamada.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Olvidé mi contraseña\"",
+        "\"Necesito que me cambien la clave\""
+      ],
+      "preguntas": [
+        "¿El usuario responde correctamente los datos de validación?",
+        "¿La solicitud la hace el titular de la cuenta?"
+      ],
+      "causas": [
+        "Contraseña vencida u olvidada."
+      ],
+      "guion": "Por seguridad, antes de restablecer la contraseña debo validar algunos datos suyos.",
+      "verificacion": "El usuario inicia sesión y cambia la contraseña temporal.",
+      "registrar": [
+        "Validación realizada (sí/no)",
+        "Hora del restablecimiento"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-005",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Alerta: correos sospechosos de phishing",
+    "categoria": "Aplicaciones de Ofimática y Colaboración",
+    "subcategoria": "Outlook",
+    "empresa": null,
+    "descripcion": "Usuario recibe correos con enlaces o adjuntos sospechosos.",
+    "solucion": "Indicar al usuario que no abra enlaces ni adjuntos y que reporte el correo como phishing.",
+    "precauciones": "No reenviar el correo sospechoso a otros usuarios.",
+    "escalamiento": "Seguridad de la información",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "phishing, correo sospechoso, seguridad, outlook",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pregunta al usuario si abrió enlaces o descargó adjuntos del correo sospechoso.",
+      "Indícale que no interactúe con el correo.",
+      "Guíalo para reportar el correo como phishing desde Outlook.",
+      "Si abrió un enlace o ingresó datos, escala de inmediato a seguridad de la información."
+    ],
+    "importante": "No reenvíes el correo sospechoso a otros usuarios.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Me llegó un correo raro pidiendo actualizar mi clave\"",
+        "\"Abrí un enlace de un correo extraño\""
+      ],
+      "preguntas": [
+        "¿Abrió el enlace o descargó el adjunto?",
+        "¿Ingresó usuario o contraseña en alguna página?",
+        "¿A cuántos compañeros les llegó?"
+      ],
+      "causas": [
+        "Campaña de phishing dirigida a los funcionarios."
+      ],
+      "guion": "Gracias por reportarlo. No abra el correo ni sus adjuntos; vamos a reportarlo y, si ingresó datos, lo escalamos de inmediato.",
+      "verificacion": "El correo queda reportado y, si hubo exposición, el caso está escalado a seguridad.",
+      "registrar": [
+        "Asunto y remitente del correo",
+        "Si hubo interacción",
+        "Hora del reporte"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-006",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Ventana de mantenimiento programado de un aplicativo",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "General",
+    "empresa": null,
+    "descripcion": "El aplicativo no está disponible durante el mantenimiento.",
+    "solucion": "Informar al usuario la ventana de mantenimiento y la hora estimada de restablecimiento.",
+    "precauciones": "No escalar casos de indisponibilidad durante la ventana informada.",
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "mantenimiento, indisponibilidad, aplicativo, ventana",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Verifica si el aplicativo reportado está en la ventana de mantenimiento informada.",
+      "Informa al usuario el horario del mantenimiento.",
+      "Indica la hora estimada de restablecimiento.",
+      "Registra el caso como informativo, sin escalar."
+    ],
+    "importante": "No escales casos de indisponibilidad durante la ventana informada.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"El aplicativo no abre\"",
+        "\"Sale una página de mantenimiento\""
+      ],
+      "preguntas": [
+        "¿Qué aplicativo intenta abrir?",
+        "¿A qué hora lo intentó?"
+      ],
+      "causas": [
+        "Ventana de mantenimiento programado."
+      ],
+      "guion": "El aplicativo está en mantenimiento programado. Estará disponible de nuevo a la hora informada.",
+      "verificacion": "El usuario conoce el horario de restablecimiento.",
+      "registrar": [
+        "Aplicativo",
+        "Ventana de mantenimiento"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/mantenimiento.jpg",
+          "pie": "Mensaje que muestra el aplicativo durante el mantenimiento."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "TM-007",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Falla masiva en impresoras de red",
+    "categoria": "Hardware",
+    "subcategoria": "Impresoras",
+    "empresa": null,
+    "descripcion": "Varios usuarios reportan que no pueden imprimir.",
+    "solucion": "Registrar un caso principal y asociar los casos de los demás usuarios afectados.",
+    "precauciones": "Confirmar primero que no sea una falla del equipo del usuario.",
+    "escalamiento": "Soporte en sitio",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "impresoras, falla masiva, caso principal, imprimir",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Confirma que varios usuarios de la misma sede reportan la falla.",
+      "Descarta que sea una falla del equipo de un solo usuario.",
+      "Registra un caso principal de falla masiva.",
+      "Asocia los casos de los demás usuarios al caso principal.",
+      "Escala el caso principal a soporte en sitio."
+    ],
+    "importante": "Registrar un caso principal evita escalamientos duplicados.",
+    "tiempo_estimado": 4,
+    "nivel": "Intermedio",
+    "primer_contacto": false,
+    "detalle": {
+      "sintomas": [
+        "\"Nadie en la oficina puede imprimir\"",
+        "\"Los documentos se quedan en cola\""
+      ],
+      "preguntas": [
+        "¿Cuántos usuarios están afectados?",
+        "¿Es la misma impresora para todos?",
+        "¿La impresora muestra algún error en su pantalla?"
+      ],
+      "causas": [
+        "Falla en el servidor de impresión.",
+        "Impresora de red sin conexión."
+      ],
+      "guion": "Como afecta a varios usuarios, lo registraré como falla masiva para que soporte en sitio lo atienda con prioridad.",
+      "verificacion": "Existe un caso principal y los casos de los usuarios están asociados.",
+      "registrar": [
+        "Sede",
+        "Impresora afectada",
+        "Cantidad de usuarios",
+        "Número del caso principal"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-008",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Lineamiento: documentar la solución antes de cerrar un caso",
+    "categoria": "Procesos de Mesa de Ayuda",
+    "subcategoria": "Gestión de casos",
+    "empresa": null,
+    "descripcion": null,
+    "solucion": "Registrar en el caso la causa y la solución aplicada antes de cerrarlo.",
+    "precauciones": "Los casos sin documentación pueden ser devueltos por calidad.",
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "documentación, cierre de casos, servicenow, calidad",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Antes de cerrar, revisa que el caso tenga la causa identificada.",
+      "Describe la solución aplicada paso a paso.",
+      "Confirma con el usuario que el servicio quedó funcionando.",
+      "Cierra el caso con la categoría correcta."
+    ],
+    "importante": "Los casos sin documentación pueden ser devueltos por calidad.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "Caso listo para cerrar."
+      ],
+      "preguntas": [
+        "¿Está identificada la causa?",
+        "¿El usuario confirmó que funciona?"
+      ],
+      "causas": [
+        "Casos cerrados sin documentación que luego se reabren."
+      ],
+      "guion": "Antes de cerrar, ¿me confirma que ya funciona correctamente?",
+      "verificacion": "El caso tiene causa, solución y confirmación del usuario.",
+      "registrar": [
+        "Causa",
+        "Solución paso a paso",
+        "Confirmación del usuario",
+        "Categoría"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-009",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Recordatorio: escalar con evidencias completas",
+    "categoria": "Procesos de Mesa de Ayuda",
+    "subcategoria": "Escalamiento",
+    "empresa": null,
+    "descripcion": null,
+    "solucion": "Antes de escalar, adjuntar pantallazos del error, usuario, nombre del equipo y pasos realizados.",
+    "precauciones": "Escalar siempre al grupo resolutor correcto.",
+    "escalamiento": "Grupo resolutor correspondiente",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "escalamiento, evidencias, pantallazo, grupo resolutor",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Toma pantallazos del error.",
+      "Registra usuario, nombre del equipo y ubicación.",
+      "Describe los pasos que ya realizaste.",
+      "Escala al grupo resolutor correcto con toda la evidencia adjunta."
+    ],
+    "importante": "Un escalamiento incompleto retrasa la solución y puede ser devuelto.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "Caso que no se resolvió en primer contacto."
+      ],
+      "preguntas": [
+        "¿Tengo pantallazo del error?",
+        "¿Registré equipo y ubicación?",
+        "¿Anoté lo que ya se intentó?"
+      ],
+      "causas": [
+        "Casos devueltos por falta de información."
+      ],
+      "guion": "Voy a escalar su caso al grupo especializado con toda la información para que no tenga que repetirla.",
+      "verificacion": "El grupo resolutor recibe el caso completo y no lo devuelve.",
+      "registrar": [
+        "Pantallazo",
+        "Usuario, equipo y ubicación",
+        "Pasos realizados",
+        "Grupo resolutor"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-010",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Usuarios bloqueados por intentos fallidos",
+    "categoria": "Accesos y Seguridad",
+    "subcategoria": "Directorio Activo",
+    "empresa": null,
+    "descripcion": "El usuario no puede iniciar sesión porque su cuenta está bloqueada.",
+    "solucion": "Validar identidad, desbloquear la cuenta y pedir al usuario que cambie la contraseña.",
+    "precauciones": "Revisar si la contraseña guardada en otros dispositivos causa el bloqueo.",
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "bloqueo, usuario, directorio activo, inicio de sesión",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Valida la identidad del usuario.",
+      "Verifica en el Directorio Activo que la cuenta esté bloqueada.",
+      "Desbloquea la cuenta.",
+      "Pide al usuario cambiar la contraseña e iniciar sesión."
+    ],
+    "importante": "Si el bloqueo se repite, revisa contraseñas antiguas guardadas en el celular u otros equipos.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Mi usuario está bloqueado\"",
+        "\"No puedo iniciar sesión en el equipo\""
+      ],
+      "preguntas": [
+        "¿El usuario responde los datos de validación?",
+        "¿Cuántos intentos hizo?"
+      ],
+      "causas": [
+        "Intentos fallidos de contraseña.",
+        "Contraseña guardada en otro dispositivo."
+      ],
+      "guion": "Su cuenta se bloqueó por intentos fallidos. Después de validar su identidad la desbloqueo.",
+      "verificacion": "El usuario inicia sesión con normalidad.",
+      "registrar": [
+        "Usuario",
+        "Validación realizada",
+        "Hora del desbloqueo"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-011",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Fallas en aplicativos web después de la actualización del navegador",
+    "categoria": "Aplicaciones de Ofimática y Colaboración",
+    "subcategoria": "Navegadores",
+    "empresa": null,
+    "descripcion": "El aplicativo web no carga o muestra errores.",
+    "solucion": "Limpiar caché y cookies del navegador y volver a ingresar.",
+    "precauciones": "Validar que se use el navegador autorizado.",
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "navegador, caché, cookies, aplicativo web",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pregunta qué navegador usa el usuario y si se actualizó recientemente.",
+      "Abre la configuración del navegador → Borrar datos de navegación.",
+      "Borra la caché y las cookies.",
+      "Cierra el navegador, vuelve a abrirlo e ingresa al aplicativo."
+    ],
+    "importante": "Valida que el usuario esté usando el navegador autorizado para el aplicativo.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"La página se ve desordenada\"",
+        "\"El aplicativo web no carga desde ayer\""
+      ],
+      "preguntas": [
+        "¿Qué navegador usa?",
+        "¿Se actualizó recientemente?",
+        "¿Le pasa en otro navegador?"
+      ],
+      "causas": [
+        "Caché del navegador con archivos de la versión anterior."
+      ],
+      "guion": "Vamos a borrar los archivos temporales del navegador; no se pierden sus favoritos.",
+      "verificacion": "El aplicativo carga correctamente.",
+      "registrar": [
+        "Navegador y versión",
+        "Aplicativo afectado"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-012",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Lentitud en la conexión a la VPN",
+    "categoria": "Red",
+    "subcategoria": "VPN",
+    "empresa": null,
+    "descripcion": "La VPN conecta pero el acceso es lento.",
+    "solucion": "Validar la velocidad de internet del usuario y reiniciar la conexión antes de escalar.",
+    "precauciones": "Si varios usuarios reportan lo mismo, tratarlo como falla masiva.",
+    "escalamiento": "Redes",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "vpn, lentitud, conexión, internet",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pide al usuario hacer una prueba de velocidad de internet.",
+      "Desconecta y vuelve a conectar la VPN.",
+      "Si usa wifi, sugiere acercarse al router o conectarse por cable.",
+      "Si varios usuarios reportan lo mismo, regístralo como falla masiva."
+    ],
+    "importante": "Una conexión de internet lenta del usuario no es una falla de la VPN.",
+    "tiempo_estimado": 4,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"La VPN está muy lenta\"",
+        "\"Las aplicaciones se demoran mucho por VPN\""
+      ],
+      "preguntas": [
+        "¿Qué velocidad muestra la prueba de internet?",
+        "¿Está por wifi o por cable?",
+        "¿Otros compañeros reportan lo mismo?"
+      ],
+      "causas": [
+        "Internet del hogar lento.",
+        "Señal wifi débil.",
+        "Congestión en el canal de VPN."
+      ],
+      "guion": "Vamos a revisar primero la velocidad de su internet, porque la VPN depende de ella.",
+      "verificacion": "El usuario trabaja con tiempos de respuesta normales.",
+      "registrar": [
+        "Resultado de la prueba de velocidad",
+        "Tipo de conexión",
+        "Si es falla masiva"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-013",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Recordatorio: instalación de software solo con aprobación",
+    "categoria": "Software",
+    "subcategoria": "Instalaciones",
+    "empresa": null,
+    "descripcion": "Usuario solicita instalar un programa.",
+    "solucion": "Verificar que el software esté autorizado y que la solicitud tenga aprobación.",
+    "precauciones": "No instalar programas sin autorización.",
+    "escalamiento": "Soporte en sitio",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "instalación, software, aprobación, autorizado",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Verifica que el software solicitado esté en la lista de software autorizado.",
+      "Confirma que la solicitud tenga la aprobación del jefe inmediato.",
+      "Registra el caso con la aprobación adjunta.",
+      "Escala a soporte en sitio para la instalación."
+    ],
+    "importante": "No instales programas sin autorización.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": false,
+    "detalle": {
+      "sintomas": [
+        "\"Necesito que me instalen un programa\""
+      ],
+      "preguntas": [
+        "¿El software está en la lista autorizada?",
+        "¿Tiene la aprobación del jefe?"
+      ],
+      "causas": [
+        "Solicitudes sin aprobación."
+      ],
+      "guion": "La instalación requiere la aprobación de su jefe inmediato; con ella registro la solicitud para soporte en sitio.",
+      "verificacion": "El caso queda escalado con la aprobación adjunta.",
+      "registrar": [
+        "Software solicitado",
+        "Aprobación adjunta"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-014",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Teams no carga o se queda en blanco",
+    "categoria": "Aplicaciones de Ofimática y Colaboración",
+    "subcategoria": "Teams",
+    "empresa": null,
+    "descripcion": "Teams no abre, se queda cargando o en blanco.",
+    "solucion": "Cerrar sesión, borrar la caché de Teams y volver a iniciar sesión.",
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "teams, caché, no carga, pantalla en blanco",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Cierra Teams por completo, también desde el área de notificaciones.",
+      "Presiona Windows + R y escribe %appdata%\\Microsoft\\Teams.",
+      "Elimina el contenido de las carpetas de caché.",
+      "Abre Teams e inicia sesión nuevamente."
+    ],
+    "importante": "Borrar la caché no elimina chats ni archivos del usuario.",
+    "tiempo_estimado": 4,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Teams se queda en blanco\"",
+        "\"Teams no abre\""
+      ],
+      "preguntas": [
+        "¿Teams quedó abierto en el área de notificaciones?",
+        "¿Funciona Teams en el navegador?"
+      ],
+      "causas": [
+        "Caché de Teams dañada."
+      ],
+      "guion": "Vamos a limpiar los archivos temporales de Teams; sus chats y archivos están en la nube, no se pierden.",
+      "verificacion": "Teams abre e inicia sesión.",
+      "registrar": [
+        "Versión de Teams",
+        "Se limpió la caché (sí/no)"
+      ],
+      "capturas": [
+        {
+          "paso": 2,
+          "imagen": "img/capturas/teams_cache.jpg",
+          "pie": "Ventana Ejecutar con la ruta %appdata%\\Microsoft\\Teams."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "TM-015",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Recordatorio: tiempo de espera en línea de dos minutos",
+    "categoria": "Procesos de Mesa de Ayuda",
+    "subcategoria": "Indicadores",
+    "empresa": null,
+    "descripcion": "Se recuerda el manejo del tiempo de espera en línea durante la atención de llamadas y chats.",
+    "solucion": "Solicitar al usuario dos minutos de espera en línea para consultar la información y, si no se encuentra la solución en ese tiempo, retomarlo e informarle que se continúa validando.",
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "tiempo de espera, dos minutos, retomar usuario, llamadas, chat, atención",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Cuando necesites consultar información, pide al usuario dos minutos de espera en línea.",
+      "Busca primero en SIGECON con las palabras clave del error.",
+      "Si no encuentras la solución en ese tiempo, retoma al usuario e infórmale que continúas validando.",
+      "Registra en el caso la información consultada."
+    ],
+    "importante": "Evita pedir tiempos de espera adicionales: cada nueva espera alarga la interacción y genera inconformidad.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "Necesitas consultar información durante una llamada o chat."
+      ],
+      "preguntas": [
+        "¿Ya pediste los dos minutos al usuario?",
+        "¿Buscaste en SIGECON con palabras clave?"
+      ],
+      "causas": [
+        "Esperas largas sin informar al usuario."
+      ],
+      "guion": "¿Me permite dos minutos en línea mientras valido la información?",
+      "verificacion": "Retomas al usuario en dos minutos, con la solución o con el siguiente paso.",
+      "registrar": [
+        "Información consultada",
+        "Registro usado de SIGECON"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "TM-016",
+    "fuente": "Teams",
+    "tipo": "Comunicado",
+    "titulo": "Cambio de turno: dejar notas de casos pendientes",
+    "categoria": "Procesos de Mesa de Ayuda",
+    "subcategoria": "Gestión de casos",
+    "empresa": null,
+    "descripcion": null,
+    "solucion": "Dejar en el caso una nota con el estado y lo pendiente antes de terminar el turno.",
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "cambio de turno, seguimiento, notas, pendientes",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Antes de terminar el turno, revisa tus casos abiertos.",
+      "Deja en cada caso una nota con el estado actual.",
+      "Indica lo que está pendiente y con quién.",
+      "Informa al turno siguiente los casos prioritarios."
+    ],
+    "importante": "Una buena nota de seguimiento evita que el usuario tenga que explicar su caso de nuevo.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "Fin de turno con casos abiertos."
+      ],
+      "preguntas": [
+        "¿Todos mis casos tienen nota de estado?",
+        "¿Avisé los casos prioritarios?"
+      ],
+      "causas": [
+        "Casos sin seguimiento en el cambio de turno."
+      ],
+      "guion": "(Interno) Te dejo los casos pendientes con su estado y próximos pasos.",
+      "verificacion": "El turno siguiente conoce los casos prioritarios.",
+      "registrar": [
+        "Estado actual",
+        "Pendiente y responsable"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "OL-001",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Plataforma comercial – lentitud al ingresar a StarBranch en oficinas",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "StarBranch",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se reporta lentitud al iniciar sesión en StarBranch en algunas oficinas.",
+    "solucion": "Validar la conexión del equipo, cerrar y abrir nuevamente la aplicación. Si persiste en varias oficinas, asociar al caso principal.",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor StarBranch",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "starbranch, lentitud, plataforma comercial, oficina",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pregunta si la lentitud es solo en un equipo o en toda la oficina, y desde qué hora se presenta.",
+      "Pide al asesor abrir una página de la intranet para confirmar que el equipo tiene red.",
+      "Si la pantalla de ingreso se queda en \"Conectando con el servidor…\" por más de un minuto, cierra StarBranch por completo.",
+      "Vuelve a abrir StarBranch e ingresa con el usuario del asesor; anota cuánto tarda en cargar el menú principal.",
+      "Si solo un equipo está lento, reinícialo y prueba nuevamente.",
+      "Si afecta a toda la oficina o a varias oficinas, asocia el caso al caso principal y escala con el código de la oficina."
+    ],
+    "importante": "Una lentitud en varias oficinas puede indicar una falla general de la plataforma.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"StarBranch se queda pensando al iniciar sesión\"",
+        "\"La plataforma está muy lenta en toda la oficina\"",
+        "La pantalla de ingreso muestra \"Conectando con el servidor…\" por varios minutos."
+      ],
+      "preguntas": [
+        "¿Es en un solo equipo o en toda la oficina?",
+        "¿Desde qué hora se presenta?",
+        "¿La intranet y el correo abren normal?"
+      ],
+      "causas": [
+        "Congestión en el canal de la oficina.",
+        "Intermitencia en el servidor de la plataforma.",
+        "Equipo con muchos programas abiertos."
+      ],
+      "guion": "Vamos a validar si la lentitud es del equipo o de la oficina; si es general, lo asocio al caso que ya está en revisión.",
+      "verificacion": "El asesor ingresa a StarBranch y el menú principal carga con normalidad.",
+      "registrar": [
+        "Código de la oficina",
+        "Cantidad de equipos afectados",
+        "Hora de inicio",
+        "Tiempo de carga observado"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/sb_login.jpg",
+          "pie": "Pantalla de ingreso de StarBranch detenida en \"Conectando con el servidor…\"."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-002",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Plataforma comercial – sesión expirada al registrar operaciones en StarBranch",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "StarBranch",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Los asesores reportan que la sesión se cierra mientras registran operaciones.",
+    "solucion": "Indicar al asesor que vuelva a ingresar y valide si la operación quedó registrada antes de repetirla.",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor StarBranch",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "starbranch, sesión expirada, operaciones, asesor",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pregunta qué operación estaba registrando el asesor cuando se cerró la sesión.",
+      "Indica al asesor que haga clic en Aceptar en el mensaje de sesión expirada y vuelva a ingresar a StarBranch.",
+      "Antes de repetir la operación, consulta en el historial del cliente si la operación quedó registrada.",
+      "Si no quedó registrada, pide realizarla nuevamente; si quedó, no la repitas para evitar duplicados.",
+      "Recomienda no dejar la sesión inactiva más de 15 minutos mientras atiende al cliente.",
+      "Si la sesión se cierra con frecuencia, registra la hora de cada evento y escala."
+    ],
+    "importante": "Repetir una operación sin validar puede generar registros duplicados.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Me sacó de la plataforma mientras registraba\"",
+        "Mensaje \"Su sesión ha expirado\" en StarBranch.",
+        "\"No sé si la operación quedó hecha\""
+      ],
+      "preguntas": [
+        "¿Qué operación estaba registrando?",
+        "¿Cuánto tiempo estuvo inactiva la pantalla?",
+        "¿Le ha pasado más veces hoy?"
+      ],
+      "causas": [
+        "Tiempo de inactividad superado.",
+        "Intermitencia en la conexión con el servidor."
+      ],
+      "guion": "No se preocupe: primero revisamos si la operación quedó registrada, para no hacerla dos veces.",
+      "verificacion": "La operación queda registrada una sola vez y el asesor continúa trabajando.",
+      "registrar": [
+        "Código de la oficina",
+        "Usuario del asesor",
+        "Tipo de operación",
+        "Hora de cada cierre de sesión"
+      ],
+      "capturas": [
+        {
+          "paso": 2,
+          "imagen": "img/capturas/sb_sesion.jpg",
+          "pie": "Mensaje de sesión expirada en StarBranch."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-003",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Nueva versión de StarBranch en las oficinas",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "StarBranch",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se informa la actualización de la versión de StarBranch en los equipos de las oficinas.",
+    "solucion": "Si el equipo no tiene la nueva versión, reiniciarlo para que se aplique la actualización.",
+    "precauciones": null,
+    "escalamiento": "Soporte en sitio",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "starbranch, actualización, versión, oficinas",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "En StarBranch abre el menú Ayuda → Acerca de y revisa el número de versión.",
+      "Compara la versión con la informada en el comunicado.",
+      "Si no es la nueva versión, pide al asesor cerrar todo y reiniciar el equipo (la actualización se aplica al iniciar).",
+      "Abre StarBranch y valida la versión nuevamente.",
+      "Si después del reinicio la versión sigue igual, escala a soporte en sitio con el nombre del equipo."
+    ],
+    "importante": "La actualización se aplica al reiniciar; el equipo debe estar conectado a la red.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"No me aparecen las opciones nuevas\"",
+        "\"A mi compañero le cambió la plataforma y a mí no\""
+      ],
+      "preguntas": [
+        "¿Qué versión muestra Ayuda → Acerca de?",
+        "¿El equipo se reinició hoy?"
+      ],
+      "causas": [
+        "Equipo que no se ha reiniciado desde la publicación.",
+        "Falla en la distribución automática."
+      ],
+      "guion": "La nueva versión se instala cuando el equipo se reinicia. Vamos a validar la versión que tiene.",
+      "verificacion": "Ayuda → Acerca de muestra la versión nueva.",
+      "registrar": [
+        "Nombre del equipo",
+        "Versión encontrada",
+        "Si se reinició"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/sb_version.jpg",
+          "pie": "StarBranch → Ayuda → Acerca de: número de versión instalado."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-004",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Ingreso a la venta de seguros desde StarWeb (StarForce Mobile)",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "StarWeb",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Recordatorio de los requisitos para ingresar a las URL de venta de seguros.",
+    "solucion": "Validar que el asesor esté conectado a la VPN o a la red de la oficina antes de ingresar a la URL.",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor StarWeb",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "starweb, starforce mobile, venta de seguros, url, vpn",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Confirma que el asesor esté conectado a la red de la oficina o a la VPN.",
+      "Abre StarWeb (StarForce Mobile) con el usuario del asesor.",
+      "Ingresa por el menú a la opción de venta de seguros.",
+      "Si aparece el mensaje \"No es posible acceder al servicio\", valida la conexión y que el navegador sea el autorizado.",
+      "Borra la caché del navegador y vuelve a intentar.",
+      "Si no carga, escala con el pantallazo y la URL que intenta abrir."
+    ],
+    "importante": "Sin VPN o red de la oficina, las URL de venta no cargan.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"No me abre la venta de seguros\"",
+        "Mensaje \"No es posible acceder al servicio\" en StarWeb."
+      ],
+      "preguntas": [
+        "¿Está en la oficina o por VPN?",
+        "¿Qué navegador usa?",
+        "¿Otras opciones de StarWeb funcionan?"
+      ],
+      "causas": [
+        "Ingreso sin VPN.",
+        "Navegador no autorizado.",
+        "Caché del navegador."
+      ],
+      "guion": "La venta de seguros solo abre desde la red del banco o por VPN; revisemos su conexión.",
+      "verificacion": "El asesor ingresa a la URL de venta de seguros.",
+      "registrar": [
+        "Usuario del asesor",
+        "Tipo de conexión",
+        "Navegador",
+        "URL y mensaje de error"
+      ],
+      "capturas": [
+        {
+          "paso": 4,
+          "imagen": "img/capturas/sw_seguros.jpg",
+          "pie": "StarWeb: mensaje al intentar ingresar a la venta de seguros."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-005",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Actualización de datos de clientes en el PIC",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "PIC",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se recuerda que la actualización de datos de los clientes se realiza únicamente en el PIC.",
+    "solucion": "Orientar al funcionario para actualizar los datos en el PIC; no realizar sincronizaciones.",
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "pic, actualización de datos, clientes, sincronización",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Recuerda al funcionario que los datos de clientes se actualizan únicamente en el PIC.",
+      "Guíalo a ingresar al PIC y buscar al cliente por tipo y número de documento.",
+      "Indícale abrir la opción Actualización de datos.",
+      "Verifica que registre todas las novedades (dirección, teléfono, actividad económica).",
+      "Pídele guardar y confirmar el mensaje de actualización exitosa.",
+      "No realices sincronizaciones de datos desde la mesa de ayuda."
+    ],
+    "importante": "La sincronización de datos de clientes no está permitida.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Cómo actualizo la dirección de un cliente\"",
+        "\"Necesito que me sincronicen los datos\""
+      ],
+      "preguntas": [
+        "¿Qué dato necesita actualizar?",
+        "¿Tiene acceso al PIC?"
+      ],
+      "causas": [
+        "Desconocimiento del procedimiento."
+      ],
+      "guion": "La actualización se hace en el PIC; le indico paso a paso dónde está la opción.",
+      "verificacion": "El PIC muestra el mensaje de actualización exitosa.",
+      "registrar": [
+        "Tipo de novedad",
+        "Orientación dada"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/pic_actualizar.jpg",
+          "pie": "PIC → Actualización de datos del cliente."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-006",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Sarlaft – errores en la validación de clientes",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Sarlaft",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se presentan errores en la validación de clientes cuando sus datos quedaron incompletos o mal registrados.",
+    "solucion": "Verificar que los datos del cliente estén actualizados en el PIC y registrar el caso con el número de identificación.",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor Sarlaft",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "sarlaft, validación, clientes, datos",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pide al asesor el mensaje exacto que muestra Sarlaft al validar al cliente.",
+      "Si el mensaje indica datos incompletos, revisa con el asesor la información del cliente en el PIC.",
+      "Orienta la actualización de los datos faltantes en el PIC.",
+      "Pide repetir la validación en Sarlaft después de actualizar.",
+      "Si el error persiste, registra el caso con el número de identificación del cliente y el pantallazo.",
+      "Escala al grupo resolutor de Sarlaft."
+    ],
+    "importante": "No compartas datos personales del cliente fuera del caso.",
+    "tiempo_estimado": 4,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Sarlaft no me deja validar al cliente\"",
+        "Mensaje de validación con código de error."
+      ],
+      "preguntas": [
+        "¿Qué código o mensaje muestra?",
+        "¿Los datos del cliente están completos en el PIC?"
+      ],
+      "causas": [
+        "Datos del cliente incompletos o mal registrados.",
+        "Falla del servicio de validación."
+      ],
+      "guion": "Este error suele aparecer cuando faltan datos del cliente. Revisemos primero la información en el PIC.",
+      "verificacion": "Sarlaft valida al cliente sin errores.",
+      "registrar": [
+        "Identificación del cliente",
+        "Código de error",
+        "Pantallazo"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/sarlaft_error.jpg",
+          "pie": "Sarlaft: mensaje de error en la validación del cliente."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-007",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Biometría facial – fallas en la validación de identidad del cliente",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Biometría",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Algunos puntos reportan fallas al validar la identidad del cliente con biometría facial.",
+    "solucion": "Verificar la cámara del equipo y la configuración del aplicativo; si persiste, escalar con pantallazo del error.",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor Biometría",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "biometría facial, validación de identidad, cámara, cliente",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pregunta qué mensaje muestra el aplicativo de biometría.",
+      "Verifica que la cámara del equipo funcione en otra aplicación (por ejemplo, la app Cámara de Windows).",
+      "Si la cámara no funciona, revisa que esté conectada y prueba en otro puerto USB.",
+      "Revisa en la configuración del aplicativo que esté seleccionada la cámara correcta.",
+      "Reinicia el aplicativo y realiza la validación nuevamente con buena iluminación.",
+      "Si persiste, escala con el pantallazo del error."
+    ],
+    "importante": "Revisa también el comunicado de Teams sobre la llave TAsesor para la biometría TransUnion.",
+    "tiempo_estimado": 4,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"La biometría no reconoce al cliente\"",
+        "Mensaje \"No se detecta la cámara\".",
+        "\"La cámara se ve en negro\""
+      ],
+      "preguntas": [
+        "¿La cámara funciona en otra aplicación?",
+        "¿Qué mensaje aparece?",
+        "¿Pasa con todos los clientes?"
+      ],
+      "causas": [
+        "Cámara desconectada.",
+        "Cámara incorrecta seleccionada.",
+        "Mala iluminación."
+      ],
+      "guion": "Revisemos primero la cámara del equipo y luego la configuración del aplicativo.",
+      "verificacion": "La biometría valida la identidad del cliente.",
+      "registrar": [
+        "Equipo",
+        "Mensaje de error",
+        "Resultado de la prueba de cámara"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/bio_camara.jpg",
+          "pie": "Aplicativo de biometría con el mensaje de cámara no detectada."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-008",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Adminfo Smart+ – creación de usuarios para nuevos asesores",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Adminfo",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se informa el procedimiento para solicitar usuarios de Adminfo Smart+ para asesores nuevos.",
+    "solucion": "Diligenciar el formulario de creación de usuario y adjuntarlo en un solo archivo (máx. 10 MB).",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor Adminfo",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "adminfo, smart+, creación de usuario, asesores",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Comparte el formulario de creación de usuario.",
+      "Verifica que esté diligenciado y aprobado.",
+      "Adjunta el formulario en un solo archivo de máximo 10 MB.",
+      "Registra el caso y escálalo al grupo de Adminfo."
+    ],
+    "importante": "Sin aprobación del jefe inmediato no se crea el usuario.",
+    "tiempo_estimado": 4,
+    "nivel": "Básico",
+    "primer_contacto": false,
+    "detalle": {
+      "sintomas": [
+        "\"Llegó un asesor nuevo y no tiene usuario de Adminfo\""
+      ],
+      "preguntas": [
+        "¿El formulario está aprobado?",
+        "¿Está en un solo archivo de máximo 10 MB?"
+      ],
+      "causas": [
+        "Asesor nuevo."
+      ],
+      "guion": "La creación la hace el grupo de Adminfo; registro la solicitud con el formulario aprobado.",
+      "verificacion": "El caso queda escalado con el formulario adjunto.",
+      "registrar": [
+        "Asesor nuevo y cargo",
+        "Oficina",
+        "Formulario aprobado"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "OL-009",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "@ndreu Xpress – no carga la consulta de productos del cliente",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "@ndreu Xpress",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Los asesores reportan que la consulta de productos del cliente no carga.",
+    "solucion": "Limpiar la caché del navegador, volver a ingresar y validar si el error es general.",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor @ndreu Xpress",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "andreu xpress, consulta de productos, no carga, cliente",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pregunta si la falla es con un cliente o con todos.",
+      "Pide al asesor limpiar la caché del navegador.",
+      "Cierra el navegador y vuelve a ingresar a @ndreu Xpress.",
+      "Consulta nuevamente los productos del cliente.",
+      "Si sigue apareciendo \"Tiempo de espera agotado\", valida con otro asesor de la oficina.",
+      "Si el error es general, asócialo al caso principal."
+    ],
+    "importante": "Verifica si otros asesores reportan la misma falla.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"No carga la consulta de productos\"",
+        "Mensaje \"Tiempo de espera agotado\"."
+      ],
+      "preguntas": [
+        "¿Es con un cliente o con todos?",
+        "¿A otros asesores les pasa?"
+      ],
+      "causas": [
+        "Caché del navegador.",
+        "Intermitencia del servicio de consulta."
+      ],
+      "guion": "Vamos a limpiar la caché del navegador y volver a consultar.",
+      "verificacion": "Se visualizan los productos del cliente.",
+      "registrar": [
+        "Oficina",
+        "Mensaje",
+        "Si es general"
+      ],
+      "capturas": [
+        {
+          "paso": 4,
+          "imagen": "img/capturas/andreu_productos.jpg",
+          "pie": "@ndreu Xpress: consulta de productos con tiempo de espera agotado."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-010",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Monitor Plus – notificaciones de alertas de fraude",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Monitor Plus",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se recuerda el procedimiento cuando las alertas de fraude no se visualizan o no llegan.",
+    "solucion": "Consultar el manual de soporte de Monitor Plus y escalar con el detalle del caso.",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor Monitor Plus",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "monitor plus, fraude, alertas, notificaciones",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pregunta qué alertas de fraude no se visualizan.",
+      "Consulta el manual de soporte de Monitor Plus.",
+      "Valida la configuración de notificaciones del usuario.",
+      "Escala con el detalle del caso si no se resuelve."
+    ],
+    "importante": "Las alertas de fraude son prioritarias.",
+    "tiempo_estimado": 4,
+    "nivel": "Intermedio",
+    "primer_contacto": false,
+    "detalle": {
+      "sintomas": [
+        "\"No veo las alertas de fraude\"",
+        "\"Las alertas no llegan\""
+      ],
+      "preguntas": [
+        "¿Qué alertas no se visualizan?",
+        "¿Desde cuándo?"
+      ],
+      "causas": [
+        "Notificaciones deshabilitadas.",
+        "Falla del servicio de alertas."
+      ],
+      "guion": "Revisemos la configuración de sus notificaciones; si no se corrige, lo escalo al grupo de Monitor Plus.",
+      "verificacion": "Las alertas se visualizan o el caso queda escalado.",
+      "registrar": [
+        "Tipo de alerta",
+        "Fecha de la última alerta"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/monitor_alertas.jpg",
+          "pie": "Monitor Plus → Configuración de notificaciones."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-011",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Omega25 – acceso por escritorio remoto para asesores comerciales",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Omega25",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Lineamiento de acceso a Omega25 por escritorio remoto para asesores que trabajan fuera de la oficina.",
+    "solucion": "Conectar la VPN, ingresar por el escritorio remoto guardado y validar el acceso.",
+    "precauciones": null,
+    "escalamiento": "Redes",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "omega25, escritorio remoto, vpn, asesores",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Conecta la VPN del asesor.",
+      "Abre el escritorio remoto guardado para Omega25.",
+      "Ingresa con las credenciales del asesor.",
+      "Valida el acceso a la aplicación."
+    ],
+    "importante": "El acceso solo funciona con la VPN conectada.",
+    "tiempo_estimado": 4,
+    "nivel": "Intermedio",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Estoy fuera de la oficina y necesito Omega25\""
+      ],
+      "preguntas": [
+        "¿Tiene VPN y token?",
+        "¿Tiene el escritorio remoto guardado?"
+      ],
+      "causas": [
+        "Asesor sin VPN conectada."
+      ],
+      "guion": "Primero conectamos la VPN y luego abrimos el escritorio remoto.",
+      "verificacion": "El asesor ingresa a Omega25.",
+      "registrar": [
+        "Usuario",
+        "Equipo de sede"
+      ],
+      "capturas": [
+        {
+          "paso": 2,
+          "imagen": "img/capturas/rdp.jpg",
+          "pie": "Conexión a Escritorio remoto guardada para Omega25."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-012",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Intranet – publicación de nuevos productos y tarifas",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Intranet",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se publican en la intranet los nuevos productos y tarifas de la plataforma comercial.",
+    "solucion": "Orientar al funcionario para consultar la información en la intranet.",
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "intranet, productos, tarifas, plataforma comercial",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Ingresa a la intranet.",
+      "Ubica la sección de productos y tarifas.",
+      "Comparte con el funcionario la ruta de consulta.",
+      "Confirma que encontró la información."
+    ],
+    "importante": "Consulta siempre la versión más reciente publicada.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"Dónde encuentro las tarifas nuevas\""
+      ],
+      "preguntas": [
+        "¿Qué producto busca?"
+      ],
+      "causas": [
+        "Publicación reciente en la intranet."
+      ],
+      "guion": "Las tarifas están publicadas en la intranet; le comparto la ruta.",
+      "verificacion": "El funcionario encuentra la información.",
+      "registrar": [
+        "Producto consultado"
+      ],
+      "capturas": []
+    }
+  },
+  {
+    "codigo": "OL-013",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Plataforma comercial – error al imprimir certificados y extractos",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "StarBranch",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se reportan fallas al imprimir certificados y extractos desde la plataforma comercial.",
+    "solucion": "Validar la impresora predeterminada del equipo y probar la impresión nuevamente.",
+    "precauciones": null,
+    "escalamiento": "Soporte en sitio",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "certificados, extractos, impresión, plataforma comercial",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Pregunta si falla solo con certificados y extractos o con cualquier impresión.",
+      "Verifica en Configuración → Impresoras que la impresora correcta esté como predeterminada.",
+      "Imprime una página de prueba.",
+      "En la plataforma comercial vuelve a generar el certificado o extracto.",
+      "Si aparece \"No se pudo enviar el documento a la impresora\", guarda el documento en PDF como alternativa para el cliente.",
+      "Si falla, escala a soporte en sitio."
+    ],
+    "importante": "Revisa que la impresora tenga papel y esté encendida.",
+    "tiempo_estimado": 3,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"No imprime el certificado\"",
+        "Mensaje \"No se pudo enviar el documento a la impresora\"."
+      ],
+      "preguntas": [
+        "¿Imprime otros documentos?",
+        "¿Qué impresora está predeterminada?"
+      ],
+      "causas": [
+        "Impresora predeterminada incorrecta.",
+        "Impresora sin conexión."
+      ],
+      "guion": "Revisemos qué impresora tiene predeterminada; mientras tanto puede entregar el certificado en PDF.",
+      "verificacion": "El certificado se imprime.",
+      "registrar": [
+        "Oficina",
+        "Impresora",
+        "Resultado de la página de prueba"
+      ],
+      "capturas": [
+        {
+          "paso": 4,
+          "imagen": "img/capturas/sb_certificados.jpg",
+          "pie": "Certificados y extractos: error al enviar a la impresora."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-014",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Plataforma comercial – falla al generar reportes de cierre del día",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "StarBranch",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Algunas oficinas no pueden generar los reportes de cierre del día.",
+    "solucion": "Registrar el caso con el código de la oficina y la hora del error, y escalar de inmediato.",
+    "precauciones": null,
+    "escalamiento": "Grupo resolutor StarBranch",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "cierre del día, reportes, oficina, starbranch",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Registra el código de la oficina y el usuario que genera el reporte.",
+      "Anota la hora exacta del error.",
+      "Toma pantallazo del mensaje completo, incluido el código del error.",
+      "Pregunta si otras oficinas de la zona reportan lo mismo.",
+      "Escala de inmediato al grupo resolutor de StarBranch: el cierre del día no puede quedar pendiente."
+    ],
+    "importante": "El cierre del día es crítico: escala sin demora.",
+    "tiempo_estimado": 3,
+    "nivel": "Avanzado",
+    "primer_contacto": false,
+    "detalle": {
+      "sintomas": [
+        "\"No puedo sacar el reporte de cierre\"",
+        "Mensaje de error al generar el reporte."
+      ],
+      "preguntas": [
+        "¿Qué código de error muestra?",
+        "¿A qué hora ocurrió?"
+      ],
+      "causas": [
+        "Falla en el proceso de cierre en el servidor."
+      ],
+      "guion": "Este caso se atiende con prioridad; lo escalo de inmediato con el pantallazo.",
+      "verificacion": "El caso queda escalado con prioridad.",
+      "registrar": [
+        "Código de oficina",
+        "Hora",
+        "Pantallazo",
+        "Código del error"
+      ],
+      "capturas": [
+        {
+          "paso": 3,
+          "imagen": "img/capturas/sb_cierre.jpg",
+          "pie": "Reportes de cierre del día: mensaje de error."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-015",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Mantenimiento programado de la plataforma comercial",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Plataforma comercial",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se informa la ventana de mantenimiento en la que los aplicativos comerciales no estarán disponibles.",
+    "solucion": "Informar a los funcionarios la ventana y la hora estimada de restablecimiento.",
+    "precauciones": null,
+    "escalamiento": null,
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "mantenimiento, plataforma comercial, indisponibilidad",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Verifica la ventana de mantenimiento publicada.",
+      "Informa al funcionario el horario.",
+      "Indica la hora estimada de restablecimiento.",
+      "Registra el caso como informativo."
+    ],
+    "importante": "No escales casos durante la ventana informada.",
+    "tiempo_estimado": 2,
+    "nivel": "Básico",
+    "primer_contacto": true,
+    "detalle": {
+      "sintomas": [
+        "\"La plataforma no abre\""
+      ],
+      "preguntas": [
+        "¿A qué hora intentó ingresar?"
+      ],
+      "causas": [
+        "Ventana de mantenimiento."
+      ],
+      "guion": "La plataforma está en mantenimiento programado; estará disponible a la hora informada.",
+      "verificacion": "El funcionario conoce el horario.",
+      "registrar": [
+        "Hora del reporte"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/mantenimiento.jpg",
+          "pie": "Mensaje que muestra la plataforma durante el mantenimiento."
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "OL-016",
+    "fuente": "Outlook",
+    "tipo": "Correo",
+    "titulo": "Perfiles y roles de los asesores en la plataforma comercial",
+    "categoria": "Aplicaciones de Negocio",
+    "subcategoria": "Plataforma comercial",
+    "empresa": "Banco Caja Social",
+    "descripcion": "Se recuerda que los cambios de perfil o rol de los asesores requieren aprobación del jefe inmediato.",
+    "solucion": "Registrar la solicitud con la aprobación y escalar al grupo de accesos.",
+    "precauciones": null,
+    "escalamiento": "Grupo de accesos",
+    "autor": null,
+    "fecha": null,
+    "palabras_clave": "perfiles, roles, asesores, accesos, plataforma comercial",
+    "base_conocimiento": null,
+    "visualizaciones": null,
+    "pasos": [
+      "Confirma el cambio de perfil o rol que se necesita.",
+      "Solicita la aprobación del jefe inmediato.",
+      "Registra la solicitud con la aprobación.",
+      "Escala al grupo de accesos."
+    ],
+    "importante": "Los cambios de rol sin aprobación no se tramitan.",
+    "tiempo_estimado": 3,
+    "nivel": "Intermedio",
+    "primer_contacto": false,
+    "detalle": {
+      "sintomas": [
+        "\"Necesito que me cambien el perfil\"",
+        "\"No veo las opciones de mi nuevo cargo\""
+      ],
+      "preguntas": [
+        "¿Qué perfil o rol necesita?",
+        "¿Tiene la aprobación del jefe?"
+      ],
+      "causas": [
+        "Cambio de cargo."
+      ],
+      "guion": "El cambio de perfil requiere aprobación de su jefe; con ella lo registro para el grupo de accesos.",
+      "verificacion": "El caso queda escalado con la aprobación.",
+      "registrar": [
+        "Perfil actual y requerido",
+        "Aprobación"
+      ],
+      "capturas": [
+        {
+          "paso": 1,
+          "imagen": "img/capturas/perfiles.jpg",
+          "pie": "Consulta de perfiles y roles del asesor."
+        }
+      ]
+    }
+  }
 ]
