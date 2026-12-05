@@ -18,7 +18,7 @@
     "visualizaciones": 300,
     "pasos": [
       "Confirma con el usuario si Outlook muestra el mensaje \"Desconectado\" o \"Intentando conectar\" en la barra inferior.",
-      "Abre Outlook y ve a Archivo → Configuración de la cuenta → Configuración de la cuenta.",
+      "Abre Outlook y ve a Archivo › Configuración de la cuenta › Configuración de la cuenta.",
       "Selecciona la cuenta de correo y haz clic en Cambiar.",
       "Activa la casilla \"Usar modo de intercambio en caché\" y guarda los cambios.",
       "Cierra y vuelve a abrir Outlook. Envía un correo de prueba para confirmar el envío y la recepción."
@@ -55,7 +55,7 @@
         {
           "paso": 4,
           "imagen": "img/capturas/outlook_cache.jpg",
-          "pie": "Configuración de la cuenta → Cambiar: casilla \"Usar modo de intercambio en caché\"."
+          "pie": "Configuración de la cuenta › Cambiar: casilla \"Usar modo de intercambio en caché\"."
         }
       ]
     }
@@ -81,7 +81,7 @@
       "Pide al usuario que abra el archivo y confirma que Excel se ve en blanco, sin celdas.",
       "Ve al menú Ventana y selecciona Mostrar.",
       "Elige el libro que aparece oculto y haz clic en Aceptar.",
-      "Si persiste, ve a Herramientas → Opciones → General y desmarca \"Omitir otras aplicaciones\".",
+      "Si persiste, ve a Herramientas › Opciones › General y desmarca \"Omitir otras aplicaciones\".",
       "Vuelve a abrir el archivo y valida que la información se visualice."
     ],
     "importante": "No elimines ni reemplaces el archivo del usuario. Si el archivo está dañado, solicita una copia de respaldo antes de repararlo.",
@@ -96,11 +96,11 @@
       ],
       "preguntas": [
         "¿Pasa con todos los archivos o solo con uno?",
-        "¿El archivo se abre con doble clic o desde Excel → Abrir?",
+        "¿El archivo se abre con doble clic o desde Excel › Abrir?",
         "¿Otro compañero puede abrir el mismo archivo?"
       ],
       "causas": [
-        "El libro quedó oculto (Ventana → Ocultar).",
+        "El libro quedó oculto (Ventana › Ocultar).",
         "La opción \"Omitir otras aplicaciones\" impide abrir el archivo con doble clic.",
         "Excel quedó abierto en segundo plano con otra instancia."
       ],
@@ -115,7 +115,7 @@
         {
           "paso": 3,
           "imagen": "img/capturas/excel_mostrar.jpg",
-          "pie": "Ventana → Mostrar: seleccionar el libro oculto y Aceptar."
+          "pie": "Ventana › Mostrar: seleccionar el libro oculto y Aceptar."
         }
       ]
     }
@@ -139,7 +139,7 @@
     "visualizaciones": 221,
     "pasos": [
       "Valida la versión de Office instalada en el equipo del usuario.",
-      "Abre el archivo y revisa si las hojas están ocultas (clic derecho sobre las pestañas → Mostrar).",
+      "Abre el archivo y revisa si las hojas están ocultas (clic derecho sobre las pestañas › Mostrar).",
       "Verifica en la pestaña Vista que el zoom y la inmovilización de paneles no oculten la información.",
       "Si el archivo se abre en modo protegido, haz clic en Habilitar edición.",
       "Confirma con el usuario que la información de la hoja ya es visible."
@@ -175,7 +175,7 @@
         {
           "paso": 2,
           "imagen": "img/capturas/excel_mostrar.jpg",
-          "pie": "Clic derecho sobre las pestañas → Mostrar, y seleccionar la hoja oculta."
+          "pie": "Clic derecho sobre las pestañas › Mostrar, y seleccionar la hoja oculta."
         }
       ]
     }
@@ -254,7 +254,7 @@
     "visualizaciones": 133,
     "pasos": [
       "Pide al usuario que descargue nuevamente el archivo desde la intranet.",
-      "Abre la carpeta Descargas y haz clic derecho sobre el archivo → Propiedades.",
+      "Abre la carpeta Descargas y haz clic derecho sobre el archivo › Propiedades.",
       "Si aparece la opción Desbloquear, márcala y haz clic en Aceptar.",
       "Abre el archivo y haz clic en Habilitar edición si aparece la barra amarilla.",
       "Valida que el contenido se muestre correctamente en pantalla."
@@ -289,7 +289,7 @@
         {
           "paso": 3,
           "imagen": "img/capturas/desbloquear.jpg",
-          "pie": "Propiedades del archivo → pestaña General → casilla Desbloquear."
+          "pie": "Propiedades del archivo › pestaña General › casilla Desbloquear."
         }
       ]
     }
@@ -313,7 +313,7 @@
     "visualizaciones": 970,
     "pasos": [
       "Confirma el cargo del funcionario (subgerente, director o asesor de microfinanzas).",
-      "Abre el Panel de control → Correo → Mostrar perfiles y crea un perfil nuevo.",
+      "Abre el Panel de control › Correo › Mostrar perfiles y crea un perfil nuevo.",
       "Ingresa la cuenta de correo del funcionario y deja que se configure automáticamente contra Exchange.",
       "Si la configuración automática falla, ingresa los datos del servidor según el procedimiento interno.",
       "Establece el nuevo perfil como predeterminado y valida el envío y la recepción."
@@ -368,7 +368,7 @@
     "visualizaciones": 825,
     "pasos": [
       "Valida que el equipo tenga instalado Outlook 2010 y que el usuario tenga licencia de correo.",
-      "Abre Panel de control → Correo → Agregar perfil.",
+      "Abre Panel de control › Correo › Agregar perfil.",
       "Escribe el nombre del perfil y los datos de la cuenta del subgerente.",
       "Completa el asistente y abre Outlook con el nuevo perfil.",
       "Verifica que se sincronicen la bandeja de entrada y el calendario."
@@ -476,7 +476,7 @@
     "visualizaciones": 370,
     "pasos": [
       "Valida el cargo y la oficina del gerente.",
-      "Crea un nuevo perfil de correo en Panel de control → Correo.",
+      "Crea un nuevo perfil de correo en Panel de control › Correo.",
       "Agrega la cuenta principal y los buzones compartidos de la oficina.",
       "Configura la firma institucional y las reglas básicas si el usuario lo requiere.",
       "Abre Outlook y valida la sincronización de todos los buzones."
@@ -566,7 +566,7 @@
         {
           "paso": 3,
           "imagen": "img/capturas/outlook_sinconexion.jpg",
-          "pie": "Pestaña Enviar y recibir → botón Trabajar sin conexión (debe quedar desactivado)."
+          "pie": "Pestaña Enviar y recibir › botón Trabajar sin conexión (debe quedar desactivado)."
         }
       ]
     }
@@ -589,7 +589,7 @@
     "base_conocimiento": "Base De Conocimiento para Resolutores",
     "visualizaciones": 285,
     "pasos": [
-      "Confirma el mensaje de buzón lleno y revisa el tamaño del buzón (Archivo → Herramientas → Limpieza de buzón).",
+      "Confirma el mensaje de buzón lleno y revisa el tamaño del buzón (Archivo › Herramientas › Limpieza de buzón).",
       "Pide al usuario vaciar la carpeta de Elementos eliminados.",
       "Mueve correos antiguos o con adjuntos pesados a un archivo PST local.",
       "Ejecuta Enviar y recibir y valida que ya pueda enviar y recibir.",
@@ -626,7 +626,7 @@
         {
           "paso": 1,
           "imagen": "img/capturas/outlook_buzon.jpg",
-          "pie": "Aviso de buzón lleno y Archivo → Herramientas → Limpieza de buzón."
+          "pie": "Aviso de buzón lleno y Archivo › Herramientas › Limpieza de buzón."
         }
       ]
     }
@@ -804,7 +804,7 @@
         {
           "paso": 3,
           "imagen": "img/capturas/monitor_alertas.jpg",
-          "pie": "Monitor Plus → Configuración de notificaciones del usuario."
+          "pie": "Monitor Plus › Configuración de notificaciones del usuario."
         }
       ]
     }
@@ -984,7 +984,7 @@
         {
           "paso": 3,
           "imagen": "img/capturas/inet_ssl.jpg",
-          "pie": "Opciones de internet → Opciones avanzadas → desmarcar \"Usar SSL 3.0\"."
+          "pie": "Opciones de internet › Opciones avanzadas › desmarcar \"Usar SSL 3.0\"."
         }
       ]
     }
@@ -1203,7 +1203,7 @@
         {
           "paso": 2,
           "imagen": "img/capturas/pic_actualizar.jpg",
-          "pie": "PIC → Actualización de datos del cliente."
+          "pie": "PIC › Actualización de datos del cliente."
         }
       ]
     }
@@ -1581,7 +1581,7 @@
     "visualizaciones": null,
     "pasos": [
       "Pregunta qué navegador usa el usuario y si se actualizó recientemente.",
-      "Abre la configuración del navegador → Borrar datos de navegación.",
+      "Abre la configuración del navegador › Borrar datos de navegación.",
       "Borra la caché y las cookies.",
       "Cierra el navegador, vuelve a abrirlo e ingresa al aplicativo."
     ],
@@ -1999,7 +1999,7 @@
     "base_conocimiento": null,
     "visualizaciones": null,
     "pasos": [
-      "En StarBranch abre el menú Ayuda → Acerca de y revisa el número de versión.",
+      "En StarBranch abre el menú Ayuda › Acerca de y revisa el número de versión.",
       "Compara la versión con la informada en el comunicado.",
       "Si no es la nueva versión, pide al asesor cerrar todo y reiniciar el equipo (la actualización se aplica al iniciar).",
       "Abre StarBranch y valida la versión nuevamente.",
@@ -2015,7 +2015,7 @@
         "\"A mi compañero le cambió la plataforma y a mí no\""
       ],
       "preguntas": [
-        "¿Qué versión muestra Ayuda → Acerca de?",
+        "¿Qué versión muestra Ayuda › Acerca de?",
         "¿El equipo se reinició hoy?"
       ],
       "causas": [
@@ -2023,7 +2023,7 @@
         "Falla en la distribución automática."
       ],
       "guion": "La nueva versión se instala cuando el equipo se reinicia. Vamos a validar la versión que tiene.",
-      "verificacion": "Ayuda → Acerca de muestra la versión nueva.",
+      "verificacion": "Ayuda › Acerca de muestra la versión nueva.",
       "registrar": [
         "Nombre del equipo",
         "Versión encontrada",
@@ -2033,7 +2033,7 @@
         {
           "paso": 1,
           "imagen": "img/capturas/sb_version.jpg",
-          "pie": "StarBranch → Ayuda → Acerca de: número de versión instalado."
+          "pie": "StarBranch › Ayuda › Acerca de: número de versión instalado."
         }
       ]
     }
@@ -2150,7 +2150,7 @@
         {
           "paso": 3,
           "imagen": "img/capturas/pic_actualizar.jpg",
-          "pie": "PIC → Actualización de datos del cliente."
+          "pie": "PIC › Actualización de datos del cliente."
         }
       ]
     }
@@ -2430,7 +2430,7 @@
         {
           "paso": 3,
           "imagen": "img/capturas/monitor_alertas.jpg",
-          "pie": "Monitor Plus → Configuración de notificaciones."
+          "pie": "Monitor Plus › Configuración de notificaciones."
         }
       ]
     }
@@ -2552,7 +2552,7 @@
     "visualizaciones": null,
     "pasos": [
       "Pregunta si falla solo con certificados y extractos o con cualquier impresión.",
-      "Verifica en Configuración → Impresoras que la impresora correcta esté como predeterminada.",
+      "Verifica en Configuración › Impresoras que la impresora correcta esté como predeterminada.",
       "Imprime una página de prueba.",
       "En la plataforma comercial vuelve a generar el certificado o extracto.",
       "Si aparece \"No se pudo enviar el documento a la impresora\", guarda el documento en PDF como alternativa para el cliente.",
